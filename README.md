@@ -33,7 +33,8 @@ Also working with PySpark, Snowflake, SQL, Jetpack Compose, and Jenkins.
 
 - [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Native Android reminder app with automated incoming calls, 80+ regex NLP parser, 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
 - [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT platform. 3rd of 200+ teams at HackIndia Regionals.
-- [QuizDeck](https://github.com/smresponsibilities/QuizDeck) · Multiplayer quizzes. Tested with 500 concurrent users.
+- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Socket.IO rooms, question broadcasts and scoring. [Source](https://github.com/smresponsibilities/QuizDeck)
+- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · Import and export paths. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
 
 ### Open source & beyond
 
