@@ -20,14 +20,6 @@ for(const d of manifest.devices){
 assert.equal(count,47);
 console.log('PASS: ten original asset hashes, manifest hash, 47 physical-control links');
 
-const links=[...readme.matchAll(/\]\((https:\/\/shivammahajan\.com\/generation-device\/\?[^)]+)\)/g)].map(m=>new URL(m[1]));
-for(const d of manifest.devices){
-  const own=links.filter(u=>u.searchParams.get('pokedexgen')===d.id);
-  for(const control of d.controls)assert.equal(own.filter(u=>u.searchParams.get('dexControl')===control.id).length,1);
-  for(const section of ['PROFILE','MOVES','ENCOUNTERS','RIBBONS','DEX']){
-    assert.ok(own.some(u=>u.searchParams.get('dexSection')===section&&!u.searchParams.has('dexItem')));
-  }
-  for(const page of [null,'1'])assert.equal(own.filter(u=>u.searchParams.get('dexItem')==='PRODUCTIVITY CALLER'&&u.searchParams.get('dexPage')===page).length,1);
-  for(const u of own)assert.equal(u.searchParams.has('dexRemake'),d.generation==='IV-r');
-}
-console.log('PASS: per-device physical controls, direct section and featured links, remake routing');
+const links=[...readme.matchAll(/\]\((https:\/\/shivammahajan\.com\/\?pokedexgen=[^)]+)\)/g)].map(m=>new URL(m[1]));
+for(const d of manifest.devices){const own=links.filter(u=>u.searchParams.get('pokedexgen')===d.id);assert.ok(own.length);for(const u of own){assert.equal(u.pathname,'/');assert.equal(u.hash,'#device-heading');assert.equal(u.searchParams.has('dexRemake'),d.generation==='IV-r');}for(const c of d.controls)assert.equal(own.filter(u=>u.searchParams.get('dexControl')===c.id).length,1);}
+assert.ok(!readme.includes('dexSection='));

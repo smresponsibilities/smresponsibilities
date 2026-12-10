@@ -35,6 +35,6 @@ Website handoff: https://github.com/smresponsibilities/smresponsibilities.github
 - `node scripts/check-dex-assets.mjs` checks exact asset and manifest Git blob hashes and 47 control links.
 - To refresh, copy manifest and ten open drawings from the same reviewed portfolio commit, update the lock and regenerate. Do not edit individual artwork independently.
 
-## Quick access
+## Portfolio fidelity
 
-Added top-level section shortcuts and per-device direct section links plus a featured Productivity Caller entry and facts page. The generated README and stricter integrity check bind links to the correct generation and optional HGSS flag. Website direct-entry support must deploy before the profile. Original artwork and manifest hashes remain unchanged.
+The README uses the original artwork, compact generation selector and native expandable previews. All interactions point to the original portfolio homepage renderer at `/#device-heading`, with the appropriate generation query parameters. No custom project shortcuts or share controls. GitHub cannot host the live renderer inline.

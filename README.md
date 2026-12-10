@@ -18,308 +18,266 @@ My portfolio, inside nine generations of devices. Click to explore.
 </a>
 
 <!-- DEX-GALLERY:START -->
-Choose a generation to expand its original artwork and controls. Hardware links demonstrate a button press; section and project links open the actual content. Continue interacting on the website.
+Choose a generation to open the original Pokédex on my portfolio.
 
-**Quick access — Gen I**
-
-[Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=DEX&dexReader=1)
+[I](https://shivammahajan.com/?pokedexgen=red&open=1#device-heading) · [II](https://shivammahajan.com/?pokedexgen=gold&open=1#device-heading) · [III](https://shivammahajan.com/?pokedexgen=ruby&open=1#device-heading) · [IV](https://shivammahajan.com/?pokedexgen=diamond&open=1#device-heading) · [IV-r](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1#device-heading) · [V](https://shivammahajan.com/?pokedexgen=black&open=1#device-heading) · [VI](https://shivammahajan.com/?pokedexgen=x&open=1#device-heading) · [VII](https://shivammahajan.com/?pokedexgen=sun-moon&open=1#device-heading) · [VIII](https://shivammahajan.com/?pokedexgen=sword-shield&open=1#device-heading) · [IX](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading)
 
 <details>
-<summary><strong>Gen I · Kanto — Red / Blue</strong> · 23 physical controls</summary>
+<summary><strong>Gen I · Kanto — Red / Blue</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=red&amp;open=1"><img src="dex-assets/red-open.svg" width="560" alt="Kanto Red / Blue original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=red&amp;open=1#device-heading"><img src="dex-assets/red-open.svg" width="560" alt="Kanto Red / Blue original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=red&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:RG_Pok%C3%A9dex.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=red&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=red&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=red&open=1&dexReader=1#device-heading)
 
 <details>
 <summary>Physical controls (23)</summary>
 
-- [Back one level · back](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=back)
-- [Main menu · menu](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=menu)
-- [Open selected entry · entry](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=entry)
-- [Change detail page · bezel](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=bezel)
-- [Previous item · up](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=up)
-- [Previous page · left](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=left)
-- [Next page · right](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=right)
-- [Next item · down](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=down)
-- [Profile · key-1](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-1)
-- [Moves · key-2](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-2)
-- [Encounters · key-3](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-3)
-- [Ribbons · key-4](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-4)
-- [Dex · key-5](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-5)
-- [Main menu · key-6](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-6)
-- [Previous item · key-7](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-7)
-- [Next item · key-8](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-8)
-- [Open selected entry · key-9](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-9)
-- [Back one level · key-10](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=key-10)
-- [Previous page, white key · white-left](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=white-left)
-- [Next page, white key · white-right](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=white-right)
-- [Previous item, black key · aux-left](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=aux-left)
-- [Next item, black key · aux-right](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=aux-right)
-- [Power on or off · power](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexControl=power)
+- [Back one level · back](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=back#device-heading)
+- [Main menu · menu](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=menu#device-heading)
+- [Open selected entry · entry](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=entry#device-heading)
+- [Change detail page · bezel](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=bezel#device-heading)
+- [Previous item · up](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=up#device-heading)
+- [Previous page · left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=left#device-heading)
+- [Next page · right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=right#device-heading)
+- [Next item · down](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=down#device-heading)
+- [Profile · key-1](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-1#device-heading)
+- [Moves · key-2](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-2#device-heading)
+- [Encounters · key-3](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-3#device-heading)
+- [Ribbons · key-4](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-4#device-heading)
+- [Dex · key-5](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-5#device-heading)
+- [Main menu · key-6](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-6#device-heading)
+- [Previous item · key-7](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-7#device-heading)
+- [Next item · key-8](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-8#device-heading)
+- [Open selected entry · key-9](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-9#device-heading)
+- [Back one level · key-10](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-10#device-heading)
+- [Previous page, white key · white-left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=white-left#device-heading)
+- [Next page, white key · white-right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=white-right#device-heading)
+- [Previous item, black key · aux-left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=aux-left#device-heading)
+- [Next item, black key · aux-right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=aux-right#device-heading)
+- [Power on or off · power](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=power#device-heading)
 
 </details>
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen II · Johto — Gold / Silver</strong> · 8 physical controls</summary>
+<summary><strong>Gen II · Johto — Gold / Silver</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=gold&amp;open=1"><img src="dex-assets/gold-open.svg" width="560" alt="Johto Gold / Silver original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=gold&amp;open=1#device-heading"><img src="dex-assets/gold-open.svg" width="560" alt="Johto Gold / Silver original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_GSC.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=gold&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=gold&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=gold&open=1&dexReader=1#device-heading)
 
 <details>
 <summary>Physical controls (8)</summary>
 
-- [Previous item · gold-dpad-up](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=gold-dpad-up)
-- [Next page · gold-dpad-right](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=gold-dpad-right)
-- [Next item · gold-dpad-down](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=gold-dpad-down)
-- [Previous page · gold-dpad-left](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=gold-dpad-left)
-- [Back · small-oval](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=small-oval)
-- [Open entry · round-left](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=round-left)
-- [Main menu · small-oval-lower](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=small-oval-lower)
-- [Open profile · round-right](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexControl=round-right)
+- [Previous item · gold-dpad-up](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-up#device-heading)
+- [Next page · gold-dpad-right](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-right#device-heading)
+- [Next item · gold-dpad-down](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-down#device-heading)
+- [Previous page · gold-dpad-left](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-left#device-heading)
+- [Back · small-oval](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=small-oval#device-heading)
+- [Open entry · round-left](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=round-left#device-heading)
+- [Main menu · small-oval-lower](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=small-oval-lower#device-heading)
+- [Open profile · round-right](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=round-right#device-heading)
 
 </details>
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen III · Hoenn — Ruby / Sapphire</strong> · 7 physical controls</summary>
+<summary><strong>Gen III · Hoenn — Ruby / Sapphire</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=ruby&amp;open=1"><img src="dex-assets/ruby-open.svg" width="560" alt="Hoenn Ruby / Sapphire original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=ruby&amp;open=1#device-heading"><img src="dex-assets/ruby-open.svg" width="560" alt="Hoenn Ruby / Sapphire original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:RSE_Pok%C3%A9dex.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=ruby&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=ruby&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexReader=1#device-heading)
 
 <details>
 <summary>Physical controls (7)</summary>
 
-- [Previous item · ruby-disc-up](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=ruby-disc-up)
-- [Next page · ruby-disc-right](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=ruby-disc-right)
-- [Next item · ruby-disc-down](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=ruby-disc-down)
-- [Previous page · ruby-disc-left](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=ruby-disc-left)
-- [Open entry · centre-green](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=centre-green)
-- [Back · white-pill-left](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=white-pill-left)
-- [Main menu · white-pill-right](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexControl=white-pill-right)
+- [Previous item · ruby-disc-up](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-up#device-heading)
+- [Next page · ruby-disc-right](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-right#device-heading)
+- [Next item · ruby-disc-down](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-down#device-heading)
+- [Previous page · ruby-disc-left](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-left#device-heading)
+- [Open entry · centre-green](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=centre-green#device-heading)
+- [Back · white-pill-left](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=white-pill-left#device-heading)
+- [Main menu · white-pill-right](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=white-pill-right#device-heading)
 
 </details>
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen IV · Sinnoh — Diamond / Pearl</strong> · 7 physical controls</summary>
+<summary><strong>Gen IV · Sinnoh — Diamond / Pearl</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=diamond&amp;open=1"><img src="dex-assets/diamond-open.svg" width="560" alt="Sinnoh Diamond / Pearl original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=diamond&amp;open=1#device-heading"><img src="dex-assets/diamond-open.svg" width="560" alt="Sinnoh Diamond / Pearl original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:DP_Pok%C3%A9dex.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=diamond&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=diamond&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexReader=1#device-heading)
 
 <details>
 <summary>Physical controls (7)</summary>
 
-- [Previous item · diamond-dpad-up](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-up)
-- [Next page · diamond-dpad-right](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-right)
-- [Next item · diamond-dpad-down](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-down)
-- [Previous page · diamond-dpad-left](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-left)
-- [Open entry · green-round](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=green-round)
-- [Back · silver-upper](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=silver-upper)
-- [Main menu · silver-lower](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexControl=silver-lower)
+- [Previous item · diamond-dpad-up](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-up#device-heading)
+- [Next page · diamond-dpad-right](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-right#device-heading)
+- [Next item · diamond-dpad-down](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-down#device-heading)
+- [Previous page · diamond-dpad-left](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-left#device-heading)
+- [Open entry · green-round](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=green-round#device-heading)
+- [Back · silver-upper](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=silver-upper#device-heading)
+- [Main menu · silver-lower](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=silver-lower#device-heading)
 
 </details>
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen IV-r · Johto — HeartGold / SoulSilver</strong> · 0 physical controls</summary>
+<summary><strong>Gen IV-r · Johto — HeartGold / SoulSilver</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=heartgold&amp;open=1&amp;dexRemake=1"><img src="dex-assets/heartgold-open.svg" width="560" alt="Johto HeartGold / SoulSilver original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=heartgold&amp;open=1&amp;dexRemake=1#device-heading"><img src="dex-assets/heartgold-open.svg" width="560" alt="Johto HeartGold / SoulSilver original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=0&dexRemake=1) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_HGSS_m.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=heartgold&open=0&dexRemake=1#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexReader=1#device-heading)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen V · Unova — Black / White</strong> · 2 physical controls</summary>
+<summary><strong>Gen V · Unova — Black / White</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=black&amp;open=1"><img src="dex-assets/black-open.svg" width="560" alt="Unova Black / White original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=black&amp;open=1#device-heading"><img src="dex-assets/black-open.svg" width="560" alt="Unova Black / White original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=black&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_BW_art.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=black&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=black&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=black&open=1&dexReader=1#device-heading)
 
 <details>
 <summary>Physical controls (2)</summary>
 
-- [Open entry · centre-round](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexControl=centre-round)
-- [Toggle power · green-side](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexControl=green-side)
+- [Open entry · centre-round](https://shivammahajan.com/?pokedexgen=black&open=1&dexControl=centre-round#device-heading)
+- [Toggle power · green-side](https://shivammahajan.com/?pokedexgen=black&open=1&dexControl=green-side#device-heading)
 
 </details>
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-4&dexReader=1#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen VI · Kalos — X / Y</strong> · 0 physical controls</summary>
+<summary><strong>Gen VI · Kalos — X / Y</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=x&amp;open=1"><img src="dex-assets/x-open.svg" width="560" alt="Kalos X / Y original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=x&amp;open=1#device-heading"><img src="dex-assets/x-open.svg" width="560" alt="Kalos X / Y original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=x&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexReader=1) · [Original hardware reference](https://www.pokemon.co.jp/ex/xy/about/04.html)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=x&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=x&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=x&open=1&dexReader=1#device-heading)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-4&dexReader=1#device-heading)
 
-[Scan again](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexEffect=device-effect)
+[Scan again](https://shivammahajan.com/?pokedexgen=x&open=1&dexEffect=device-effect#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen VII · Alola — Sun / Moon</strong> · 0 physical controls</summary>
+<summary><strong>Gen VII · Alola — Sun / Moon</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&amp;open=1"><img src="dex-assets/sun-moon-open.svg" width="560" alt="Alola Sun / Moon original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=sun-moon&amp;open=1#device-heading"><img src="dex-assets/sun-moon-open.svg" width="560" alt="Alola Sun / Moon original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:0479Rotom-Pok%C3%A9dex.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=sun-moon&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=sun-moon&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexReader=1#device-heading)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-4&dexReader=1#device-heading)
 
-[Flip](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexEffect=device-effect) · [Wave](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexEffect=rotom-react) · [Curious](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexEffect=rotom-curious) · [Surprise](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexEffect=rotom-surprised) · [Pause motion](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexEffect=pause-motion)
+[Flip](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=device-effect#device-heading) · [Wave](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-react#device-heading) · [Curious](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-curious#device-heading) · [Surprise](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-surprised#device-heading) · [Pause motion](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=pause-motion#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen VIII · Galar — Sword / Shield</strong> · 0 physical controls</summary>
+<summary><strong>Gen VIII · Galar — Sword / Shield</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&amp;open=1"><img src="dex-assets/sword-shield-open.svg" width="560" alt="Galar Sword / Shield original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=sword-shield&amp;open=1#device-heading"><img src="dex-assets/sword-shield-open.svg" width="560" alt="Galar Sword / Shield original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Rotom_Phone_SwSh_concept_art.jpg)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=sword-shield&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=sword-shield&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexReader=1#device-heading)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-4&dexReader=1#device-heading)
 
-[Flip](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexEffect=device-effect)
+[Flip](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexEffect=device-effect#device-heading)
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Gen IX · Paldea — Scarlet / Violet</strong> · 0 physical controls</summary>
+<summary><strong>Gen IX · Paldea — Scarlet / Violet</strong></summary>
 
-<a href="https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&amp;open=1"><img src="dex-assets/scarlet-violet-open.svg" width="560" alt="Paldea Scarlet / Violet original open device artwork; open interactive device"></a>
+<a href="https://shivammahajan.com/?pokedexgen=scarlet-violet&amp;open=1#device-heading"><img src="dex-assets/scarlet-violet-open.svg" width="560" alt="Paldea Scarlet / Violet original open device artwork; open interactive device"></a>
 
-[Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:0479Rotom-Phone_SV.png)
-
-**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=DEX&dexReader=1)
-
-**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+[Open device](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexReader=1#device-heading)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
-<summary>Screen navigation and section shortcuts</summary>
+<summary>Screen controls</summary>
 
-[Menu](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=menu&dexReader=1) · [Previous item](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=up&dexReader=1) · [Next item](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=down&dexReader=1) · [Previous page](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=left&dexReader=1) · [Next page](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=right&dexReader=1) · [Open entry](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=confirm&dexReader=1) · [Back](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=back&dexReader=1) · [Power](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=power&dexReader=1) · [Profile](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=section-0&dexReader=1) · [Moves](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=section-1&dexReader=1) · [Encounters](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=section-2&dexReader=1) · [Ribbons](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=section-3&dexReader=1) · [Dex](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexAction=section-4&dexReader=1)
+[Menu](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-4&dexReader=1#device-heading)
 
-[Flip](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexEffect=device-effect)
-
-</details>
+[Flip](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexEffect=device-effect#device-heading)
 
 </details>
 
-The drawings are my existing authored portfolio assets, based on the linked game-art references. Hidden mechanical details are interpretations. GitHub itself cannot execute the device JavaScript.
+</details>
+
+Original portfolio artwork. Live device controls open on the portfolio.
 <!-- DEX-GALLERY:END -->
 
 [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
