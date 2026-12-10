@@ -1,0 +1,19 @@
+# SM’S DEX
+
+[I](../../pages/red/d-1-2-1-on-open.md) · [II](../../pages/gold/d-1-2-1-on-open.md) · [III](../../pages/ruby/d-1-2-1-on-open.md) · [IV](../../pages/diamond/d-1-2-1-on-open.md) · [IV-r](../../pages/heartgold/d-1-2-1-on-open.md) · [V](../../pages/black/d-1-2-1-on-open.md) · [VI](../../pages/x/d-1-2-1-on-open.md) · [VII](../../pages/sun-moon/d-1-2-1-on-open.md) · [VIII](../../pages/sword-shield/d-1-2-1-on-open.md) · **IX**
+
+**Paldea · Scarlet / Violet**
+
+<p align="center"><img src="../../art/d0195b33dc4d673722974544.svg" width="99.50000%" align="top" alt=""><br><img src="../../art/58e24bd230875f9de095a88a.svg" width="33.13138%" align="top" alt=""><a href="../../pages/scarlet-violet/m-1-0-0-on-open.md"><img src="../../art/1c707b4e721595b79954aebf.svg" width="32.60213%" align="top" alt="MOVES" title="MOVES"></a><img src="../../art/cb0acb1aeb21844a9949398d.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/cc017cc4655f6d9489f8589e.svg" width="33.13138%" align="top" alt=""><img src="../../art/7ba8a4a0362576d6a2c7acaf.svg" width="32.60213%" align="top" alt="QUIZDECK" title="QUIZDECK"><img src="../../art/a9a05f4c4deea01b231f3874.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/97eaf2544de69c3deb77fc90.svg" width="33.13138%" align="top" alt=""><img src="../../art/453ffb7a772f7bfded4ad394.svg" width="32.60213%" align="top" alt="REACT / WEBSOCKETS" title="REACT / WEBSOCKETS"><img src="../../art/2e24a2a36fbbdf29a6794eae.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/ea0a7b63b7b6418ff33f4c0c.svg" width="33.13138%" align="top" alt=""><img src="../../art/4c6ccbe1d766cc9d34cd5068.svg" width="32.60213%" align="top" alt="500 CONCURRENT USERS" title="500 CONCURRENT USERS"><img src="../../art/69c5f5c2f7be7303092b6807.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/cd935c5626f52c5530b65526.svg" width="33.13138%" align="top" alt=""><img src="../../art/20182fd407c177e7f9653d68.svg" width="32.60213%" align="top" alt="31 MS AVG RESPONSE" title="31 MS AVG RESPONSE"><img src="../../art/b8ef8088deb7316ff86214a0.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/0a53bd6643272b9bb0dd5c15.svg" width="33.13138%" align="top" alt=""><img src="../../art/87d2ecce1383b741f0d037f9.svg" width="32.60213%" align="top" alt="ARCHIVED · DEC 2024" title="ARCHIVED · DEC 2024"><img src="../../art/b1ea5a87f780e2070b9769bd.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/8dea6ebc9ccc4a8ac0eacfe8.svg" width="33.13138%" align="top" alt=""><a href="../../pages/scarlet-violet/l-1-2-0-on-open.md"><img src="../../art/e457764eb1169ac32858b6b5.svg" width="16.30106%" align="top" alt="‹ BACK" title="‹ BACK"></a><a href="../../pages/scarlet-violet/d-1-2-0-on-open.md"><img src="../../art/c5c24469bf19a2c640b91517.svg" width="16.30106%" align="top" alt="PAGE ›" title="PAGE ›"></a><img src="../../art/a81eade897b2f8ea8597e1e2.svg" width="33.76649%" align="top" alt=""><br><img src="../../art/96bcff89ce43a938ba96d5b8.svg" width="99.50000%" align="top" alt=""></p>
+
+[Close / lock](../../pages/scarlet-violet/d-1-2-1-on-closed.md) · [Power off](../../pages/scarlet-violet/d-1-2-1-off-open.md) · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md)
+
+[↑](../../pages/scarlet-violet/d-1-1-1-on-open.md) · [↓](../../pages/scarlet-violet/d-1-3-1-on-open.md) · [←](../../pages/scarlet-violet/d-1-2-0-on-open.md) · [→](../../pages/scarlet-violet/d-1-2-0-on-open.md) · [A](../../pages/scarlet-violet/d-1-2-0-on-open.md) · [B](../../pages/scarlet-violet/l-1-2-0-on-open.md) · [Menu](../../pages/scarlet-violet/m-1-0-0-on-open.md)
+
+**QUIZDECK**
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+[Return to profile](../../../README.md#sms-dex) · 
+[Full-motion portfolio](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading)
