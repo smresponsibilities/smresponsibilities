@@ -18,7 +18,11 @@ My portfolio, inside nine generations of devices. Click to explore.
 </a>
 
 <!-- DEX-GALLERY:START -->
-Choose a generation below. Expand a device here on GitHub, or open its original interactive renderer on my portfolio. The linked hardware actions demonstrate a starting screen; subsequent presses, dragging and touchscreen input work on the website.
+Choose a generation to expand its original artwork and controls. Hardware links demonstrate a button press; section and project links open the actual content. Continue interacting on the website.
+
+**Quick access — Gen I**
+
+[Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=DEX&dexReader=1)
 
 <details>
 <summary><strong>Gen I · Kanto — Red / Blue</strong> · 23 physical controls</summary>
@@ -26,6 +30,10 @@ Choose a generation below. Expand a device here on GitHub, or open its original 
 <a href="https://shivammahajan.com/generation-device/?pokedexgen=red&amp;open=1"><img src="dex-assets/red-open.svg" width="560" alt="Kanto Red / Blue original open device artwork; open interactive device"></a>
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=red&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:RG_Pok%C3%A9dex.png)
+
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
 
 <details>
 <summary>Physical controls (23)</summary>
@@ -72,6 +80,10 @@ Choose a generation below. Expand a device here on GitHub, or open its original 
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_GSC.png)
 
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=gold&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+
 <details>
 <summary>Physical controls (8)</summary>
 
@@ -102,6 +114,10 @@ Choose a generation below. Expand a device here on GitHub, or open its original 
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:RSE_Pok%C3%A9dex.png)
 
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=ruby&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+
 <details>
 <summary>Physical controls (7)</summary>
 
@@ -130,6 +146,10 @@ Choose a generation below. Expand a device here on GitHub, or open its original 
 <a href="https://shivammahajan.com/generation-device/?pokedexgen=diamond&amp;open=1"><img src="dex-assets/diamond-open.svg" width="560" alt="Sinnoh Diamond / Pearl original open device artwork; open interactive device"></a>
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:DP_Pok%C3%A9dex.png)
+
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=diamond&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
 
 <details>
 <summary>Physical controls (7)</summary>
@@ -160,6 +180,10 @@ Choose a generation below. Expand a device here on GitHub, or open its original 
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=0&dexRemake=1) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_HGSS_m.png)
 
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=heartgold&open=1&dexRemake=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
@@ -177,6 +201,10 @@ Navigation uses the real touchscreen/reader controls; no invented hardware butto
 <a href="https://shivammahajan.com/generation-device/?pokedexgen=black&amp;open=1"><img src="dex-assets/black-open.svg" width="560" alt="Unova Black / White original open device artwork; open interactive device"></a>
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=black&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_BW_art.png)
+
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=black&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
 
 <details>
 <summary>Physical controls (2)</summary>
@@ -202,6 +230,10 @@ Navigation uses the real touchscreen/reader controls; no invented hardware butto
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=x&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexReader=1) · [Original hardware reference](https://www.pokemon.co.jp/ex/xy/about/04.html)
 
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=x&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
@@ -221,6 +253,10 @@ Navigation uses the real touchscreen/reader controls; no invented hardware butto
 <a href="https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&amp;open=1"><img src="dex-assets/sun-moon-open.svg" width="560" alt="Alola Sun / Moon original open device artwork; open interactive device"></a>
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:0479Rotom-Pok%C3%A9dex.png)
+
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=sun-moon&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
@@ -242,6 +278,10 @@ Navigation uses the real touchscreen/reader controls; no invented hardware butto
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:Rotom_Phone_SwSh_concept_art.jpg)
 
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=sword-shield&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
+
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 
 <details>
@@ -261,6 +301,10 @@ Navigation uses the real touchscreen/reader controls; no invented hardware butto
 <a href="https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&amp;open=1"><img src="dex-assets/scarlet-violet-open.svg" width="560" alt="Paldea Scarlet / Violet original open device artwork; open interactive device"></a>
 
 [Open interactive device](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1) · [Closed / locked view](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=0) · [Readable view](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexReader=1) · [Original hardware reference](https://archives.bulbagarden.net/wiki/File:0479Rotom-Phone_SV.png)
+
+**Jump to:** [Profile](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=DEX&dexReader=1)
+
+**Featured entry:** [Productivity Caller](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexReader=1) · [Facts](https://shivammahajan.com/generation-device/?pokedexgen=scarlet-violet&open=1&dexSection=MOVES&dexItem=PRODUCTIVITY%20CALLER&dexPage=1&dexReader=1)
 
 Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
 

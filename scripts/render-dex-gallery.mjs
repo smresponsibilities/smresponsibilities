@@ -5,7 +5,11 @@ function renderDex(manifest){
   const link=(d,label,extra)=>'['+label+']('+url(d,extra)+')';
   return [
     '<!-- DEX-GALLERY:START -->',
-    'Choose a generation below. Expand a device here on GitHub, or open its original interactive renderer on my portfolio. The linked hardware actions demonstrate a starting screen; subsequent presses, dragging and touchscreen input work on the website.',
+    'Choose a generation to expand its original artwork and controls. Hardware links demonstrate a button press; section and project links open the actual content. Continue interacting on the website.',
+    '',
+    "**Quick access — Gen I**",
+    "",
+    "[Profile](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=PROFILE&dexReader=1) · [Projects](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=MOVES&dexReader=1) · [Experience](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=ENCOUNTERS&dexReader=1) · [Achievements](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=RIBBONS&dexReader=1) · [Developer Dex](https://shivammahajan.com/generation-device/?pokedexgen=red&open=1&dexSection=DEX&dexReader=1)",
     '',
     ...manifest.devices.flatMap(d=>[
       '<details>',
@@ -14,6 +18,10 @@ function renderDex(manifest){
       '<a href="'+url(d).replaceAll('&','&amp;')+'"><img src="dex-assets/'+d.open+'" width="560" alt="'+d.region+' '+d.games+' original open device artwork; open interactive device"></a>',
       '',
       [link(d,'Open interactive device',{}),link(d,'Closed / locked view',{open:'0'}),link(d,'Readable view',{dexReader:'1'}),'[Original hardware reference]('+d.reference+')'].join(' · '),
+      '',
+      '**Jump to:** '+[["Profile","PROFILE"],["Projects","MOVES"],["Experience","ENCOUNTERS"],["Achievements","RIBBONS"],["Developer Dex","DEX"]].map(([label,section])=>link(d,label,{dexSection:section,dexReader:'1'})).join(' · '),
+      '',
+      '**Featured entry:** '+link(d,'Productivity Caller',{dexSection:'MOVES',dexItem:'PRODUCTIVITY CALLER',dexReader:'1'})+' · '+link(d,'Facts',{dexSection:'MOVES',dexItem:'PRODUCTIVITY CALLER',dexPage:'1',dexReader:'1'}),
       '',
       ...(d.controls.length?['<details>','<summary>Physical controls ('+d.controls.length+')</summary>','',...d.controls.map(c=>'- '+link(d,c.label+' · '+c.id,{dexControl:c.id})),'','</details>','']:['Navigation uses the real touchscreen/reader controls; no invented hardware buttons.','']),
       '<details>','<summary>Screen navigation and section shortcuts</summary>','',
