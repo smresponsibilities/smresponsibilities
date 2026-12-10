@@ -13,13 +13,17 @@ for(const d of manifest.devices){
   const item=lock.assets.find(a=>a.id===d.id);
   assert.ok(item);assert.equal(gitSha(await read(item.destination)),item.blob);
   assert.ok(readme.includes('src="'+item.destination+'"'));
-  assert.ok(readme.includes('pokedexgen='+d.id+'&'));
   assert.equal(new Set(d.controls.map(c=>c.id)).size,d.controls.length);
-  for(const c of d.controls){assert.ok(readme.includes('dexControl='+encodeURIComponent(c.id)));count++;}
+  count+=d.controls.length;
 }
 assert.equal(count,47);
-console.log('PASS: ten original asset hashes, manifest hash, 47 physical-control links');
-
-const links=[...readme.matchAll(/\]\((https:\/\/shivammahajan\.com\/\?pokedexgen=[^)]+)\)/g)].map(m=>new URL(m[1]));
-for(const d of manifest.devices){const own=links.filter(u=>u.searchParams.get('pokedexgen')===d.id);assert.ok(own.length);for(const u of own){assert.equal(u.pathname,'/');assert.equal(u.hash,'#device-heading');assert.equal(u.searchParams.has('dexRemake'),d.generation==='IV-r');}for(const c of d.controls)assert.equal(own.filter(u=>u.searchParams.get('dexControl')===c.id).length,1);}
-assert.ok(!readme.includes('dexSection='));
+assert.ok(!readme.includes('/issues/new'));
+assert.ok(!readme.includes('DEX-LIVE:'));
+const gallery=readme.match(/<!-- DEX-GALLERY:START -->([\s\S]*?)<!-- DEX-GALLERY:END -->/)[1];
+assert.equal((gallery.match(/<details(?: open)?>/g)||[]).length,(gallery.match(/<\/details>/g)||[]).length);
+assert.equal((gallery.match(/<summary>/g)||[]).length,(gallery.match(/<\/summary>/g)||[]).length);
+assert.equal((gallery.match(/<summary>PROFILE<\/summary>/g)||[]).length,10);
+assert.equal((gallery.match(/<summary>PRODUCTIVITY CALLER<\/summary>/g)||[]).length,10);
+assert.equal((gallery.match(/<summary>Facts<\/summary>/g)||[]).length,sectionsCount());
+function sectionsCount(){return 10*25;}
+console.log('PASS: original asset hashes, native entry controls, balanced disclosures, no issue links');

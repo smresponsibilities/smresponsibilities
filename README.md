@@ -8,309 +8,5333 @@ Previously a Technology Apprentice at Morgan Stanley, where I worked on a CIAM w
 
 ### SM'S DEX
 
-My portfolio, inside nine generations of devices. Click to explore.
-
-<a href="https://shivammahajan.com/#device-heading">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png">
-    <img alt="SM'S DEX: nine generations of interactive portfolio devices. Click to explore." src="dex-preview.svg" width="960">
-  </picture>
-</a>
-
-<!-- DEX-LIVE:START -->
-**Kanto · Red / Blue**
-
-**I** · [II](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Agold&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [III](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Aruby&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [IV](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Adiamond&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [IV-r](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Aheartgold&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [V](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Ablack&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [VI](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Ax&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [VII](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Asun-moon&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [VIII](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Asword-shield&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [IX](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20gen%3Ascarlet-violet&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-
-<img src="dex-assets/live-device.svg" width="560" alt="Current Pokédex screen and original device artwork">
-
-[Lock screen](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20toggle&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Reset](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20reset&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-
-<details>
-<summary>Physical controls</summary>
-
-[Back one level (back)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aback&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Main menu (menu)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Amenu&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Open selected entry (entry)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aentry&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Change detail page (bezel)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Abezel&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Previous item (up)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aup&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Previous page (left)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aleft&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Next page (right)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aright&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Next item (down)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Adown&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Profile (key-1)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-1&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Moves (key-2)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-2&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Encounters (key-3)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-3&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Ribbons (key-4)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-4&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Dex (key-5)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-5&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Main menu (key-6)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-6&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Previous item (key-7)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-7&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Next item (key-8)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-8&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Open selected entry (key-9)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-9&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Back one level (key-10)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Akey-10&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Previous page, white key (white-left)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Awhite-left&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Next page, white key (white-right)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Awhite-right&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Previous item, black key (aux-left)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aaux-left&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Next item, black key (aux-right)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Aaux-right&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Power on or off (power)](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20control%3Apower&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-
-</details>
-
-[up](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Aup&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [down](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Adown&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [left](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Aleft&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [right](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Aright&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [Open entry](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Aconfirm&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [back](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Aback&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [menu](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Amenu&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.) · [power](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20action%3Apower&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-
-- [PROFILE](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20row%3A0&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-- [MOVES](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20row%3A1&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-- [ENCOUNTERS](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20row%3A2&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-- [RIBBONS](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20row%3A3&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-- [DEX](https://github.com/smresponsibilities/smresponsibilities/issues/new?title=Dex%3A%200%20row%3A4&body=Press%20this%20Pok%C3%A9dex%20control.%20Submit%20the%20issue%2C%20then%20return%20to%20the%20profile.)
-
-Press a control, submit its prefilled GitHub issue, and refresh this profile after the action completes. This is one shared Pokédex.
-<!-- DEX-LIVE:END -->
-
-<details>
-<summary>Original device gallery and full portfolio controls</summary>
+My portfolio, inside nine generations of devices. Tap a generation to explore.
 
 <!-- DEX-GALLERY:START -->
-Choose a generation to open the original Pokédex on my portfolio.
+Choose a generation, then tap a screen section or entry. Everything in this reader opens right here.
 
-[I](https://shivammahajan.com/?pokedexgen=red&open=1#device-heading) · [II](https://shivammahajan.com/?pokedexgen=gold&open=1#device-heading) · [III](https://shivammahajan.com/?pokedexgen=ruby&open=1#device-heading) · [IV](https://shivammahajan.com/?pokedexgen=diamond&open=1#device-heading) · [IV-r](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1#device-heading) · [V](https://shivammahajan.com/?pokedexgen=black&open=1#device-heading) · [VI](https://shivammahajan.com/?pokedexgen=x&open=1#device-heading) · [VII](https://shivammahajan.com/?pokedexgen=sun-moon&open=1#device-heading) · [VIII](https://shivammahajan.com/?pokedexgen=sword-shield&open=1#device-heading) · [IX](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading)
+
+<details open>
+<summary><strong>I · Kanto — Red / Blue</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/red-open.svg" width="560" alt="Kanto Red / Blue original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
 
 <details>
-<summary><strong>Gen I · Kanto — Red / Blue</strong></summary>
-
-<a href="https://shivammahajan.com/?pokedexgen=red&amp;open=1#device-heading"><img src="dex-assets/red-open.svg" width="560" alt="Kanto Red / Blue original open device artwork; open interactive device"></a>
-
-[Open device](https://shivammahajan.com/?pokedexgen=red&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=red&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=red&open=1&dexReader=1#device-heading)
+<summary>PROFILE</summary>
 
 <details>
-<summary>Physical controls (23)</summary>
+<summary>SHIVAM MAHAJAN</summary>
 
-- [Back one level · back](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=back#device-heading)
-- [Main menu · menu](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=menu#device-heading)
-- [Open selected entry · entry](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=entry#device-heading)
-- [Change detail page · bezel](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=bezel#device-heading)
-- [Previous item · up](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=up#device-heading)
-- [Previous page · left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=left#device-heading)
-- [Next page · right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=right#device-heading)
-- [Next item · down](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=down#device-heading)
-- [Profile · key-1](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-1#device-heading)
-- [Moves · key-2](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-2#device-heading)
-- [Encounters · key-3](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-3#device-heading)
-- [Ribbons · key-4](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-4#device-heading)
-- [Dex · key-5](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-5#device-heading)
-- [Main menu · key-6](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-6#device-heading)
-- [Previous item · key-7](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-7#device-heading)
-- [Next item · key-8](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-8#device-heading)
-- [Open selected entry · key-9](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-9#device-heading)
-- [Back one level · key-10](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=key-10#device-heading)
-- [Previous page, white key · white-left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=white-left#device-heading)
-- [Next page, white key · white-right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=white-right#device-heading)
-- [Previous item, black key · aux-left](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=aux-left#device-heading)
-- [Next item, black key · aux-right](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=aux-right#device-heading)
-- [Power on or off · power](https://shivammahajan.com/?pokedexgen=red&open=1&dexControl=power#device-heading)
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
 
 </details>
 
 <details>
-<summary>Screen controls</summary>
+<summary>BY THE NUMBERS</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=red&open=1&dexAction=section-4&dexReader=1#device-heading)
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
 
 </details>
+
+
+</details>
+
 
 </details>
 
 <details>
-<summary><strong>Gen II · Johto — Gold / Silver</strong></summary>
-
-<a href="https://shivammahajan.com/?pokedexgen=gold&amp;open=1#device-heading"><img src="dex-assets/gold-open.svg" width="560" alt="Johto Gold / Silver original open device artwork; open interactive device"></a>
-
-[Open device](https://shivammahajan.com/?pokedexgen=gold&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=gold&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=gold&open=1&dexReader=1#device-heading)
+<summary>MOVES</summary>
 
 <details>
-<summary>Physical controls (8)</summary>
+<summary>PRODUCTIVITY CALLER</summary>
 
-- [Previous item · gold-dpad-up](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-up#device-heading)
-- [Next page · gold-dpad-right](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-right#device-heading)
-- [Next item · gold-dpad-down](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-down#device-heading)
-- [Previous page · gold-dpad-left](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=gold-dpad-left#device-heading)
-- [Back · small-oval](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=small-oval#device-heading)
-- [Open entry · round-left](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=round-left#device-heading)
-- [Main menu · small-oval-lower](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=small-oval-lower#device-heading)
-- [Open profile · round-right](https://shivammahajan.com/?pokedexgen=gold&open=1&dexControl=round-right#device-heading)
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
 
 </details>
 
-<details>
-<summary>Screen controls</summary>
-
-[Menu](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=gold&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-</details>
 
 </details>
 
 <details>
-<summary><strong>Gen III · Hoenn — Ruby / Sapphire</strong></summary>
+<summary>CHAINCODE</summary>
 
-<a href="https://shivammahajan.com/?pokedexgen=ruby&amp;open=1#device-heading"><img src="dex-assets/ruby-open.svg" width="560" alt="Hoenn Ruby / Sapphire original open device artwork; open interactive device"></a>
+**SOLIDITY / MERN / PYTHON**
 
-[Open device](https://shivammahajan.com/?pokedexgen=ruby&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=ruby&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexReader=1#device-heading)
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
 
 <details>
-<summary>Physical controls (7)</summary>
+<summary>Facts</summary>
 
-- [Previous item · ruby-disc-up](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-up#device-heading)
-- [Next page · ruby-disc-right](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-right#device-heading)
-- [Next item · ruby-disc-down](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-down#device-heading)
-- [Previous page · ruby-disc-left](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=ruby-disc-left#device-heading)
-- [Open entry · centre-green](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=centre-green#device-heading)
-- [Back · white-pill-left](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=white-pill-left#device-heading)
-- [Main menu · white-pill-right](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexControl=white-pill-right#device-heading)
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
 
 </details>
 
-<details>
-<summary>Screen controls</summary>
-
-[Menu](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=ruby&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-</details>
 
 </details>
 
 <details>
-<summary><strong>Gen IV · Sinnoh — Diamond / Pearl</strong></summary>
+<summary>QUIZDECK</summary>
 
-<a href="https://shivammahajan.com/?pokedexgen=diamond&amp;open=1#device-heading"><img src="dex-assets/diamond-open.svg" width="560" alt="Sinnoh Diamond / Pearl original open device artwork; open interactive device"></a>
+**REACT / WEBSOCKETS**
 
-[Open device](https://shivammahajan.com/?pokedexgen=diamond&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=diamond&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexReader=1#device-heading)
+Runs live multiplayer quizzes with at max 500 concurrent users.
 
 <details>
-<summary>Physical controls (7)</summary>
+<summary>Facts</summary>
 
-- [Previous item · diamond-dpad-up](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-up#device-heading)
-- [Next page · diamond-dpad-right](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-right#device-heading)
-- [Next item · diamond-dpad-down](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-down#device-heading)
-- [Previous page · diamond-dpad-left](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=diamond-dpad-left#device-heading)
-- [Open entry · green-round](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=green-round#device-heading)
-- [Back · silver-upper](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=silver-upper#device-heading)
-- [Main menu · silver-lower](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexControl=silver-lower#device-heading)
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
 
 </details>
 
-<details>
-<summary>Screen controls</summary>
-
-[Menu](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=diamond&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-</details>
 
 </details>
 
 <details>
-<summary><strong>Gen IV-r · Johto — HeartGold / SoulSilver</strong></summary>
+<summary>CIAM WAREHOUSE</summary>
 
-<a href="https://shivammahajan.com/?pokedexgen=heartgold&amp;open=1&amp;dexRemake=1#device-heading"><img src="dex-assets/heartgold-open.svg" width="560" alt="Johto HeartGold / SoulSilver original open device artwork; open interactive device"></a>
+**MORGAN STANLEY / TM01**
 
-[Open device](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=heartgold&open=0&dexRemake=1#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexReader=1#device-heading)
-
-Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
 
 <details>
-<summary>Screen controls</summary>
+<summary>Facts</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1&dexAction=section-4&dexReader=1#device-heading)
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
 
 </details>
 
+
 </details>
 
-<details>
-<summary><strong>Gen V · Unova — Black / White</strong></summary>
-
-<a href="https://shivammahajan.com/?pokedexgen=black&amp;open=1#device-heading"><img src="dex-assets/black-open.svg" width="560" alt="Unova Black / White original open device artwork; open interactive device"></a>
-
-[Open device](https://shivammahajan.com/?pokedexgen=black&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=black&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=black&open=1&dexReader=1#device-heading)
-
-<details>
-<summary>Physical controls (2)</summary>
-
-- [Open entry · centre-round](https://shivammahajan.com/?pokedexgen=black&open=1&dexControl=centre-round#device-heading)
-- [Toggle power · green-side](https://shivammahajan.com/?pokedexgen=black&open=1&dexControl=green-side#device-heading)
 
 </details>
 
 <details>
-<summary>Screen controls</summary>
+<summary>ENCOUNTERS</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=black&open=1&dexAction=section-4&dexReader=1#device-heading)
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
 
 </details>
+
 
 </details>
 
 <details>
-<summary><strong>Gen VI · Kalos — X / Y</strong></summary>
+<summary>CHITKARA UNIVERSITY</summary>
 
-<a href="https://shivammahajan.com/?pokedexgen=x&amp;open=1#device-heading"><img src="dex-assets/x-open.svg" width="560" alt="Kalos X / Y original open device artwork; open interactive device"></a>
+**COMPUTER SCIENCE &amp; ENGINEERING**
 
-[Open device](https://shivammahajan.com/?pokedexgen=x&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=x&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=x&open=1&dexReader=1#device-heading)
-
-Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
 
 <details>
-<summary>Screen controls</summary>
+<summary>Facts</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=x&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-[Scan again](https://shivammahajan.com/?pokedexgen=x&open=1&dexEffect=device-effect#device-heading)
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
 
 </details>
 
-</details>
-
-<details>
-<summary><strong>Gen VII · Alola — Sun / Moon</strong></summary>
-
-<a href="https://shivammahajan.com/?pokedexgen=sun-moon&amp;open=1#device-heading"><img src="dex-assets/sun-moon-open.svg" width="560" alt="Alola Sun / Moon original open device artwork; open interactive device"></a>
-
-[Open device](https://shivammahajan.com/?pokedexgen=sun-moon&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=sun-moon&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexReader=1#device-heading)
-
-Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
-
-<details>
-<summary>Screen controls</summary>
-
-[Menu](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-[Flip](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=device-effect#device-heading) · [Wave](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-react#device-heading) · [Curious](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-curious#device-heading) · [Surprise](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=rotom-surprised#device-heading) · [Pause motion](https://shivammahajan.com/?pokedexgen=sun-moon&open=1&dexEffect=pause-motion#device-heading)
 
 </details>
+
 
 </details>
 
 <details>
-<summary><strong>Gen VIII · Galar — Sword / Shield</strong></summary>
-
-<a href="https://shivammahajan.com/?pokedexgen=sword-shield&amp;open=1#device-heading"><img src="dex-assets/sword-shield-open.svg" width="560" alt="Galar Sword / Shield original open device artwork; open interactive device"></a>
-
-[Open device](https://shivammahajan.com/?pokedexgen=sword-shield&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=sword-shield&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexReader=1#device-heading)
-
-Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
+<summary>RIBBONS</summary>
 
 <details>
-<summary>Screen controls</summary>
+<summary>CORE CONTRIBUTOR</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexAction=section-4&dexReader=1#device-heading)
+**WIKIMEDIA**
 
-[Flip](https://shivammahajan.com/?pokedexgen=sword-shield&open=1&dexEffect=device-effect#device-heading)
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
 
 </details>
+
 
 </details>
 
 <details>
-<summary><strong>Gen IX · Paldea — Scarlet / Violet</strong></summary>
+<summary>ENDURANCE</summary>
 
-<a href="https://shivammahajan.com/?pokedexgen=scarlet-violet&amp;open=1#device-heading"><img src="dex-assets/scarlet-violet-open.svg" width="560" alt="Paldea Scarlet / Violet original open device artwork; open interactive device"></a>
+**1001 DAYS OF CODE**
 
-[Open device](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading) · [Close / lock](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=0#device-heading) · [Readable view](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexReader=1#device-heading)
-
-Navigation uses the real touchscreen/reader controls; no invented hardware buttons.
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
 
 <details>
-<summary>Screen controls</summary>
+<summary>Facts</summary>
 
-[Menu](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=menu&dexReader=1#device-heading) · [Previous item](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=up&dexReader=1#device-heading) · [Next item](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=down&dexReader=1#device-heading) · [Previous page](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=left&dexReader=1#device-heading) · [Next page](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=right&dexReader=1#device-heading) · [Open entry](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=confirm&dexReader=1#device-heading) · [Back](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=back&dexReader=1#device-heading) · [Power](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=power&dexReader=1#device-heading) · [Profile](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-0&dexReader=1#device-heading) · [Moves](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-1&dexReader=1#device-heading) · [Encounters](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-2&dexReader=1#device-heading) · [Ribbons](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-3&dexReader=1#device-heading) · [Dex](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexAction=section-4&dexReader=1#device-heading)
-
-[Flip](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1&dexEffect=device-effect#device-heading)
-
-</details>
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
 
 </details>
 
-Original portfolio artwork. Live device controls open on the portfolio.
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=red&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>II · Johto — Gold / Silver</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/gold-open.svg" width="560" alt="Johto Gold / Silver original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=gold&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>III · Hoenn — Ruby / Sapphire</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/ruby-open.svg" width="560" alt="Hoenn Ruby / Sapphire original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=ruby&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>IV · Sinnoh — Diamond / Pearl</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/diamond-open.svg" width="560" alt="Sinnoh Diamond / Pearl original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=diamond&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>IV-r · Johto — HeartGold / SoulSilver</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/heartgold-open.svg" width="560" alt="Johto HeartGold / SoulSilver original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=heartgold&open=1&dexRemake=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>V · Unova — Black / White</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/black-open.svg" width="560" alt="Unova Black / White original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=black&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>VI · Kalos — X / Y</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/x-open.svg" width="560" alt="Kalos X / Y original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=x&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>VII · Alola — Sun / Moon</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/sun-moon-open.svg" width="560" alt="Alola Sun / Moon original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=sun-moon&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>VIII · Galar — Sword / Shield</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/sword-shield-open.svg" width="560" alt="Galar Sword / Shield original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=sword-shield&open=1#device-heading)
+
+</details>
+
+<details>
+<summary><strong>IX · Paldea — Scarlet / Violet</strong></summary>
+
+<details open>
+<summary><img src="dex-assets/scarlet-violet-open.svg" width="560" alt="Paldea Scarlet / Violet original Pokédex"><br>Open / close portfolio screen</summary>
+
+**MAIN MENU**
+
+<details>
+<summary>PROFILE</summary>
+
+<details>
+<summary>SHIVAM MAHAJAN</summary>
+
+**SOFTWARE DEVELOPER**
+
+Builds unique software and doing 2002 days of code.
+
+<details>
+<summary>Facts</summary>
+
+- DRAGON / STEEL
+- HUMANOID POKÉMON
+- STATUS · RELEASED
+
+</details>
+
+[GitHub](https://github.com/smresponsibilities)
+[LinkedIn](https://www.linkedin.com/in/mahajanshivam/)
+
+</details>
+
+<details>
+<summary>BY THE NUMBERS</summary>
+
+**COUNTS FROM HIS RESUME**
+
+1,200-day coding streak. 425 test suites. 5 million events. 2,600 algorithmic problems solved.
+
+<details>
+<summary>Facts</summary>
+
+- 1,200+DAY STREAK
+- 5M+ EVENTS
+- 2,600 DSA PROBLEMS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>MOVES</summary>
+
+<details>
+<summary>PRODUCTIVITY CALLER</summary>
+
+**KOTLIN / JETPACK COMPOSE**
+
+Replaces push notifications with native phone calls as reminders. For quick adding tasks made a NLP pipeline of 80+ patterns cuts manual entry 75%.
+
+<details>
+<summary>Facts</summary>
+
+- 25,000+ LINES
+- 425+ TEST SUITES
+- +significant% TASK COMPLETION
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHAINCODE</summary>
+
+**SOLIDITY / MERN / PYTHON**
+
+Coding platform that validates code originality with Gemini AI at 95%+ accuracy and mints it as NFTs.
+
+<details>
+<summary>Facts</summary>
+
+- 15+ REST APIS
+- 3 SOLIDITY CONTRACTS
+- 3RD / 200+ TEAMS
+
+</details>
+
+
+</details>
+
+<details>
+<summary>QUIZDECK</summary>
+
+**REACT / WEBSOCKETS**
+
+Runs live multiplayer quizzes with at max 500 concurrent users.
+
+<details>
+<summary>Facts</summary>
+
+- 500 CONCURRENT USERS
+- 31 MS AVG RESPONSE
+- ARCHIVED · DEC 2024
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CIAM WAREHOUSE</summary>
+
+**MORGAN STANLEY / TM01**
+
+Moves Kafka events through PySpark into Snowflake. Accepts zero row-count tolerance and enables clients.
+
+<details>
+<summary>Facts</summary>
+
+- 5M+ KAFKA EVENTS
+- 4 PYSPARK WORKFLOWS
+- 135 AUTOMATED ROLE GRANTS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENCOUNTERS</summary>
+
+<details>
+<summary>MORGAN STANLEY</summary>
+
+**TECHNOLOGY APPRENTICE**
+
+Intialized CIAM Data warehouse with infrastructure across Kafka, PySpark, Snowflake and used mTLS and RBAC. Processed more than 5 million events with zero row-count tolerance and enabled clients to see their events in real time. Completed apprenticeship in August 2026.
+
+<details>
+<summary>Facts</summary>
+
+- AUG 2025 – AUG 2026
+- NEST BALL · ON-CAMPUS
+- KAFKA / PYSPARK / SNOWFLAKE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>CHITKARA UNIVERSITY</summary>
+
+**COMPUTER SCIENCE &amp; ENGINEERING**
+
+Studied computer science from 2022 to 2026 and had a lot of fun. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- BE · 2022–2026
+- CGPA · 9.35 / 10
+- DEAN’S LIST
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>RIBBONS</summary>
+
+<details>
+<summary>CORE CONTRIBUTOR</summary>
+
+**WIKIMEDIA**
+
+Merged a change into MediaWiki core. Selected from over 260 applicants.
+
+<details>
+<summary>Facts</summary>
+
+- ROAD TO WIKI
+- COHORT 1
+- CORE MEDIAWIKI PR
+
+</details>
+
+
+</details>
+
+<details>
+<summary>ENDURANCE</summary>
+
+**1001 DAYS OF CODE**
+
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept a 1,200-day coding streak and still growing.
+
+<details>
+<summary>Facts</summary>
+
+- CO-FOUNDER
+- 2,002 COMMUNITY DAYS
+- 1,200+ DAY STREAK
+
+</details>
+
+
+</details>
+
+<details>
+<summary>TOURNAMENT</summary>
+
+**HACKINDIA REGIONALS**
+
+Led a team of four. Placed third among more than 200 teams.
+
+<details>
+<summary>Facts</summary>
+
+- CHAINCODE
+- TEAM OF 4
+- 3RD PLACE
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PROBLEM SOLVER</summary>
+
+**LEETCODE + CODEFORCES**
+
+Solved over 2,600 algorithmic problems. LeetCode 1,900+ and Codeforces 700+.
+
+<details>
+<summary>Facts</summary>
+
+- 2,600+ PROBLEMS
+- LEETCODE 1,900+
+- CODEFORCES 700+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEAN'S LIST</summary>
+
+**CHITKARA UNIVERSITY**
+
+Named to the Dean's List every year from 2022 to 2026. Graduated with a 9.35 CGPA.
+
+<details>
+<summary>Facts</summary>
+
+- 2022–2026
+- CGPA · 9.35 / 10
+- 4 CONSECUTIVE YEARS
+
+</details>
+
+
+</details>
+
+
+</details>
+
+<details>
+<summary>DEX</summary>
+
+<details>
+<summary>001 · SHIVAM</summary>
+
+**OWNER ENTRY**
+
+Shivam Mahajan is the first registered developer in SM’s Dex.
+
+<details>
+<summary>Facts</summary>
+
+- @SMRESPONSIBILITIES
+- DRAGON / STEEL
+- SOFTWARE DEVELOPER
+
+</details>
+
+
+</details>
+
+<details>
+<summary>002 · RIYASAINII448</summary>
+
+**FAIRY / WATER**
+
+i code and i try to add whimsy to it, trying to turn my ideas into things that work.
+
+<details>
+<summary>Facts</summary>
+
+- @RIYASAINII448
+- AMAZING POKEMON
+- STATUS · UNCAUGHT
+- I Love Cheese, Chocolates And The Color Pink.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>003 · NITISHMEHAN</summary>
+
+**STEEL / DRAGON**
+
+Builds weird tools. Keeps every system under stress on edge.
+
+<details>
+<summary>Facts</summary>
+
+- @NITISHMEHAN
+- DEV POKEMON 😀
+- STATUS · CAUGHT
+- —
+
+</details>
+
+
+</details>
+
+<details>
+<summary>004 · SHIVAMBAJPAI04</summary>
+
+**DRAGON / PSYCHIC**
+
+Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.
+
+<details>
+<summary>Facts</summary>
+
+- @SHIVAMBAJPAI04
+- THE GOD POKEMON
+- STATUS · CAUGHT
+- ???????????????
+
+</details>
+
+
+</details>
+
+<details>
+<summary>005 · ANMOL0127</summary>
+
+**PSYCHIC / DARK**
+
+It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.
+
+<details>
+<summary>Facts</summary>
+
+- @ANMOL0127
+- PESSIMIST POKEMON
+- STATUS · CAUGHT
+- It Doesn'T Need An Enemy To Hurt Itself. Its Mind Has Memorized Exactly Where Every Old Wound Is.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>006 · SANYA0312</summary>
+
+**PSYCHIC / WATER**
+
+Entertains everyone keeping the energy high. Can be dangerous when hungry.
+
+<details>
+<summary>Facts</summary>
+
+- @SANYA0312
+- ENTERTAINER POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>007 · ABHINAVGUPTA-012</summary>
+
+**FLYING / PSYCHIC**
+
+Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days
+
+<details>
+<summary>Facts</summary>
+
+- @ABHINAVGUPTA-012
+- INVENTOR POKEMON
+- STATUS · CAUGHT
+- Mitochondria Is The Powerhouse Of The Cell.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>008 · PULKITGXRG</summary>
+
+**STEEL / FIRE**
+
+Stackrunner is a software developer who loves building products end to end.
+
+<details>
+<summary>Facts</summary>
+
+- @PULKITGXRG
+- STACKRUNNER POKEMON
+- STATUS · CAUGHT
+- Likes Weekends!
+
+</details>
+
+
+</details>
+
+<details>
+<summary>009 · MRJD-BYTE</summary>
+
+**PSYCHIC**
+
+Whatever catches the imagination eventually becomes the next project.
+
+<details>
+<summary>Facts</summary>
+
+- @MRJD-BYTE
+- CHILL POKEMON
+- STATUS · UNCAUGHT
+- I Look Normal But I Like Black Tea More Than Black Coffeee.
+
+</details>
+
+
+</details>
+
+<details>
+<summary>010 · THARUKESH288</summary>
+
+**ELECTRIC / BUG**
+
+Build break learn repeat
+
+<details>
+<summary>Facts</summary>
+
+- @THARUKESH288
+- BACKEND POKÈMON
+- STATUS · RELEASED
+
+</details>
+
+
+</details>
+
+<details>
+<summary>011 · MOHIT-JPG-DOT</summary>
+
+**PSYCHIC / WATER**
+
+&quot;I don't need Stress ,it needs me!!!&quot; &quot;I love making weird sites&quot;
+
+<details>
+<summary>Facts</summary>
+
+- @MOHIT-JPG-DOT
+- HUMAN
+- STATUS · UNCAUGHT
+- Always With U For Eating Icecream
+
+</details>
+
+
+</details>
+
+<details>
+<summary>PUBLIC ROSTER</summary>
+
+**11 REGISTERED DEVELOPERS**
+
+Approved developer entries live here inside every Pokédex. Add Pokémon submits the next entry for review.
+
+<details>
+<summary>Facts</summary>
+
+- 001 · SHIVAM MAHAJAN
+- 002 · RIYASAINII448
+- 003 · NITISHMEHAN
+- 004 · SHIVAMBAJPAI04
+
+</details>
+
+
+</details>
+
+
+</details>
+
+
+</details>
+
+[Full motion and physical controls](https://shivammahajan.com/?pokedexgen=scarlet-violet&open=1#device-heading)
+
+</details>
+
 <!-- DEX-GALLERY:END -->
-
-</details>
 
 [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
 
