@@ -1,18 +1,15 @@
-# Pokédex profile handoff
+# Clickable Pokédex — GitHub-native navigation
 
-## Source
-Original ten open SVGs and exported manifest are pinned in dex-assets/source-lock.json. The content snapshot in scripts/dex-content.mjs comes from portfolio commit f3b8d9eab4f4a0f136ed4f33184a2a1276f15677. No artwork was regenerated or edited.
+## References and tradeoff
+- https://blog.jse.li/posts/markdown/ — responsive sliced image controls.
+- https://devpost.com/software/github-readme-chess — clickable board, backend redirect and repository commits.
+- https://github.com/marcizhu/readme-chess — issue-based approach, rejected.
+- https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Scripting — SVG images are non-interactive internally.
 
-## Native interaction
-The README uses native details/summary for generation selection, image-based open/close, section selection, entry descriptions and facts. These interactions stay on the same page; no issue creation, backend, login requirement, redirect, global shared state or GitHub Actions runtime. All five portfolio sections and 25 bundled entries are present per generation. The first generation opens by default. Independent disclosure states can stay open together; this is not the portfolio's arbitrary reducer or animated mechanical controls. The full original interactive renderer remains an optional separate link per generation.
+This implementation uses linked SVG crops instead of SVG-internal event handlers. Every press chooses a deterministic, pre-rendered next GitHub Markdown state, rather than opening an issue or changing globally shared state. The state is in the URL. It does navigate to another GitHub file page; it does not claim to be an in-place JS renderer. It avoids backend credentials, image cache invalidation, and public repository writes per click.
 
-The previous issue-driven workflow and state files are removed, not disabled. No public workflow can mutate README state in response to these controls.
+## Source and behavior
+The ten original open art blobs and manifest are unchanged; cropped derivatives preserve original coordinate geometry. The content and reducer are copied from the portfolio. Menu selection resets the irrelevant item index, and the static closed view blanks the screen rather than animating mechanical parts. The side display is a static dark backing. Device effects and actual drag gestures still require the portfolio. Screen rows are individually clickable; all 47 physical controls are bound from the manifest. Generation changes preserve the selected state. The original portfolio is always available separately.
 
-## References
-- https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections
-- https://github.com/marcizhu/readme-chess (uses submitted issues; rejected for this requirement)
-- https://blog.jse.li/posts/markdown/ (sliced-image links and backend redirects; shared state and caching)
-- https://github.com/qvd808/readme-onclick-animation (redirect and Camo-based image changes; best-effort caching)
-
-## Verification
-Run node scripts/render-dex-gallery.mjs --check and node scripts/check-dex-assets.mjs. Verify real GitHub rendering with keyboard and mobile taps before merging. No issue-dependent deployment prerequisite. Full physical control behavior is only on the portfolio.
+## Generation
+Run node scripts/build-dex-nav.mjs then node scripts/build-dex-nav.mjs --check and node scripts/check-dex-assets.mjs. The draft-only workflow builds and commits the generated pages on its own branch, without touching main. GitHub desktop/mobile visual acceptance and actual pointer testing remain necessary; static graph validation is not browser certification.

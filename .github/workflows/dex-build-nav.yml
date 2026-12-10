@@ -1,0 +1,31 @@
+name: Generate clickable Pokédex states
+on:
+  push:
+    branches: [feat/github-dex-controls-20261211]
+    paths:
+      - 'scripts/build-dex-nav.mjs'
+      - 'scripts/dex-content.mjs'
+      - '.github/workflows/dex-build-nav.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.repository == 'smresponsibilities/smresponsibilities'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-dex-nav.mjs
+      - run: node scripts/check-dex-assets.mjs
+      - run: node scripts/build-dex-nav.mjs --check
+      - name: Publish generated state pages to draft branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md dex-play
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'build(dex): publish deterministic clickable device state graph'
+          git push origin HEAD:feat/github-dex-controls-20261211
