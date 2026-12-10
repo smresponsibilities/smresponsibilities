@@ -1,0 +1,12 @@
+{
+  "revision": 0,
+  "device": "red",
+  "open": true,
+  "screen": {
+    "section": 0,
+    "item": 0,
+    "mode": "menu",
+    "page": 0,
+    "power": true
+  }
+}

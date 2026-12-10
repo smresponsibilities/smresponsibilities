@@ -38,3 +38,7 @@ Website handoff: https://github.com/smresponsibilities/smresponsibilities.github
 ## Portfolio fidelity
 
 The README uses the original artwork, compact generation selector and native expandable previews. All interactions point to the original portfolio homepage renderer at `/#device-heading`, with the appropriate generation query parameters. No custom project shortcuts or share controls. GitHub cannot host the live renderer inline.
+
+## GitHub-native stateful controls
+
+Inspired by https://github.com/timburgan/timburgan and https://github.com/marcizhu/readme-chess. Prefilled issue titles carry an allowlisted action and expected revision. The default-branch workflow validates, applies the original portfolio reducer, overlays the original SVG screen aperture, commits shared state and closes the issue. No portfolio redirect is needed for these controls. Signed-in visitors must submit an issue and refresh; state is shared, not per visitor. Lock blanks the screen rather than animating the shell; motion effects are available on the portfolio only. The issue workflow activates only after merge to the default branch; issues must be enabled and Actions must be allowed to push. Concurrent/stale inputs are rejected, and GitHub concurrency can supersede queued runs. No original asset changes. Source content snapshot: portfolio commit f3b8d9eab4f4a0f136ed4f33184a2a1276f15677.

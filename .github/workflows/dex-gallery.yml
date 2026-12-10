@@ -18,3 +18,5 @@ jobs:
           node-version: '22'
       - run: node scripts/render-dex-gallery.mjs --check
       - run: node scripts/check-dex-assets.mjs
+      - run: node --test scripts/dex-live.test.mjs
+      - run: node scripts/dex-live.mjs --check
