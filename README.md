@@ -106,4 +106,4 @@ B.E. Computer Science, Chitkara University · 9.35/10 CGPA.
 
 [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan)
 
-[![Profile views](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20views&color=dc4056&extraCount=1974)](https://github.com/smresponsibilities)
+[![Profile hits](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20hits&color=dc4056)](https://github.com/smresponsibilities)
