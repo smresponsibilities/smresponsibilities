@@ -1,4 +1,4 @@
-import {readFile,writeFile,mkdir,rm,readdir} from 'node:fs/promises';
+import {readFile,writeFile,mkdir,rm,readdir,access} from 'node:fs/promises';
 import {dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
@@ -37,6 +37,9 @@ function next(s,action){
   return canonical({...reduce(s,action),open:s.open});
 }
 const files=new Map();
+const reusePrimary=process.argv.includes('--reuse-primary');
+const existingPrimary=new Set(),oldGuideFiles=new Set();
+const knownFile=p=>files.has(p)||existingPrimary.has(p);
 const output=(path,content)=>{const prior=files.get(path);if(prior!==undefined){assert.ok(Buffer.isBuffer(prior)&&Buffer.isBuffer(content)?prior.equals(content):prior===content,'hash collision '+path);return path;}files.set(path,content);return path;};
 const art=(svg)=>output('dex-play/art/'+hash(svg)+'.svg',svg);
 const svg=(box,body)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+box.w+'" height="'+box.h+'" viewBox="'+[box.x,box.y,box.w,box.h].join(' ')+'">'+body+'</svg>';
@@ -46,8 +49,28 @@ const svg=(box,body)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+box.w+'"
 const rasterScale=2,rasterCache=new Map(),rawCropCache=new Map();
 let rasterBrowser,rasterPage;
 const boxKey=b=>[b.x,b.y,b.w,b.h].join('-');
-async function rasterMaster(d,whole,rows){
+async function rasterMaster(d,whole,rows,s){
   if(rasterCache.has(whole))return rasterCache.get(whole);
+  if(reusePrimary){
+    // Guide-only regeneration: use the exact already verified primary master and tile references.
+    // Fail closed if screen content, layout geometry or primary art changed.
+    const file=pagePath(d,s),old=await readFile(file,'utf8');
+    const reference=old.match(/<!-- DEX-REFERENCE: ([^ ]+) -->/)?.[1];
+    const masterPath=old.match(/<!-- DEX-RASTER-REFERENCE: ([^ ]+) -->/)?.[1];
+    assert.equal(reference,whole,'primary SVG changed; run full render '+file);
+    assert.equal(await readFile(whole,'utf8'),files.get(whole),'primary SVG bytes changed '+file);
+    assert.match(masterPath||'',/^dex-play\/raster\/[a-f0-9]{24}\.png$/);
+    const tiles=new Map();
+    for(const m of old.matchAll(/<img src="\.\.\/\.\.\/tiles\/([a-f0-9]{24}-([\d]+)-([\d]+)-([\d]+)-([\d]+)\.png)"/g)){
+      const key=m.slice(2,6).join('-'),path='dex-play/tiles/'+m[1];
+      assert.ok(!tiles.has(key),'duplicate existing tile '+file+' '+key);
+      tiles.set(key,path);existingPrimary.add(path);
+    }
+    assert.equal(tiles.size,rows.flat().length,'tile count changed '+file);
+    for(const b of rows.flat())assert.ok(tiles.has(boxKey(b)),'tile geometry changed '+file+' '+boxKey(b));
+    existingPrimary.add(masterPath);
+    const result={masterPath,tiles};rasterCache.set(whole,result);return result;
+  }
   if(!rasterPage){
     rasterBrowser=await chromium.launch({headless:true,...(process.env.DEX_CHROMIUM_EXECUTABLE?{executablePath:process.env.DEX_CHROMIUM_EXECUTABLE}:{})});
     rasterPage=await rasterBrowser.newPage();
@@ -218,7 +241,7 @@ async function devicePage(d,s,root,rows,original,guide){
   const lines=[];
   const master=original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('');
   const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},master));
-  const raster=s.open?await rasterMaster(d,whole,rows):null;
+  const raster=s.open?await rasterMaster(d,whole,rows,s):null;
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
   const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
   const primaryLabel=!s.open?motion.open:!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
@@ -296,6 +319,7 @@ try{
     const {rows,original,guide}=sources.get(d.id);
     for(const s of states){
       const path=pagePath(d,s);
+      if(reusePrimary){const old=await readFile(path,'utf8'),m=old.match(/<img src="\.\.\/\.\.\/(art\/[a-f0-9]{24}\.svg)"[^>]*alt="(?:Numbered diagram of |Button guide diagram of )/);if(m)oldGuideFiles.add('dex-play/'+m[1]);}
       output(path,'# SM’S DEX\n\n'+await devicePage(d,s,false,rows,original,guide)+'\n');
     }
     console.log('Rendered '+d.id+' — '+rasterCache.size+' unique master images so far');
@@ -307,7 +331,7 @@ const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
 const nextReadme=readme.replace(/\[Play the interactive Pokédex on my portfolio\]\(https:\/\/shivammahajan\.com\/\)\n\nTap the device to open the interactive portfolio\. GitHub section links also work without leaving GitHub\.\n\n/,'').replace(pattern,()=>gallery);
-const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length,rasterMasters:rasterCache.size,rasterTiles:rawCropCache.size};
+const summary={reusePrimary,devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length,rasterMasters:rasterCache.size,rasterTiles:rawCropCache.size};
 const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Button guide diagram of '),'missing annotated artwork '+path);
@@ -315,13 +339,13 @@ const verifyInternal=(body,path)=>{
   for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
 };
 verifyInternal(gallery,'README gallery');
-for(const match of gallery.matchAll(/(?:src|href)="(dex-play\/[^"]+)"/g))assert.ok(files.has(match[1]),'missing root target '+match[1]);
+for(const match of gallery.matchAll(/(?:src|href)="(dex-play\/[^"]+)"/g))assert.ok(knownFile(match[1]),'missing root target '+match[1]);
 assert.ok(!gallery.includes('/blob/main/'),'root navigation must preserve the viewing ref');
 for(const [path,body] of files){
   if(!path.endsWith('.md'))continue;
   verifyInternal(body,path);
   for(const match of body.matchAll(/(?:src|href)="(\.\.\/\.\.\/[^"]+)"/g)){
-    const target=match[1].replace(/^\.\.\/\.\.\//,'dex-play/');assert.ok(files.has(target),'missing '+target);
+    const target=match[1].replace(/^\.\.\/\.\.\//,'dex-play/');assert.ok(knownFile(target),'missing '+target);
   }
 }
 assert.equal(summary.hardware,47);
@@ -330,7 +354,11 @@ if(check){
   assert.equal(readme,nextReadme,'README stale');
   for(const [path,body] of files){if(Buffer.isBuffer(body))assert.ok((await readFile(path)).equals(body),'stale binary '+path);else assert.equal(await readFile(path,'utf8'),body,'stale '+path);}
 }else{
-  await rm('dex-play',{recursive:true,force:true});
+  if(!reusePrimary)await rm('dex-play',{recursive:true,force:true});
+  else{
+    for(const path of existingPrimary)await access(path);
+    for(const path of oldGuideFiles)if(!files.has(path)&&!existingPrimary.has(path))await rm(path,{force:true});
+  }
   for(const [path,body] of files){await mkdir(dirname(path),{recursive:true});await writeFile(path,body);}
   await writeFile('README.md',nextReadme);
 }

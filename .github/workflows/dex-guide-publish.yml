@@ -32,13 +32,14 @@ jobs:
       - name: Regenerate and validate
         run: |
           node scripts/check-dex-movement.mjs
-          node scripts/build-dex-nav.mjs
+          node scripts/build-dex-nav.mjs --reuse-primary
           node scripts/check-dex-state-graph.mjs
           node scripts/check-dex-button-guide.mjs
           node scripts/capture-dex-button-guides.mjs
       - name: Assert primary artwork and slicing geometry are unchanged
         run: |
           git diff --exit-code -- dex-assets dex-motion.gif dex-preview.png dex-preview.svg profile-assets tech-assets dex-play/raster dex-play/tiles
+          test -z "$(git ls-files --others --exclude-standard -- dex-play/raster dex-play/tiles)"
       - name: Publish only generated guide changes
         run: |
           set -euo pipefail
