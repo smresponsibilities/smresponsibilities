@@ -18,17 +18,20 @@ Previously a Technology Apprentice at Morgan Stanley, where I worked on a CIAM w
 Explore my work through an original Pokédex design. Start with **Projects** in the device menu; no Pokémon knowledge needed. The controls navigate between GitHub pages.
 
 <!-- DEX-GALLERY:START -->
-**Choose a generation:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
-
 **Kanto · Red / Blue** · Main menu
+
+**Start here:** [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
 <p align="center"><a href="dex-play/pages/red/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-**Explore my portfolio:** [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
-
-Choose a section above. All controls stay on GitHub; no sign-in required.
-
 [Close / lock](dex-play/pages/red/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+<details>
+<summary>Switch device — all ten original designs</summary>
+
+**Choose a generation:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
+
+</details>
 
 <details>
 <summary><strong>How to use this device — annotated controls</strong></summary>
