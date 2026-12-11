@@ -1,0 +1,42 @@
+name: Intact Dex player browser acceptance
+on:
+  push:
+    branches: [fix/profile-spacing-project-logos]
+    paths: ['scripts/dex-player-template.html','scripts/build-dex-player.mjs','scripts/check-dex-player.mjs','scripts/build-dex-nav.mjs','.github/workflows/dex-player.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  player:
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-dex-nav.mjs
+      - run: node scripts/build-dex-player.mjs
+      - uses: actions/upload-artifact@v4
+        if: matrix.engine == 'chromium' && matrix.viewport == 'desktop'
+        with:
+          name: intact-dex-player
+          path: .scratch/dex-player
+          include-hidden-files: true
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-player.mjs
+        env:
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: intact-player-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-player-evidence
+          include-hidden-files: true

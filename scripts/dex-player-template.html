@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SM’S DEX</title>
+<style>
+*{box-sizing:border-box}body{font:16px system-ui,sans-serif;margin:0;color:#24292f;background:#fff}main{max-width:960px;margin:auto;padding:16px}h1{font-size:1.4rem;margin:0 0 12px}#generations,#controls,#entries{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}button{font:inherit;touch-action:manipulation;cursor:pointer;border:1px solid #a8b0b8;border-radius:5px;background:#fff;color:inherit;padding:8px 12px}button[aria-current=true]{background:#24292f;color:#fff}#device{position:relative;width:100%;line-height:0}#art{display:block;width:100%;height:auto}#hotspots{position:absolute;inset:0}#hotspots button{position:absolute;background:transparent;border:0;border-radius:0;padding:0;margin:0}#hotspots button:focus-visible{outline:2px solid #008cff;background:#008cff20}#hotspots button:hover{background:#ffffff15}a{color:#0759ad}#status{font-weight:600}@media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}button{background:#161b22;border-color:#58616b}button[aria-current=true]{background:#e6edf3;color:#111}a{color:#8bbfff}}
+</style></head><body><main><h1>SM’S DEX</h1><div id="generations"></div><p id="status" aria-live="polite"></p><div id="device"><img id="art" alt="Pokédex"><div id="hotspots"></div></div><div id="entries"></div><div id="controls"></div><section id="readout"></section><p><a href="https://github.com/smresponsibilities">Return to GitHub profile</a></p></main><script>
+const model=/*MODEL*/;
+const $=id=>document.getElementById(id);
+let device=model.devices[0],state='m-0-0-0-on-open';
+function button(parent,label,fn,attributes={}){const b=document.createElement('button');b.type='button';b.textContent=label;for(const [k,v] of Object.entries(attributes))b.setAttribute(k,v);b.addEventListener('click',fn);parent.append(b);return b}
+function go(target){state=target;render()}
+function render(){
+ const current=model.states[device.id][state], [mode,section,item,page,power,open]=state.split('-'),sec=model.sections[+section];
+ if(!current)throw Error('Unknown state '+state);
+ document.documentElement.dataset.device=device.id;document.documentElement.dataset.state=state;
+ $('status').textContent=device.region+' · '+device.games+' · '+(open==='closed'?'Closed':power==='off'?'Powered off':mode==='m'?'Main menu':sec.name);
+ const art=$('art');art.src=current.src;art.width=device.width;art.height=device.height;art.alt=device.region+' '+device.games+' Pokédex';
+ for(const id of ['generations','hotspots','entries','controls','readout'])$(id).replaceChildren();
+ for(const d of model.devices)button($('generations'),d.generation,()=>{device=d;render()},{'aria-current':String(d.id===device.id)});
+ for(const z of current.zones){const b=button($('hotspots'),'',()=>go(z.target),{'aria-label':z.label,title:z.label,'data-action':z.action,'data-kind':z.kind});Object.assign(b.style,{left:z.x/device.width*100+'%',top:z.y/device.height*100+'%',width:z.w/device.width*100+'%',height:z.h/device.height*100+'%'});}
+ const action=(parent,label,a)=>button(parent,label,()=>go(current.commands[a]));
+ if(open==='open'&&power==='on'){
+  if(mode==='m')model.sections.forEach((x,i)=>action($('entries'),x.name,'row:'+i));
+  if(mode==='l')sec.items.forEach((x,i)=>action($('entries'),x.name,'row:'+i));
+  if(mode==='d'){const e=sec.items[+item],h=document.createElement('h2'),p=document.createElement('p');h.textContent=e.name;p.textContent=page==='1'?e.facts.join(' · '):e.copy;$('readout').append(h,p)}
+  for(const [label,a] of [['Previous','up'],['Next','down'],['Open','confirm'],['Back','back'],['Menu','menu'],['Page','right']])action($('controls'),label,a);
+ }
+ action($('controls'),open==='open'?'Close / lock':'Open / unlock','toggle');
+ if(open==='open')action($('controls'),power==='on'?'Power off':'Power on','power');
+ action($('controls'),'Reset','reset');
+}
+render();
+</script></body></html>
