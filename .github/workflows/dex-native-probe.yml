@@ -1,0 +1,35 @@
+name: Native Dex rendering experiments
+on:
+  push:
+    branches: [fix/profile-spacing-project-logos]
+    paths: ['docs/dex-native-probe.md','docs/dex-native-slices.md','scripts/check-dex-native-probe.mjs','.github/workflows/dex-native-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-native-probe.mjs
+        env:
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-probe-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-probe
+          include-hidden-files: true
