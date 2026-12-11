@@ -33,3 +33,7 @@ The profile has a motion preview immediately after the device gallery. Draft CI 
 ## Capture checkpoint
 
 Run 48759707373 successfully exercised all 47 native physical clicks and all ten desktop slider/open/close journeys, producing 220 real renderer frames. GIF encoding then failed because ffmpeg was absent from the runner; explicitly install the encoder and retain frames in the artifact. Run 48759512376 passed four of six actual GitHub browser configurations; two WebKit failures involved image measurement during DOM replacement. Measure the visible image and its article atomically before asserting containment; this is not a waiver of rendering acceptance.
+
+## Human-readable control annotations
+
+Every linked physical control, screen row and utility action now carries a descriptive title. Each generation has a separate numbered original-art diagram with collision-avoiding callout badges and a matching legend, including all 47 authored hardware controls and ten screen references. Descriptions are based on the reducer, not guessed hardware behavior. The main device art is unchanged. The guide is available without hover on mobile; native GitHub title rendering is subject to GitHub sanitization and client support. The screenshot/gesture GIF remains below the interactive area.
