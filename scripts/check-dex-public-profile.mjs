@@ -179,9 +179,9 @@ async function deviceSuite(ref,d){
    if(scope==='smoke'&&j>0)break;
    const detail=expected(list,'row:'+j), facts=expected(detail,'right');
    await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'illustrated entry '+item.name,article().locator('img[alt^="Dex control: Screen row:'+j+' "]').first()));
-   await stateClick(ref,d,facts,'illustrated facts',article().locator('img[alt="Dex control: PAGE ›"]').first());
-   await stateClick(ref,d,detail,'illustrated description',article().locator('img[alt="Dex control: PAGE ›"]').first());
-   await stateClick(ref,d,expected(detail,'back'),'illustrated back',article().locator('img[alt="Dex control: ‹ BACK"]').first());
+   await stateClick(ref,d,facts,'illustrated facts',article().locator('img[alt^="Dex control: Screen right "]').first());
+   await stateClick(ref,d,detail,'illustrated description',article().locator('img[alt^="Dex control: Screen right "]').first());
+   await stateClick(ref,d,expected(detail,'back'),'illustrated back',article().locator('img[alt^="Dex control: Screen back "]').first());
   }
  }
  for(const target of devices){
