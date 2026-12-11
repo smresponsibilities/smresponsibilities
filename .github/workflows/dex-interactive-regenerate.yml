@@ -1,0 +1,77 @@
+name: Regenerate interactive Dex pages
+on:
+  push:
+    branches: [fix/profile-spacing-project-logos]
+    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', '.github/workflows/dex-interactive-regenerate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dex-interactive-regenerate
+  cancel-in-progress: false
+jobs:
+  regenerate:
+    if: github.ref == 'refs/heads/fix/profile-spacing-project-logos'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    outputs:
+      head: ${{ steps.commit.outputs.head }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/build-dex-nav.mjs
+      - run: node scripts/build-dex-nav.mjs --check
+      - run: node scripts/check-dex-state-graph.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-dex-state-graph
+          path: .scratch/dex-graph
+          include-hidden-files: true
+      - name: Commit generated pages to candidate branch only
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md dex-play
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate every Dex state with direct artwork controls"
+            git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
+          fi
+          echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  nested-browser:
+    needs: regenerate
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+        device: [red, gold, ruby, diamond, heartgold, black, x, sun-moon, sword-shield, scarlet-violet]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.regenerate.outputs.head }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-nested-clicks.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_DEVICE: ${{ matrix.device }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-nested-${{ matrix.engine }}-${{ matrix.viewport }}-${{ matrix.device }}
+          path: .scratch/dex-nested
+          include-hidden-files: true
