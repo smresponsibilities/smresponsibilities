@@ -7,7 +7,6 @@ await mkdir(out,{recursive:true});
 const known=new Set(devices.flatMap(d=>[...states()].map(s=>pathFor(d,s))));
 const checked=new Set(),failures=[],totals=[];
 const local=(file,link)=>{
- if(link==='https://shivammahajan.com/')return link;
  assert.ok(!/^(?:[a-z]+:|\/)/i.test(link),'non-relative navigation '+link);
  const [p,hash]=link.split('#');
  return relative(process.cwd(),resolve(dirname(file),p))+(hash?'#'+hash:'');
@@ -19,12 +18,14 @@ async function audit(file,body,d,s,root=false){
  assert.equal(actual.length,expected.length,'anchor count '+file);
  for(let i=0;i<expected.length;i++){
   assert.equal(actual[i],expected[i],file+' anchor '+i);
-  assert.ok(known.has(actual[i])||actual[i]==='README.md#sms-dex'||actual[i]==='https://shivammahajan.com/','missing logical target '+actual[i]);
+  assert.ok(known.has(actual[i])||actual[i]==='README.md#sms-dex','missing logical target '+actual[i]);
  }
  // Primary art cannot be nested in a collapsed guide, or point everywhere to Profile.
  if(s.open){
   assert.ok(!body.includes('<table width="100%">'),'sliced artwork regression '+file);
-  assert.match(body,/<p align="center"><a href="https:\/\/shivammahajan\.com\/"[^>]*><img [^>]*alt="[^"]*complete device view"[^>]*><\/a><\/p>/,'intact explicit portfolio launch required '+file);
+  assert.match(body,/<p align="center"><a href="[^" ]+"[^>]*><img [^>]*alt="[^"]*complete device view"[^>]*><\/a><\/p>/,'intact GitHub-linked preview required '+file);
+  assert.ok(body.includes('alt="Dex control:'),'missing illustrated controls '+file);
+  assert.ok(!body.includes('shivammahajan.com'),'external device navigation '+file);
  }
  for(const m of body.matchAll(/<img src="([^"]+)"/g))await access(resolve(dirname(file),m[1]));
  return {links:actual.length,slices:slices.length,active:slices.filter(x=>x.action).length};
