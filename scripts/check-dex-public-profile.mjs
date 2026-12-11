@@ -76,18 +76,18 @@ async function intact(d,open=true,s=start){
   return {closed:true,...box};
  }
  const specs=await getSpecs(d,s);
- const geometry=await (await page.waitForFunction(async count=>{
+ const names=specs.map(sp=>sp.src.split('/').at(-1));
+ const geometry=await (await page.waitForFunction(({count,names})=>{
   const arts=[...document.querySelectorAll('article.markdown-body')];
   for(const a of arts){
    const imgs=[...a.querySelectorAll('img[alt^="Dex tile:"]')];
-   if(imgs.length!==count||!imgs[0]?.getBoundingClientRect().width)continue;
+   if(imgs.length!==count||!imgs[0]?.getBoundingClientRect().width||imgs.some((i,j)=>!i.getAttribute('src')?.endsWith(names[j])))continue;
    imgs.forEach(i=>i.loading='eager');
-   await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));
-   if(imgs.some(i=>!i.isConnected||!i.naturalWidth))continue;
+   if(imgs.some(i=>!i.isConnected||!i.complete||!i.naturalWidth))continue;
    return {viewport:innerWidth,tiles:imgs.map(i=>({x:i.getBoundingClientRect().x,y:i.getBoundingClientRect().y,w:i.getBoundingClientRect().width,h:i.getBoundingClientRect().height,src:i.getAttribute('src'),line:getComputedStyle(i.parentElement).lineHeight,table:!!i.closest('table')}))};
   }
   return false;
- },specs.length,{timeout:45000})).jsonValue();
+ },{count:specs.length,names},{timeout:45000})).jsonValue();
  const tiles=geometry.tiles,first=tiles[0],scale=first.w/specs[0].box[2];
  let maxEdgeError=0,maxGap=0,maxOverlap=0,lastRow=null,row=null;
  for(const [i,sp] of specs.entries()){
@@ -123,6 +123,23 @@ async function verify(d,s){
  const geometry=await intact(d,s.open,s);
  return {key:stateKey(s),device:d.id,geometry};
 }
+async function pointFor(locator,target,fx=.5,fy=.5){
+ let last=null;
+ for(let i=0;i<10;i++){
+  try{
+   await locator.waitFor({state:'visible',timeout:5000});
+   last=await locator.evaluate(async (el,{fx,fy})=>{
+    el.scrollIntoView({block:'center',inline:'center'});
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    if(!el.isConnected)return null;
+    const b=el.getBoundingClientRect(),x=b.x+b.width*fx,y=b.y+b.height*fy;
+    return {x,y,hit:document.elementFromPoint(x,y)?.closest('a')?.href||null,expectedAnchor:el.closest('a')?.href||null};
+   },{fx,fy});
+   if(last?.hit&&new URL(last.hit).origin===origin&&normalize(last.hit)===normalize(target))return last;
+  }catch(e){last={error:String(e)};}
+ }
+ throw Error('Rendered pointer point not owned by expected GitHub anchor: '+JSON.stringify({target,last}));
+}
 async function click(label,locator,target,check){
  const record={surface,engine:engineName,mobile,label,startURL:page.url(),expectedURL:target,status:'fail'};
  results.push(record);
@@ -130,9 +147,10 @@ async function click(label,locator,target,check){
  const observe=r=>{if(new URL(r.url()).origin===origin)responses.push({url:r.url(),status:r.status()});};
  page.on('response',observe);
  try{
-  await locator.waitFor({state:'visible',timeout:15000});
-  // No force, JS click, or destination goto: the pointer must hit the rendered anchor.
-  if(mobile)await locator.tap({timeout:15000});else await locator.click({timeout:15000});
+  // Reacquire the actual point after GitHub replaces a stale Turbo article.
+  const p=await pointFor(locator,target);record.point=p;
+  // No force, JS click, or destination goto: use only the real pointer/touch point.
+  if(mobile)await page.touchscreen.tap(p.x,p.y);else await page.mouse.click(p.x,p.y);
   await page.waitForURL(u=>normalize(u.href)===normalize(target),{timeout:30000});
   record.renderedState=await check();
   assert.equal(normalize(page.url()),normalize(target),'redirected after render');
@@ -233,9 +251,8 @@ async function strictHotspot(url,ref,d,action='row:3'){
   const spec=specs.find(q=>q.action===action&&point.x>=q.box[0]&&point.x<q.box[0]+q.box[2]&&point.y>=q.box[1]&&point.y<q.box[1]+q.box[3]);
   assert.ok(spec,'actual coordinate lacks expected hotspot');
   const im=article().locator('img[alt^="Dex tile:"]').nth(spec.index);
-  await im.scrollIntoViewIfNeeded();const box=await im.boundingBox();assert.ok(box);
-  const x=box.x+(point.x-spec.box[0])/spec.box[2]*box.width,y=box.y+(point.y-spec.box[1])/spec.box[3]*box.height;
-  record.position={x,y,source:point};
+  const p=await pointFor(im,expectedURL,(point.x-spec.box[0])/spec.box[2],(point.y-spec.box[1])/spec.box[3]);
+  const {x,y}=p;record.position={x,y,source:point,hit:p.hit};
   await page.screenshot({path:out+'/strict-before-'+results.length+'.png'});
   if(mobile)await page.touchscreen.tap(x,y);else await page.mouse.click(x,y);
   await page.waitForURL(u=>u.origin===origin&&normalize(u.href)===normalize(expectedURL),{timeout:15000});
