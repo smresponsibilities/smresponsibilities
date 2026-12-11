@@ -11,7 +11,7 @@ for(const d of devices){
  model.states[d.id]={};
  for(const s of states()){
   const md=await readFile(pathFor(d,s),'utf8');
-  const src=md.match(/<p align="center">(?:<a [^>]+>)?<img src="([^"]+)"/)?.[1];
+  const src=s.open?md.match(/<!-- DEX-REFERENCE: ([^ ]+) -->/)?.[1]:md.match(/<p align="center">(?:<a [^>]+>)?<img src="([^"]+)"/)?.[1];
   assert.ok(src,'missing intact art '+pathFor(d,s));
   const filename=basename(src);
   if(!copied.has(filename)){await copyFile('dex-play/art/'+filename,out+'/art/'+filename);copied.add(filename)}
