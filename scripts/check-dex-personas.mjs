@@ -40,7 +40,8 @@ async function installFixture(context){
   const rootAssets=u.pathname.match(/^\/(dex-[\w./-]+|(?:profile-assets|tech-assets)\/[\w.-]+)$/);
   const profile=u.pathname==='/smresponsibilities';
   if(!profile&&!canonical&&!rootAssets&&(!match||!allowedRefs.has(match[1])))return route.fulfill({status:404,body:'Invalid snapshot'});
-  const ref=profile||canonical||rootAssets?candidate:match[1];
+  if(canonical||profile||rootAssets)return route.fulfill({status:404,body:'Branchless route forbidden in immutable snapshot tests'});
+  const ref=match[1];
   const encoded=profile?'README.md':canonical?canonical[1]:rootAssets?rootAssets[1]:match[2];
   const path=decodeURIComponent(encoded);
   if(path.split('/').some(x=>x==='..'||x==='.')||! /^(README\.md|dex-[\w./-]+|(?:profile-assets|tech-assets)\/[\w.-]+)$/.test(path))return route.fulfill({status:404,body:'Invalid path'});
@@ -82,7 +83,7 @@ try{
    const record={version,ref,id,goal,width,budgetSeconds:budget,clicks:0,rendering:mode};
    const start=Date.now();
    try{
-    const root=mode==='local'&&version==='after'?'https://dex.test/smresponsibilities':repo+ref+'/README.md';
+    const root=repo+ref+'/README.md';
     const response=await page.goto(root,{waitUntil:'domcontentloaded',timeout:60000});
     assert.ok(response?.ok(),'HTTP '+response?.status());
     const article=readme(page);
@@ -145,9 +146,9 @@ try{
      const rootTargets={'About me':'red/l-0-0-0-on-open.md','Projects':'red/l-1-0-0-on-open.md','Work experience':'red/l-2-0-0-on-open.md','Achievements':'red/l-3-0-0-on-open.md','Developer Dex':'red/l-4-0-0-on-open.md','↑ Previous':'red/m-4-0-0-on-open.md','↓ Next':'red/m-1-0-0-on-open.md','Open selected':'red/l-0-0-0-on-open.md','Reset':'red/m-0-0-0-on-open.md','II':'gold/m-0-0-0-on-open.md','III':'ruby/m-0-0-0-on-open.md','IV':'diamond/m-0-0-0-on-open.md','IV-r':'heartgold/m-0-0-0-on-open.md','V':'black/m-0-0-0-on-open.md','VI':'x/m-0-0-0-on-open.md','VII':'sun-moon/m-0-0-0-on-open.md','VIII':'sword-shield/m-0-0-0-on-open.md','IX':'scarlet-violet/m-0-0-0-on-open.md','Close / lock':'red/m-0-0-0-on-closed.md','Power off':'red/m-0-0-0-off-open.md','Dex':'red/l-4-0-0-on-open.md'};
      for(const [label,dest] of Object.entries(rootTargets)){
       const target=article.getByRole('link',{name:label,exact:true,includeHidden:true}).first();
-      assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest,'incorrect button target '+label);
+      assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,new URL(repo+ref+'/dex-play/pages/'+dest).pathname,'incorrect button target '+label);
      }
-     assert.equal(new URL(await image.locator('..').getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/red/l-0-0-0-on-open.md','incorrect primary artwork destination');
+     assert.equal(new URL(await image.locator('..').getAttribute('href'),page.url()).pathname,new URL(repo+ref+'/dex-play/pages/red/l-0-0-0-on-open.md').pathname,'incorrect primary artwork destination');
      // Actually click every named root destination on desktop and mobile, including
      // controls inside the guide. Do not count inspecting href/title as navigation.
      if(mode==='local'&&['technical-recruiter','impatient-mobile'].includes(id)){
@@ -162,7 +163,7 @@ try{
         const control=label==='primary artwork'?profileArticle.locator('img[alt*="complete device view"]').first().locator('..'):profileArticle.getByRole('link',{name:label,exact:true}).first();
         if(['Close / lock','Power off','Dex'].includes(label))await profileArticle.getByText('Button guide',{exact:true}).first().click();
         await control.waitFor({state:'visible'});
-        const expectedPath='/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest;
+        const expectedPath=new URL(repo+ref+'/dex-play/pages/'+dest).pathname;
         const href=await control.getAttribute('href');
         assert.equal(new URL(href,probe.url()).pathname,expectedPath);
         await control.click();
@@ -232,7 +233,7 @@ try{
     record.target=await measure(target);
     const href=await target.getAttribute('href');assert.ok(href);
     const expected=new URL(href,page.url());
-    const expectedPrefix=version==='after'?new URL('/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/',page.url()).href:repo+ref+'/dex-play/pages/';
+    const expectedPrefix=repo+ref+'/dex-play/pages/';
     assert.ok(expected.href.startsWith(expectedPrefix),'non-GitHub state target '+expected.href);
     const stateByGoal={'About me':'red/l-0-0-0-on-open.md','Projects':'red/l-1-0-0-on-open.md','Work experience':'red/l-2-0-0-on-open.md','Achievements':'red/l-3-0-0-on-open.md','Developer Dex':'red/l-4-0-0-on-open.md','IX':'scarlet-violet/m-0-0-0-on-open.md'};
     assert.equal(expected.href,expectedPrefix+stateByGoal[goal],'incorrect semantic destination for '+goal);
