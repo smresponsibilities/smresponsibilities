@@ -32,6 +32,8 @@ jobs:
           python3 -m http.server 4173 --directory .scratch/portfolio-source/public > /tmp/dex-motion-server.log 2>&1 &
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/generation-device/ >/dev/null && break; sleep 1; done
           node scripts/capture-dex-motion.mjs
+      - name: Install GIF encoder
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Encode original renderer GIF
         run: |
           ffmpeg -v error -y -framerate 8 -i .scratch/dex-motion/frames/%04d.png -vf 'scale=640:-2:flags=lanczos,palettegen=stats_mode=diff' /tmp/dex-palette.png
@@ -55,6 +57,7 @@ jobs:
           path: |
             .scratch/dex-motion/results.json
             .scratch/dex-motion/*-open.png
+            .scratch/dex-motion/frames
             dex-assets/closed/*.png
             dex-motion.gif
       - name: Publish generated state pages to draft branch

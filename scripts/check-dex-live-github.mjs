@@ -44,9 +44,19 @@ for(const [name,engine] of [['chromium',chromium],['webkit',webkit]]){
       try{
         let article=await rendered(page,root);
         const image=await stableImage(page,article);
-        const box=await image.boundingBox(),parent=await article.boundingBox();
-        assert.ok(box&&parent&&box.width>0&&box.height>0);
-        assert.ok(box.x>=parent.x-1&&box.x+box.width<=parent.x+parent.width+1,'complete view overflow');
+        // GitHub can replace the Markdown article during hydration. Take both
+        // measurements atomically, from the same connected visible element.
+        const geometry=await page.waitForFunction(()=>{
+          for(const el of document.querySelectorAll('article.markdown-body img[alt*="complete device view"]')){
+            const parent=el.closest('article.markdown-body');
+            const b=el.getBoundingClientRect(),p=parent?.getBoundingClientRect();
+            if(el.isConnected&&el.complete&&el.naturalWidth>0&&p&&b.width>0&&b.height>0)
+              return {x:b.x,width:b.width,height:b.height,parentX:p.x,parentWidth:p.width};
+          }
+          return false;
+        },null,{timeout:30000});
+        const g=await geometry.jsonValue();
+        assert.ok(g.x>=g.parentX-1&&g.x+g.width<=g.parentX+g.parentWidth+1,'complete view overflow '+JSON.stringify(g));
         await page.screenshot({path:out+'/'+name+'-'+width+'-root.png'});
         article=await clickState(page,article.getByRole('link',{name:'MOVES',exact:true}).first(),'/red/l-1-0-0-on-open.md');
         await article.waitFor();
