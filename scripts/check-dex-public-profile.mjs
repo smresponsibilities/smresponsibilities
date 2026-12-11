@@ -145,6 +145,11 @@ const stateClick=(ref,d,s,label,loc=link(label))=>click(label,loc,stateURL(ref,d
 async function from(url,fn){await visit(url);await fn();}
 async function rootSuite(url,ref){
  const red=devices[0];
+ await from(url,()=>click('Tap actual device artwork: launch interactive portfolio',article().locator('img[alt*="complete device view"]').first(),'https://shivammahajan.com/',async()=>{
+  await page.getByText('Portfolio Dex · Choose a generation',{exact:true}).waitFor({timeout:30000});
+  assert.equal(new URL(page.url()).hostname,'shivammahajan.com');
+  return {destination:'interactive portfolio',notRawSvg:true};
+ }));
  for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
  for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
  for(const [label,a] of [['↑ Previous','up'],['↓ Next','down'],['Open selected','confirm'],['Reset','reset']])
@@ -167,6 +172,10 @@ async function rootSuite(url,ref){
 }
 async function deviceSuite(ref,d){
  const root=stateURL(ref,d,start);
+ await from(root,()=>click('Tap nested device artwork: launch interactive portfolio',article().locator('img[alt*="complete device view"]').first(),'https://shivammahajan.com/',async()=>{
+  await page.getByText('Portfolio Dex · Choose a generation',{exact:true}).waitFor({timeout:30000});
+  return {destination:'interactive portfolio',notRawSvg:true};
+ }));
  for(const [i,name] of friendly.entries()){
   const list=expected(start,'row:'+i);
   await from(root,()=>stateClick(ref,d,list,name));

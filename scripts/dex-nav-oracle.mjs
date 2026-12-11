@@ -87,7 +87,7 @@ export function expectedLinks(d,s,root=false,slices=[]){
  const menu=s.open&&s.power&&s.mode==='m';
  const rows=()=>{for(let i=0;i<5;i++)add('row:'+i);};
  if(root&&menu)rows();
- if(!s.open)add('toggle');
+ if(s.open)out.push('https://shivammahajan.com/');else add('toggle');
  if(!s.open)add('toggle');else if(!s.power)add('power');
  if(menu&&!root)rows();
  if(s.open&&s.power&&s.mode==='l')for(let i=0;i<counts[s.section];i++)add('row:'+i);

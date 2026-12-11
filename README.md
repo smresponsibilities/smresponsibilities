@@ -12,7 +12,7 @@ I make everything from desktop tools and browser extensions to mobile apps, webs
 
 [Play the interactive Pokédex on my portfolio](https://shivammahajan.com/)
 
-On GitHub, the device is an intact preview. Use the linked sections and buttons below; the portfolio version supports direct taps on the artwork.
+Tap the device to open the interactive portfolio. GitHub section links also work without leaving GitHub.
 
 <!-- DEX-GALLERY:START -->
 **Switch device:**  
@@ -24,9 +24,9 @@ Choose a section or use the controls below. Each action opens another GitHub pag
 
 [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
-<p align="center"><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **Controls:** [↑ Previous](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 

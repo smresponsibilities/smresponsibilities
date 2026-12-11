@@ -39,7 +39,40 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md dex-play
           if ! git diff --cached --quiet; then
-            git commit -m "Regenerate every Dex state with direct artwork controls"
+            git commit -m "Regenerate every Dex state with explicit artwork launch"
             git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
           fi
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  live-after-regeneration:
+    needs: regenerate
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.regenerate.outputs.head }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-public-profile.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_LIVE_SCOPE: smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-launch-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-profile-live
+          include-hidden-files: true

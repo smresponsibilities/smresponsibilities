@@ -194,8 +194,8 @@ function devicePage(d,s,root,rows,original,guide){
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
-    '<p align="center">'+(s.open?wholeImage:primaryImage)+'</p>','',
-    ...(s.open?['Use the section and device controls to navigate.','']:[]),
+    '<p align="center">'+(s.open?'<a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio">'+wholeImage+'</a>':primaryImage)+'</p>','',
+    ...(s.open?['Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.','']:[]),
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
@@ -244,8 +244,8 @@ const summary={devices:manifest.devices.length,closedPoses:closedImages.size,har
 const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
-  assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'external navigation '+path);
-  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
+  assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body.replaceAll('href="https://shivammahajan.com/"','')),'unexpected external navigation '+path);
+  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(m[1]==='https://shivammahajan.com/'||/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
 };
 verifyInternal(gallery,'README gallery');
 for(const match of gallery.matchAll(/(?:src|href)="(dex-play\/[^"]+)"/g))assert.ok(files.has(match[1]),'missing root target '+match[1]);
