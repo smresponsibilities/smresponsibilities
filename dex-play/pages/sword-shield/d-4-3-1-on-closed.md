@@ -4,12 +4,27 @@
 
 **Galar · Sword / Shield**
 
-<p align="center"><a href="../../pages/sword-shield/d-4-3-1-on-open.md" title="Unlock device"><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/sword-shield/d-4-3-1-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
 Tap the device to unlock device.
 
-[Open / unlock](../../pages/sword-shield/d-4-3-1-on-open.md) · [Power off](../../pages/sword-shield/d-4-3-1-on-closed.md) · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md)
+[Open / unlock](../../pages/sword-shield/d-4-3-1-on-open.md "Open or unlock the device; restore the selection.") · [Power off](../../pages/sword-shield/d-4-3-1-on-closed.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
 
+
+<details>
+<summary><strong>How to use this device — annotated controls</strong></summary>
+
+<img src="../../art/adcee7a053d79bcb677679bc.svg" width="100%" alt="Numbered diagram of Galar Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Desktop: hover over linked controls for a description. Mobile: use the named controls and this numbered guide. GitHub uses state-page navigation; the diagram is a reference, not a draggable surface.
+
+</details>
 
 [Return to profile](../../../README.md#sms-dex)

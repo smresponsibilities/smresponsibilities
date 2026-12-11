@@ -4,12 +4,27 @@
 
 **Kalos · X / Y**
 
-<p align="center"><a href="../../pages/x/l-3-2-0-off-open.md" title="Unlock device"><img src="../../art/e8b73d2f093cccbd3716c57b.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/x/l-3-2-0-off-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/e8b73d2f093cccbd3716c57b.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
 Tap the device to unlock device.
 
-[Open / unlock](../../pages/x/l-3-2-0-off-open.md) · [Power on](../../pages/x/l-3-2-0-off-closed.md) · [Reset](../../pages/x/m-0-0-0-on-open.md)
+[Open / unlock](../../pages/x/l-3-2-0-off-open.md "Open or unlock the device; restore the selection.") · [Power on](../../pages/x/l-3-2-0-off-closed.md "Turn the screen back on; restore the current selection.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
 
+
+<details>
+<summary><strong>How to use this device — annotated controls</strong></summary>
+
+<img src="../../art/db6f0bbb8ca37f0e06eed196.svg" width="100%" alt="Numbered diagram of Kalos Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Desktop: hover over linked controls for a description. Mobile: use the named controls and this numbered guide. GitHub uses state-page navigation; the diagram is a reference, not a draggable surface.
+
+</details>
 
 [Return to profile](../../../README.md#sms-dex)
