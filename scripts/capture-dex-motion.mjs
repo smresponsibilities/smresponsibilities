@@ -73,6 +73,10 @@ try{
     const q=await handle.boundingBox(),x=q.x+q.width/2,y=q.y+q.height/2;
     await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+8,y);await page.mouse.up();
     await ready(false);
+    // Cancel a deliberate partial drag via the actual Escape handler.
+    const q2=await handle.boundingBox(),cx=q2.x+q2.width/2,cy=q2.y+q2.height/2;
+    await page.mouse.move(cx,cy);await page.mouse.down();await page.mouse.move(cx+90,cy,{steps:5});
+    await page.keyboard.press('Escape');await page.mouse.up();await ready(false);
     // The slider is also keyboard-operable.
     await handle.press('End');await ready(true);
     await handle.press('Home');await ready(false);
@@ -81,10 +85,10 @@ try{
       const btn=page.locator('[data-control="'+c.id+'"]');
       await btn.click();
       assert.equal(await stage.getAttribute('data-actions'),'1',d.id+' '+c.id);
-      assert.equal(await stage.getAttribute('data-last-action'),c.label);
+      assert.equal(await stage.getAttribute('data-last-action'),c.id);
       count++;
     }
-    results.push({id:d.id,controls:d.controls.length,dragOpen:true,dragClose:true,toggleRoundTrip:true,shortDrag:true,keyboardSlider:true,powerRoundTrip:true,screenNavigation:true});
+    results.push({id:d.id,controls:d.controls.length,dragOpen:true,dragClose:true,toggleRoundTrip:true,shortDrag:true,escapeCancellation:true,keyboardSlider:true,powerRoundTrip:true,screenNavigation:true});
     await writeFile(out+'/results.json',JSON.stringify({results,controls:count,frames:frame,errors},null,2));
   }
   assert.equal(count,47);assert.deepEqual(errors,[]);
