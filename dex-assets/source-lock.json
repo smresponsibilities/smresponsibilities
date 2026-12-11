@@ -1,0 +1,90 @@
+{
+  "sourceRepository": "smresponsibilities/smresponsibilities.github.io",
+  "sourceCommit": "161b14cc05537e2afa258dd4e8a02fa9c2e8fa71",
+  "manifest": {
+    "path": "public/generation-device/assets/exported/manifest.json",
+    "sha": "9930d6776f215b88f92ba62a5c2181b8f2db12a9"
+  },
+  "assets": [
+    {
+      "generation": "I",
+      "id": "red",
+      "source": "public/generation-device/assets/exported/red-open.svg",
+      "destination": "dex-assets/red-open.svg",
+      "blob": "e9b2d80a264feb98670e7ae26445aa47ce56cb10",
+      "reference": "https://archives.bulbagarden.net/wiki/File:RG_Pok%C3%A9dex.png"
+    },
+    {
+      "generation": "II",
+      "id": "gold",
+      "source": "public/generation-device/assets/exported/gold-open.svg",
+      "destination": "dex-assets/gold-open.svg",
+      "blob": "dbfa25dfae1e885967d27e617a9d795fc402d8cb",
+      "reference": "https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_GSC.png"
+    },
+    {
+      "generation": "III",
+      "id": "ruby",
+      "source": "public/generation-device/assets/exported/ruby-open.svg",
+      "destination": "dex-assets/ruby-open.svg",
+      "blob": "310bae1275a39e138852ee22e9910f7891bc697a",
+      "reference": "https://archives.bulbagarden.net/wiki/File:RSE_Pok%C3%A9dex.png"
+    },
+    {
+      "generation": "IV",
+      "id": "diamond",
+      "source": "public/generation-device/assets/exported/diamond-open.svg",
+      "destination": "dex-assets/diamond-open.svg",
+      "blob": "0deaa84bd0d9e3d4337ff4cbfa5834818a091115",
+      "reference": "https://archives.bulbagarden.net/wiki/File:DP_Pok%C3%A9dex.png"
+    },
+    {
+      "generation": "IV-r",
+      "id": "heartgold",
+      "source": "public/generation-device/assets/exported/heartgold-open.svg",
+      "destination": "dex-assets/heartgold-open.svg",
+      "blob": "16b09869bed1153be92d7a9dc382915c12be0563",
+      "reference": "https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_HGSS_m.png"
+    },
+    {
+      "generation": "V",
+      "id": "black",
+      "source": "public/generation-device/assets/exported/black-open.svg",
+      "destination": "dex-assets/black-open.svg",
+      "blob": "71e629d6abb10b927177f2131cf822a755b15df7",
+      "reference": "https://archives.bulbagarden.net/wiki/File:Pok%C3%A9dex_BW_art.png"
+    },
+    {
+      "generation": "VI",
+      "id": "x",
+      "source": "public/generation-device/assets/exported/x-open.svg",
+      "destination": "dex-assets/x-open.svg",
+      "blob": "356a1990681ae9fd05173c9ec714c77e09b79b2f",
+      "reference": "https://www.pokemon.co.jp/ex/xy/about/04.html"
+    },
+    {
+      "generation": "VII",
+      "id": "sun-moon",
+      "source": "public/generation-device/assets/exported/sun-moon-open.svg",
+      "destination": "dex-assets/sun-moon-open.svg",
+      "blob": "90819af464ff4fa6b3b177d60202f8cd254ae95e",
+      "reference": "https://archives.bulbagarden.net/wiki/File:0479Rotom-Pok%C3%A9dex.png"
+    },
+    {
+      "generation": "VIII",
+      "id": "sword-shield",
+      "source": "public/generation-device/assets/exported/sword-shield-open.svg",
+      "destination": "dex-assets/sword-shield-open.svg",
+      "blob": "fdb79b56c9f8aa33b7fe02e04f9027c9814d87d5",
+      "reference": "https://archives.bulbagarden.net/wiki/File:Rotom_Phone_SwSh_concept_art.jpg"
+    },
+    {
+      "generation": "IX",
+      "id": "scarlet-violet",
+      "source": "public/generation-device/assets/exported/scarlet-violet-open.svg",
+      "destination": "dex-assets/scarlet-violet-open.svg",
+      "blob": "0fed22771037987f8a39b8d8ad3975e68199432c",
+      "reference": "https://archives.bulbagarden.net/wiki/File:0479Rotom-Phone_SV.png"
+    }
+  ]
+}

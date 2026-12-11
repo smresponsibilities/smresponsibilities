@@ -1,0 +1,3 @@
+# Original animation provenance
+
+The original profile on `main` embeds `dex-preview.svg`, not a GIF. Its Git blob is `78e87af3ec0970059a544ba3e6d25465442813d5`; the static reduced-motion fallback `dex-preview.png` is `880f9389cd420cc73c0cfa9a62baeded0b292ed9`. Both hashes match the existing draft branch exactly. The original animation cycles nine generations over 27 seconds. The later generated `dex-motion.gif` (220 frames) is not the original and is no longer embedded. No original asset bytes were changed. The interactive device gallery remains ten designs and is separate from the older nine-generation animation.

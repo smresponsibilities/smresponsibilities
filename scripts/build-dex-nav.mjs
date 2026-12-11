@@ -1,0 +1,269 @@
+import {readFile,writeFile,mkdir,rm,readdir} from 'node:fs/promises';
+import {dirname} from 'node:path';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {sections,initial,reduce} from './dex-content.mjs';
+
+const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const hash=v=>createHash('sha256').update(v).digest('hex').slice(0,24);
+const manifest=JSON.parse(await readFile('dex-assets/manifest.json','utf8'));
+const canonical=s=>({...s,item:s.mode==='menu'?0:s.item,page:s.mode==='detail'?s.page:0});
+const key=s=>[s.mode[0],s.section,s.item,s.page,s.power?'on':'off',s.open?'open':'closed'].join('-');
+const base={...initial(),open:true};
+const states=[];
+for(const [section,sec] of sections.entries()){
+  for(const power of [true,false])for(const open of [true,false]){
+    states.push({...base,section,power,open});
+    for(const [item] of sec.items.entries()){
+      states.push({...base,section,item,mode:'list',power,open});
+      for(const page of [0,1])states.push({...base,section,item,mode:'detail',page,power,open});
+    }
+  }
+}
+const stateKeys=new Set(states.map(key));
+function next(s,action){
+  if(action==='toggle')return {...s,open:!s.open};
+  if(action==='reset')return base;
+  if(!s.open)return s;
+  if(action.startsWith('row:')&&s.power){
+    const n=Number(action.slice(4));
+    if(s.mode==='menu'&&n<sections.length)return canonical({...s,section:n,item:0,mode:'list',page:0});
+    if(s.mode==='list'&&n<sections[s.section].items.length)return canonical({...s,item:n,mode:'detail',page:0});
+    return s;
+  }
+  return canonical({...reduce(s,action),open:s.open});
+}
+const files=new Map();
+const output=(path,content)=>{const prior=files.get(path);if(prior!==undefined&&prior!==content)throw Error('hash collision '+path);files.set(path,content);return path;};
+const art=(svg)=>output('dex-play/art/'+hash(svg)+'.svg',svg);
+const svg=(box,body)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+box.w+'" height="'+box.h+'" viewBox="'+[box.x,box.y,box.w,box.h].join(' ')+'">'+body+'</svg>';
+const text=(x,y,v,size,fill='#d9f3df')=>'<text x="'+x+'" y="'+y+'" font-family="monospace" font-size="'+size+'" fill="'+fill+'">'+esc(v)+'</text>';
+const rect=(x,y,w,h,fill)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>';
+const overlaps=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
+const within=(a,b)=>a.x>=b.x-1e-6&&a.x+a.w<=b.x+b.w+1e-6&&a.y>=b.y-1e-6&&a.y+a.h<=b.y+b.h+1e-6;
+function screenRegions(d){
+  const s=d.screens.find(v=>v.role==='main'),unit=s.h/7;
+  const regions=[{x:s.x,y:s.y,w:s.w,h:unit,kind:'head'}];
+  for(let i=0;i<5;i++)regions.push({x:s.x,y:s.y+unit*(i+1),w:s.w,h:unit,kind:'row',i});
+  for(let i=0;i<2;i++)regions.push({x:s.x+s.w*i/2,y:s.y+unit*6,w:s.w/2,h:s.h-unit*6,kind:'nav',i});
+  return regions;
+}
+function layout(d){
+  const screen=screenRegions(d),hardware=d.controls.map(c=>({...c,kind:'hardware'}));
+  const zones=[...screen,...hardware];
+  const ys=[...new Set([0,d.height,...zones.flatMap(z=>[z.y,z.y+z.h])])].sort((a,b)=>a-b);
+  const rows=[];
+  for(let i=0;i<ys.length-1;i++){
+    const y=ys[i],h=ys[i+1]-y;if(h<1e-6)continue;
+    const active=zones.filter(z=>z.y<y+h-1e-6&&z.y+z.h>y+1e-6);
+    const xs=[...new Set([0,d.width,...active.flatMap(z=>[z.x,z.x+z.w])])].sort((a,b)=>a-b);
+    const row=[];
+    for(let j=0;j<xs.length-1;j++){
+      const x=xs[j],w=xs[j+1]-x;if(w<1e-6)continue;
+      const box={x,y,w,h},z=active.find(z=>within(box,z));
+      row.push({...box,z});
+    }
+    assert.ok(Math.abs(row.reduce((n,b)=>n+b.w,0)-d.width)<1e-5);
+    rows.push(row);
+  }
+  assert.ok(Math.abs(rows.reduce((n,row)=>n+row[0].h,0)-d.height)<1e-5);
+  for(const c of d.controls)assert.ok(rows.flat().some(b=>b.z?.id===c.id),'missing hardware '+d.id+' '+c.id);
+  return rows;
+}
+function wrap(v,n){
+  const out=[];let s=String(v);
+  while(s.length>n){let cut=s.lastIndexOf(' ',n);if(cut<1)cut=n;out.push(s.slice(0,cut));s=s.slice(cut).trimStart();}
+  out.push(s);return out;
+}
+function screen(s,d){
+  const main=d.screens.find(v=>v.role==='main'),sec=sections[s.section],item=sec.items[s.item];
+  const size=Math.min(20,main.h/9,main.w/19),cap=Math.max(10,Math.floor((main.w-12)/(size*.62)));
+  const rowLabels=[],rowActions=[];
+  const title=s.mode==='menu'?'MAIN MENU':sec.name;
+  if(s.mode==='menu'){for(const [i,v] of sections.entries()){rowLabels.push((i===s.section?'› ':'  ')+v.name);rowActions.push('row:'+i);}}
+  else if(s.mode==='list'){
+    const start=Math.max(0,Math.min(s.item-2,sec.items.length-5));
+    for(const [i,v] of sec.items.slice(start,start+5).entries()){rowLabels.push((i+start===s.item?'› ':'  ')+v.name);rowActions.push('row:'+(i+start));}
+  }else{
+    const lines=[...wrap(item.name,cap),...wrap(item.tag,cap),...(s.page?item.facts:[item.copy]).flatMap(v=>wrap(v,cap))];
+    rowLabels.push(...lines.slice(0,5));
+    if(lines.length>5)rowLabels[4]=rowLabels[4].slice(0,Math.max(1,cap-1))+'…';
+  }
+  return {size,cap,title,rowLabels,rowActions};
+}
+function screenRegion(d,s,z){
+  const enabled=s.open&&s.power,info=screen(s,d);
+  let label='',action=null;
+  if(enabled){
+    if(z.kind==='head'){label=info.title;action='menu';}
+    if(z.kind==='row'){label=info.rowLabels[z.i]||'';action=info.rowActions[z.i]||null;}
+    if(z.kind==='nav'){label=z.i===0?'‹ BACK':s.mode==='detail'?'PAGE ›':'MENU';action=z.i===0?'back':s.mode==='detail'?'right':'menu';}
+  }else if(z.kind==='head')label=s.open?'POWER OFF':'LOCKED';
+  const cap=Math.max(5,Math.floor((z.w-10)/(info.size*.62)));
+  if(label.length>cap)label=label.slice(0,cap-1)+'…';
+  const body=rect(z.x,z.y,z.w,z.h,z.kind==='head'&&enabled?'#192b2e':'#0c151a')+(label?text(z.x+5,z.y+z.h*.69,label,info.size):'');
+  return {body,action,label:label.trim()};
+}
+function pagePath(d,s){return 'dex-play/pages/'+d.id+'/'+key(s)+'.md';}
+function relative(path,root){return root?path:path.replace(/^dex-play\//,'../../');}
+function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return relative(pagePath(d,s),root);}
+const descriptions={
+  up:'Select the previous item, wrapping to the last at the top.',
+  down:'Select the next item, wrapping to the first at the bottom.',
+  left:'Previous section in menus; switch detail pages inside an entry.',
+  right:'Next section in menus; switch detail pages inside an entry.',
+  page:'Switch between the description and facts pages; otherwise select the next section.',
+  confirm:'Open the selected section or entry.',
+  back:'Return from an entry to its list, or from a list to the main menu.',
+  menu:'Return to the five-section main menu.',
+  power:'Turn the screen on or off without losing the selected entry.',
+  toggle:'Close or lock the device; reopen it to resume the selected entry.',
+  reset:'Return this generation to its initial menu, open and powered on.',
+  'section-0':'Open Profile: biography and numbers.',
+  'section-1':'Open Moves: software projects.',
+  'section-2':'Open Encounters: work experience.',
+  'section-3':'Open Ribbons: achievements.',
+  'section-4':'Open Dex: developer entries.'
+};
+function explain(action,s){
+  if(action?.startsWith('row:'))return s.mode==='menu'?'Open this portfolio section.':'Open this entry and read its description.';
+  if(action==='power')return s.power?'Turn the screen off; keep the current selection.':'Turn the screen back on; restore the current selection.';
+  if(action==='toggle')return s.open?'Close or lock the device; keep the selection.':'Open or unlock the device; restore the selection.';
+  if(action==='confirm')return s.mode==='menu'?'Open the selected section.':s.mode==='list'?'Open the selected entry.':'Return to the first detail page.';
+  return descriptions[action]||'Stay on the current device state.';
+}
+function annotatedGuide(d,original){
+  // Non-destructive guide: original art and native control coordinates, with
+  // separated number badges linked by leaders when neighboring controls crowd.
+  const main=d.screens.find(v=>v.role==='main'),radius=14;
+  const points=[{x:main.x+main.w/2,y:main.y+main.h/2},...d.controls.map(c=>({x:c.x+c.w/2,y:c.y+c.h/2}))];
+  const placed=[];
+  const markup=points.map((p,i)=>{
+    let loc=null;
+    for(const distance of [0,24,40,56,72,96,120,150]){
+      for(let a=0;a<16;a++){
+        const x=Math.max(radius+2,Math.min(d.width-radius-2,p.x+Math.cos(a*Math.PI/8)*distance));
+        const y=Math.max(radius+2,Math.min(d.height-radius-2,p.y+Math.sin(a*Math.PI/8)*distance));
+        if(placed.every(q=>Math.hypot(x-q.x,y-q.y)>=radius*2+5)){loc={x,y};break;}
+      }
+      if(loc)break;
+    }
+    assert.ok(loc,'annotation layout '+d.id+' '+i);
+    placed.push(loc);
+    const {x,y}=loc;
+    return '<path d="M'+p.x+' '+p.y+' L'+x+' '+y+'" stroke="#facc15" stroke-width="2.5" fill="none"/><circle cx="'+x+'" cy="'+y+'" r="'+radius+'" fill="#0b1220" stroke="#facc15" stroke-width="2.5"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">'+(i+1)+'</text>';
+  }).join('');
+  return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+markup));
+}
+function devicePage(d,s,root,rows,original,guide){
+  const link=(label,action)=>'['+label+']('+makeLink(d,next(s,action),root)+' "'+explain(action,s)+'")';
+  const gen=manifest.devices.map(g=>g.id===d.id?'**'+g.generation+'**':'['+g.generation+']('+makeLink(g,s,root)+')').join(' · ');
+  const lines=[];
+  const main=d.screens.find(v=>v.role==='main');
+  const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
+  const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
+  const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
+  const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
+  const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s))+'">'+wholeImage+'</a>';
+  for(const row of rows){
+    const images=[];
+    for(const box of row){
+      const z=box.z;let body,action=null,label='';
+      if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);body=v.body;action=v.action;label=v.label;}
+      else{body=original;if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}}
+      const path=art(svg(box,body));
+      const tip=action?label+': '+explain(action,s):'';
+      const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*94).toFixed(5)+'%" align="top" alt="'+esc(tip)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
+      images.push('<a href="'+makeLink(d,action?next(s,action):s,root)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>'+image+'</a>');
+    }
+    lines.push(images.join(''));
+  }
+  const menu='**'+d.region+' · '+d.games+'**';
+  const info=screen(s,d);
+  const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
+  const screenLinks=s.open&&s.power&&s.mode==='menu'?friendly.map((label,i)=>link(label,'row:'+i)).join(' · '):'';
+  const entries=s.open&&s.power&&s.mode==='list'?sections[s.section].items.map((item,i)=>'- '+link(item.name,'row:'+i)).join('\n'):'';
+  const navigation=s.open&&s.power?[
+    ...(s.mode==='detail'?[link(s.page?'Description':'Facts','right'),link('Back to entries','back')]:[]),
+    ...(s.mode==='list'?[link('Back to menu','back')]:[]),
+    ...(s.mode!=='menu'?[link('Main menu','menu')]:[])
+  ].join(' · '):'';
+  const position=!s.open?'Closed':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
+  const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
+  const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
+  const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
+  return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
+    ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
+    '<p align="center">'+primaryImage+'</p>','',
+    ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
+    ...(screenLinks&&!root?[screenLinks,'']:[]),
+    ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
+    ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
+    ...(navigation?[navigation,'']:[]),
+    ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
+    ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
+    ...(root?['<details>','<summary>Switch device (10 designs)</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the numbered links to press individual buttons. Hover for hints.','']:[]),guideImage,'',...guideRows,'',
+    '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
+    'Each press opens a new GitHub page.','',
+    ...(s.open&&s.power?['**Directional controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑ Previous item',down:'↓ Next item',left:'← Previous section / page',right:'→ Next section / page',confirm:'Open selected',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
+    ...(s.open?['<details>','<summary>Direct artwork buttons (experimental)</summary>','','This optional layout can have gaps on narrow screens. For reliable navigation use the links above.','',
+      '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','']:[]),
+    '</details>'
+  ].join('\n');
+}
+const sources=new Map();
+const closedImages=new Map();
+for(const d of manifest.devices){
+  try{
+    const png=await readFile('dex-assets/closed/'+d.id+'.png');
+    closedImages.set(d.id,svg({x:0,y:0,w:d.width,h:d.height},'<image x="0" y="0" width="'+d.width+'" height="'+d.height+'" href="data:image/png;base64,'+png.toString('base64')+'"/>'));
+  }catch(e){if(e.code!=='ENOENT')throw e;}
+}
+for(const d of manifest.devices){
+  const raw=(await readFile('dex-assets/'+d.open,'utf8')).trim();
+  assert.ok(raw.startsWith('<svg')&&raw.endsWith('</svg>'));
+  const inner=raw.replace(/^<svg\b/,'<svg x="0" y="0" width="'+d.width+'" height="'+d.height+'"');
+  const backing=d.screens.filter(v=>v.role!=='main').map(v=>rect(v.x,v.y,v.w,v.h,'#0c151a')).join('');
+  const original=backing+inner;
+  sources.set(d.id,{original,rows:layout(d),guide:annotatedGuide(d,original)});
+}
+for(const d of manifest.devices){
+  const {rows,original,guide}=sources.get(d.id);
+  for(const s of states){
+    const path=pagePath(d,s);
+    output(path,'# SM’S DEX\n\n'+devicePage(d,s,false,rows,original,guide)+'\n');
+  }
+}
+const rootD=manifest.devices[0],rootSource=sources.get(rootD.id);
+const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n<!-- DEX-GALLERY:END -->';
+const readme=await readFile('README.md','utf8');
+const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
+assert.ok(pattern.test(readme));
+const nextReadme=readme.replace(pattern,()=>gallery);
+const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
+const verifyInternal=(body,path)=>{
+  assert.ok(body.includes('Button guide'),'missing human guide '+path);
+  assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
+  assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'external navigation '+path);
+  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
+};
+verifyInternal(gallery,'README gallery');
+for(const [path,body] of files){
+  if(!path.endsWith('.md'))continue;
+  verifyInternal(body,path);
+  for(const match of body.matchAll(/(?:src|href)="(\.\.\/\.\.\/[^"]+)"/g)){
+    const target=match[1].replace(/^\.\.\/\.\.\//,'dex-play/');assert.ok(files.has(target),'missing '+target);
+  }
+}
+assert.equal(summary.hardware,47);
+const check=process.argv.includes('--check');
+if(check){
+  assert.equal(readme,nextReadme,'README stale');
+  for(const [path,body] of files)assert.equal(await readFile(path,'utf8'),body,'stale '+path);
+}else{
+  await rm('dex-play',{recursive:true,force:true});
+  for(const [path,body] of files){await mkdir(dirname(path),{recursive:true});await writeFile(path,body);}
+  await writeFile('README.md',nextReadme);
+}
+console.log(JSON.stringify(summary));

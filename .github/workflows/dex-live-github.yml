@@ -1,0 +1,28 @@
+name: GitHub Pokédex live rendering
+on:
+  push:
+    branches: [feat/github-dex-controls-20261211]
+    paths:
+      - 'scripts/check-dex-live-github.mjs'
+      - '.github/workflows/dex-live-github.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node scripts/check-dex-live-github.mjs
+        env:
+          DEX_REF: ${{ github.sha }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-live-github-proof
+          path: .scratch/dex-live-github
