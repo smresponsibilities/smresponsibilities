@@ -14,7 +14,7 @@ Experimental candidate; 48 → 29 pieces. Browser acceptance remains pending.
 
 **ENDURANCE**
 
-Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,308.
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,309.
 
 [Facts](d-3-1-1-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Back to entries](l-3-1-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](m-3-0-0-on-open.md "Return to the five-section main menu.")
 

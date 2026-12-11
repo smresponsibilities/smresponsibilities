@@ -17,7 +17,7 @@ Experimental candidate; 24 → 10 pieces. Browser acceptance remains pending.
 - Total: 2,728
 - LeetCode: 2,077
 - Codeforces: 651
-- Snapshot: 2026-12-10
+- Snapshot: 2026-12-11
 
 [Description](d-3-3-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Back to entries](l-3-3-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](m-3-0-0-on-open.md "Return to the five-section main menu.")
 

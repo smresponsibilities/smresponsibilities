@@ -13,7 +13,7 @@
 - Total: 2,728
 - LeetCode: 2,077
 - Codeforces: 651
-- Snapshot: 2026-12-10
+- Snapshot: 2026-12-11
 
 [Description](../../pages/scarlet-violet/d-3-3-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Back to entries](../../pages/scarlet-violet/l-3-3-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/scarlet-violet/m-3-0-0-on-open.md "Return to the five-section main menu.")
 
