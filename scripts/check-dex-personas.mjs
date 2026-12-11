@@ -39,7 +39,7 @@ async function installFixture(context){
   if(!match||!allowedRefs.has(match[1]))return route.fulfill({status:404,body:'Invalid snapshot'});
   const [,ref,encoded]=match;
   const path=decodeURIComponent(encoded);
-  if(path.split('/').some(x=>x==='..'||x==='.')||! /^(README\.md|dex-[\w./-]+)$/.test(path))return route.fulfill({status:404,body:'Invalid path'});
+  if(path.split('/').some(x=>x==='..'||x==='.')||! /^(README\.md|dex-[\w./-]+|profile-assets\/[\w.-]+)$/.test(path))return route.fulfill({status:404,body:'Invalid path'});
   let data;
   try{data=snapshot(ref,path);}catch{return route.fulfill({status:404,body:'Missing snapshot file'});}
   if(path.endsWith('.md')){
@@ -163,6 +163,13 @@ try{
        const hit=article.locator('img[alt="Profile hits"]');
        assert.equal(await hit.count(),1,'one accurately labeled hit counter required');
        assert.ok(!(await hit.getAttribute('src')).includes('extraCount'),'manual count offset must not return');
+       assert.equal(await article.locator('h1 img[alt="Profile hits"]').count(),1,'hit counter must be inline with the name');
+       const logos=article.locator('img[src^="profile-assets/"]');
+       assert.equal(await logos.count(),5,'five verified project logos required');
+       for(const logo of await logos.all()){
+        await logo.evaluate(el=>el.decode());
+        assert.ok(await logo.evaluate(el=>el.naturalWidth>0),'project logo must load');
+       }
       }
       for(const [name,slug] of [['Clickless','clickless'],['DIYPets','diypets'],['OmniScrobbler','omniscrobbler']]){
        const link=article.getByRole('link',{name,exact:true});

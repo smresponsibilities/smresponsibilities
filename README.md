@@ -1,15 +1,18 @@
-# Shivam Mahajan
+# Shivam Mahajan [![Profile hits](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20hits&color=dc4056)](https://github.com/smresponsibilities)
 
 I make everything from desktop tools and browser extensions to mobile apps, websites and data pipelines. My last role was a Technology Apprentice at Morgan Stanley, working on a CIAM data warehouse with Kafka, PySpark and Snowflake.
 
-**[See my projects](#projects)** · [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Email](mailto:shivammahajan.mail@gmail.com)
+**[See my projects](#projects)**
+
+[Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Email](mailto:shivammahajan.mail@gmail.com)
 
 <a name="sms-dex"></a>
 
 ### SM'S DEX (Interactive)
 
 <!-- DEX-GALLERY:START -->
-**Switch device:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
+**Switch device:**  
+**I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
 
 **Kanto · Red / Blue** · Main menu
 
@@ -81,11 +84,11 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 
 ### Projects
 
-- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) — an Android app that calls you when a task is due. [Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing)
-- [Clickless](https://github.com/smresponsibilities/clickless) — move and click the mouse using a keyboard. [Browser demo](https://shivammahajan.com/clickless/)
-- [DIYPets](https://github.com/smresponsibilities/diypets) — animated desktop pets in Rust. [Browser playground](https://shivammahajan.com/diypets/)
-- [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — a browser extension for tracking what you watch and read, with local history.
-- [Chaincode](https://github.com/smresponsibilities/Chain-Code) — code-to-NFT platform; third place at HackIndia Regionals.
+- <img src="profile-assets/catcaller.png" width="24" height="24" align="middle" alt=""> [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) — an Android app that calls you when a task is due. [Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing)
+- <img src="profile-assets/clickless.svg" width="24" height="24" align="middle" alt=""> [Clickless](https://github.com/smresponsibilities/clickless) — move and click the mouse using a keyboard. [Browser demo](https://shivammahajan.com/clickless/)
+- <img src="profile-assets/diypets.png" width="24" height="24" align="middle" alt=""> [DIYPets](https://github.com/smresponsibilities/diypets) — animated desktop pets in Rust. [Browser playground](https://shivammahajan.com/diypets/)
+- <img src="profile-assets/omniscrobbler.png" width="24" height="24" align="middle" alt=""> [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — a browser extension for tracking what you watch and read, with local history.
+- <img src="profile-assets/chaincode.svg" width="24" height="24" align="middle" alt=""> [Chaincode](https://github.com/smresponsibilities/Chain-Code) — code-to-NFT platform; third place at HackIndia Regionals.
 - [QuizDeck](https://github.com/smresponsibilities/QuizDeck) — multiplayer quizzes with Socket.IO rooms and scoring. [Case study](https://shivammahajan.com/projects/quizdeck/)
 - [ClickHouse CSV tool](https://github.com/smresponsibilities/Ingestion-Tool) — CSV import and export. [Case study](https://shivammahajan.com/projects/clickhouse-ingestion/)
 
@@ -102,5 +105,3 @@ Contributed to core MediaWiki through Wikimedia's Road to Wiki cohort. Co-founde
 B.E. Computer Science, Chitkara University · 9.35/10 CGPA.
 
 [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan)
-
-[![Profile hits](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20hits&color=dc4056)](https://github.com/smresponsibilities)
