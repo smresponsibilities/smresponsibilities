@@ -1,0 +1,112 @@
+{
+  "pages": 5001,
+  "diagrams": 10,
+  "hardwareRows": 23523,
+  "activeHardwareLinks": 6148,
+  "devices": [
+    {
+      "device": "red",
+      "mappedHardware": 23,
+      "pages": 500
+    },
+    {
+      "device": "gold",
+      "mappedHardware": 8,
+      "pages": 500
+    },
+    {
+      "device": "ruby",
+      "mappedHardware": 7,
+      "pages": 500
+    },
+    {
+      "device": "diamond",
+      "mappedHardware": 7,
+      "pages": 500
+    },
+    {
+      "device": "heartgold",
+      "mappedHardware": 0,
+      "pages": 500
+    },
+    {
+      "device": "black",
+      "mappedHardware": 2,
+      "pages": 500
+    },
+    {
+      "device": "x",
+      "mappedHardware": 0,
+      "pages": 500
+    },
+    {
+      "device": "sun-moon",
+      "mappedHardware": 0,
+      "pages": 500
+    },
+    {
+      "device": "sword-shield",
+      "mappedHardware": 0,
+      "pages": 500
+    },
+    {
+      "device": "scarlet-violet",
+      "mappedHardware": 0,
+      "pages": 500
+    }
+  ],
+  "geometry": [
+    {
+      "device": "red",
+      "markers": 23,
+      "leaderLength": 1018
+    },
+    {
+      "device": "gold",
+      "markers": 8,
+      "leaderLength": 278
+    },
+    {
+      "device": "ruby",
+      "markers": 7,
+      "leaderLength": 282
+    },
+    {
+      "device": "diamond",
+      "markers": 7,
+      "leaderLength": 279
+    },
+    {
+      "device": "heartgold",
+      "markers": 0,
+      "leaderLength": 0
+    },
+    {
+      "device": "black",
+      "markers": 2,
+      "leaderLength": 88
+    },
+    {
+      "device": "x",
+      "markers": 0,
+      "leaderLength": 0
+    },
+    {
+      "device": "sun-moon",
+      "markers": 0,
+      "leaderLength": 0
+    },
+    {
+      "device": "sword-shield",
+      "markers": 0,
+      "leaderLength": 0
+    },
+    {
+      "device": "scarlet-violet",
+      "markers": 0,
+      "leaderLength": 0
+    }
+  ],
+  "markerCount": 47,
+  "nativeVisualCertification": false
+}

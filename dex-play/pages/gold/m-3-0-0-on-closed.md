@@ -2,35 +2,40 @@
 
 **Choose a generation:** [I](../../pages/red/m-3-0-0-on-closed.md) · **II** · [III](../../pages/ruby/m-3-0-0-on-closed.md) · [IV](../../pages/diamond/m-3-0-0-on-closed.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-closed.md) · [V](../../pages/black/m-3-0-0-on-closed.md) · [VI](../../pages/x/m-3-0-0-on-closed.md) · [VII](../../pages/sun-moon/m-3-0-0-on-closed.md) · [VIII](../../pages/sword-shield/m-3-0-0-on-closed.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-closed.md)
 
-**Johto · Gold / Silver** · Closed
+**Johto · Gold / Silver** · Closed / compact
 
-<p align="center"><a href="../../pages/gold/m-3-0-0-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/748aca4a787813c9ef01de26.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/gold/m-3-0-0-on-open.md" title="Unfold device: Unfold device; preserve the selection and power state."><img src="../../art/748aca4a787813c9ef01de26.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
-This device is closed. Tap the artwork or [Open / unlock](../../pages/gold/m-3-0-0-on-open.md "Open or unlock the device; restore the selection.") to resume.
+Two leaves fold in the original design: upper leaf and right leaf. Tap the artwork or [Unfold device](../../pages/gold/m-3-0-0-on-open.md "Unfold device; preserve the selection and power state.") to resume.
 
-[Open / unlock](../../pages/gold/m-3-0-0-on-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Unfold device](../../pages/gold/m-3-0-0-on-open.md "Unfold device; preserve the selection and power state.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>
 
-<img src="../../art/6465b7eb25dfe73fa90ef735.svg" width="100%" alt="Numbered diagram of Johto Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Back; 7 is Open entry; 8 is Main menu; 9 is Open profile">
+Open reference diagram (not a live view). Numbers mark physical buttons only.
 
-| # | Control | What it does |
+<img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
+
+**How to use this view:** Inactive while locked; use the unlock link or closed artwork.
+
+Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+
+| # | Physical location | What it does in this state |
 | --- | --- | --- |
-| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
-| 2 | Previous item | Select the previous item; wrap from the first to the last. |
-| 3 | Next page | Next section in menus; switch detail pages inside an entry. |
-| 4 | Next item | Select the next item; wrap from the last to the first. |
-| 5 | Previous page | Previous section in menus; switch detail pages inside an entry. |
-| 6 | Back | Return from an entry to its list, or from a list to the main menu. |
-| 7 | Open entry | Open the selected section or entry. |
-| 8 | Main menu | Return to the five-section main menu. |
-| 9 | Open profile | Open Profile: biography and numbers. |
+| 1 | D-pad up | Inactive while locked. Unlock the device first. |
+| 2 | D-pad right | Inactive while locked. Unlock the device first. |
+| 3 | D-pad down | Inactive while locked. Unlock the device first. |
+| 4 | D-pad left | Inactive while locked. Unlock the device first. |
+| 5 | Upper black oval | Inactive while locked. Unlock the device first. |
+| 6 | Left black round button | Inactive while locked. Unlock the device first. |
+| 7 | Lower black oval | Inactive while locked. Unlock the device first. |
+| 8 | Right black round button | Inactive while locked. Unlock the device first. |
 
-**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Unfold device link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
 
-Each press opens a new GitHub page.
+Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 
 </details>

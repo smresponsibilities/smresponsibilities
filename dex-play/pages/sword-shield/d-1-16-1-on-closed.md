@@ -2,27 +2,30 @@
 
 **Choose a generation:** [I](../../pages/red/d-1-16-1-on-closed.md) · [II](../../pages/gold/d-1-16-1-on-closed.md) · [III](../../pages/ruby/d-1-16-1-on-closed.md) · [IV](../../pages/diamond/d-1-16-1-on-closed.md) · [IV-r](../../pages/heartgold/d-1-16-1-on-closed.md) · [V](../../pages/black/d-1-16-1-on-closed.md) · [VI](../../pages/x/d-1-16-1-on-closed.md) · [VII](../../pages/sun-moon/d-1-16-1-on-closed.md) · **VIII** · [IX](../../pages/scarlet-violet/d-1-16-1-on-closed.md)
 
-**Galar · Sword / Shield** · Closed
+**Galar · Sword / Shield** · Rear view
 
-<p align="center"><a href="../../pages/sword-shield/d-1-16-1-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/sword-shield/d-1-16-1-on-open.md" title="Return to front: Return to front; preserve the selection and power state."><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-This device is closed. Tap the artwork or [Open / unlock](../../pages/sword-shield/d-1-16-1-on-open.md "Open or unlock the device; restore the selection.") to resume.
+This design has no closing lid; the alternate artwork shows the rear view. Tap the artwork or [Return to front](../../pages/sword-shield/d-1-16-1-on-open.md "Return to front; preserve the selection and power state.") to resume.
 
-[Open / unlock](../../pages/sword-shield/d-1-16-1-on-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Return to front](../../pages/sword-shield/d-1-16-1-on-open.md "Return to front; preserve the selection and power state.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>
 
-<img src="../../art/adcee7a053d79bcb677679bc.svg" width="100%" alt="Numbered diagram of Galar Pokédex: 1 is the screen; ">
+Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.
 
-| # | Control | What it does |
-| --- | --- | --- |
-| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+<img src="../../art/19b08f8f1d34d105f27b1e61.svg" width="100%" alt="Button guide diagram of Galar · Sword / Shield Pokédex, open reference view">
 
-**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+**How to use this view:** Inactive while locked; use the unlock link or closed artwork.
 
-Each press opens a new GitHub page.
+This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
+
+
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Return to front link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
+
+Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 
 </details>

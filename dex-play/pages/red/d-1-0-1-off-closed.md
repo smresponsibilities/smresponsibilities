@@ -2,50 +2,55 @@
 
 **Choose a generation:** **I** · [II](../../pages/gold/d-1-0-1-off-closed.md) · [III](../../pages/ruby/d-1-0-1-off-closed.md) · [IV](../../pages/diamond/d-1-0-1-off-closed.md) · [IV-r](../../pages/heartgold/d-1-0-1-off-closed.md) · [V](../../pages/black/d-1-0-1-off-closed.md) · [VI](../../pages/x/d-1-0-1-off-closed.md) · [VII](../../pages/sun-moon/d-1-0-1-off-closed.md) · [VIII](../../pages/sword-shield/d-1-0-1-off-closed.md) · [IX](../../pages/scarlet-violet/d-1-0-1-off-closed.md)
 
-**Kanto · Red / Blue** · Closed
+**Kanto · Red / Blue** · Closed / compact
 
-<p align="center"><a href="../../pages/red/d-1-0-1-off-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/6f242a7a091e51bb45898106.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/red/d-1-0-1-off-open.md" title="Open side cover: Open side cover; preserve the selection and power state."><img src="../../art/6f242a7a091e51bb45898106.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-This device is closed. Tap the artwork or [Open / unlock](../../pages/red/d-1-0-1-off-open.md "Open or unlock the device; restore the selection.") to resume.
+The side cover hinges sideways in the original design. Tap the artwork or [Open side cover](../../pages/red/d-1-0-1-off-open.md "Open side cover; preserve the selection and power state.") to resume.
 
-[Open / unlock](../../pages/red/d-1-0-1-off-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Open side cover](../../pages/red/d-1-0-1-off-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>
 
-<img src="../../art/c12e6e6ab16b62336f3c72c9.svg" width="100%" alt="Numbered diagram of Kanto Pokédex: 1 is the screen; 2 is Back one level; 3 is Main menu; 4 is Open selected entry; 5 is Change detail page; 6 is Previous item; 7 is Previous page; 8 is Next page; 9 is Next item; 10 is Profile; 11 is Moves; 12 is Encounters; 13 is Ribbons; 14 is Dex; 15 is Main menu; 16 is Previous item; 17 is Next item; 18 is Open selected entry; 19 is Back one level; 20 is Previous page, white key; 21 is Next page, white key; 22 is Previous item, black key; 23 is Next item, black key; 24 is Power on or off">
+Open reference diagram (not a live view). Numbers mark physical buttons only.
 
-| # | Control | What it does |
+<img src="../../art/12cf339fe94b97a5b8e7f6b6.svg" width="100%" alt="Button guide diagram of Kanto · Red / Blue Pokédex, open reference view; 1 is Black round button; 2 is Red horizontal button; 3 is Blue horizontal button; 4 is Small red bezel button; 5 is D-pad up; 6 is D-pad left; 7 is D-pad right; 8 is D-pad down; 9 is Cyan keypad top row, column 1; 10 is Cyan keypad top row, column 2; 11 is Cyan keypad top row, column 3; 12 is Cyan keypad top row, column 4; 13 is Cyan keypad top row, column 5; 14 is Cyan keypad bottom row, column 1; 15 is Cyan keypad bottom row, column 2; 16 is Cyan keypad bottom row, column 3; 17 is Cyan keypad bottom row, column 4; 18 is Cyan keypad bottom row, column 5; 19 is Left white key; 20 is Right white key; 21 is Left black auxiliary key; 22 is Right black auxiliary key; 23 is Yellow round button">
+
+**How to use this view:** Inactive while locked; use the unlock link or closed artwork.
+
+Only the 23 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+
+| # | Physical location | What it does in this state |
 | --- | --- | --- |
-| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
-| 2 | Back one level | Return from an entry to its list, or from a list to the main menu. |
-| 3 | Main menu | Return to the five-section main menu. |
-| 4 | Open selected entry | Open the selected section or entry. |
-| 5 | Change detail page | Switch between the description and facts pages; otherwise select the next section. |
-| 6 | Previous item | Select the previous item; wrap from the first to the last. |
-| 7 | Previous page | Previous section in menus; switch detail pages inside an entry. |
-| 8 | Next page | Next section in menus; switch detail pages inside an entry. |
-| 9 | Next item | Select the next item; wrap from the last to the first. |
-| 10 | Profile | Open Profile: biography and numbers. |
-| 11 | Moves | Open Moves: software projects. |
-| 12 | Encounters | Open Encounters: work experience. |
-| 13 | Ribbons | Open Ribbons: achievements. |
-| 14 | Dex | Open Dex: developer entries. |
-| 15 | Main menu | Return to the five-section main menu. |
-| 16 | Previous item | Select the previous item; wrap from the first to the last. |
-| 17 | Next item | Select the next item; wrap from the last to the first. |
-| 18 | Open selected entry | Open the selected section or entry. |
-| 19 | Back one level | Return from an entry to its list, or from a list to the main menu. |
-| 20 | Previous page, white key | Previous section in menus; switch detail pages inside an entry. |
-| 21 | Next page, white key | Next section in menus; switch detail pages inside an entry. |
-| 22 | Previous item, black key | Select the previous item; wrap from the first to the last. |
-| 23 | Next item, black key | Select the next item; wrap from the last to the first. |
-| 24 | Power on or off | Turn the screen on or off without losing the selected entry. |
+| 1 | Black round button | Inactive while locked. Unlock the device first. |
+| 2 | Red horizontal button | Inactive while locked. Unlock the device first. |
+| 3 | Blue horizontal button | Inactive while locked. Unlock the device first. |
+| 4 | Small red bezel button | Inactive while locked. Unlock the device first. |
+| 5 | D-pad up | Inactive while locked. Unlock the device first. |
+| 6 | D-pad left | Inactive while locked. Unlock the device first. |
+| 7 | D-pad right | Inactive while locked. Unlock the device first. |
+| 8 | D-pad down | Inactive while locked. Unlock the device first. |
+| 9 | Cyan keypad top row, column 1 | Inactive while locked. Unlock the device first. |
+| 10 | Cyan keypad top row, column 2 | Inactive while locked. Unlock the device first. |
+| 11 | Cyan keypad top row, column 3 | Inactive while locked. Unlock the device first. |
+| 12 | Cyan keypad top row, column 4 | Inactive while locked. Unlock the device first. |
+| 13 | Cyan keypad top row, column 5 | Inactive while locked. Unlock the device first. |
+| 14 | Cyan keypad bottom row, column 1 | Inactive while locked. Unlock the device first. |
+| 15 | Cyan keypad bottom row, column 2 | Inactive while locked. Unlock the device first. |
+| 16 | Cyan keypad bottom row, column 3 | Inactive while locked. Unlock the device first. |
+| 17 | Cyan keypad bottom row, column 4 | Inactive while locked. Unlock the device first. |
+| 18 | Cyan keypad bottom row, column 5 | Inactive while locked. Unlock the device first. |
+| 19 | Left white key | Inactive while locked. Unlock the device first. |
+| 20 | Right white key | Inactive while locked. Unlock the device first. |
+| 21 | Left black auxiliary key | Inactive while locked. Unlock the device first. |
+| 22 | Right black auxiliary key | Inactive while locked. Unlock the device first. |
+| 23 | Yellow round button | Inactive while locked. Unlock the device first. |
 
-**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Open side cover link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
 
-Each press opens a new GitHub page.
+Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 
 </details>
