@@ -4,11 +4,11 @@
 
 **Kanto · Red / Blue** · Closed / compact
 
+**Device controls:** [Open side cover](../../pages/red/l-4-8-0-on-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/red/l-4-8-0-on-open.md" title="Open side cover: Open side cover; preserve the selection and power state."><img src="../../art/6f242a7a091e51bb45898106.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
 The side cover hinges sideways in the original design. Tap the artwork or [Open side cover](../../pages/red/l-4-8-0-on-open.md "Open side cover; preserve the selection and power state.") to resume.
-
-[Open side cover](../../pages/red/l-4-8-0-on-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 

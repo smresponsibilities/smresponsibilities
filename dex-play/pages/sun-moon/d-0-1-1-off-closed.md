@@ -4,11 +4,11 @@
 
 **Alola · Sun / Moon** · Rear view
 
-<p align="center"><a href="../../pages/sun-moon/d-0-1-1-off-open.md" title="Return to front: Return to front; preserve the selection and power state."><img src="../../art/787e2b2c29847f2e3d687e55.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></a></p>
+**Device controls:** [Flip to front](../../pages/sun-moon/d-0-1-1-off-open.md "Flip to front; preserve the selection and power state.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
-This design has no closing lid; the alternate artwork shows the rear view. Tap the artwork or [Return to front](../../pages/sun-moon/d-0-1-1-off-open.md "Return to front; preserve the selection and power state.") to resume.
+<p align="center"><a href="../../pages/sun-moon/d-0-1-1-off-open.md" title="Flip to front: Flip to front; preserve the selection and power state."><img src="../../art/787e2b2c29847f2e3d687e55.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></a></p>
 
-[Return to front](../../pages/sun-moon/d-0-1-1-off-open.md "Return to front; preserve the selection and power state.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+This design has no closing lid; the alternate artwork shows the rear view. Tap the artwork or [Flip to front](../../pages/sun-moon/d-0-1-1-off-open.md "Flip to front; preserve the selection and power state.") to resume.
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -24,7 +24,7 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Return to front link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to front link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
 
 Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 

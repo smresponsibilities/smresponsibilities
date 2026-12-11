@@ -4,11 +4,11 @@
 
 **Kalos · X / Y** · Closed / compact
 
+**Device controls:** [Separate display halves](../../pages/x/d-4-3-1-off-open.md "Separate display halves; preserve the selection and power state.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/x/d-4-3-1-off-open.md" title="Separate display halves: Separate display halves; preserve the selection and power state."><img src="../../art/e8b73d2f093cccbd3716c57b.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
 The upper and lower halves slide in opposite vertical directions. Tap the artwork or [Separate display halves](../../pages/x/d-4-3-1-off-open.md "Separate display halves; preserve the selection and power state.") to resume.
-
-[Separate display halves](../../pages/x/d-4-3-1-off-open.md "Separate display halves; preserve the selection and power state.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 

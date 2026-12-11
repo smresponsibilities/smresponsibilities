@@ -4,11 +4,11 @@
 
 **Unova · Black / White** · Closed / compact
 
+**Device controls:** [Extend screen tray](../../pages/black/d-1-5-1-off-open.md "Extend screen tray; preserve the selection and power state.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/black/d-1-5-1-off-open.md" title="Extend screen tray: Extend screen tray; preserve the selection and power state."><img src="../../art/78fccd15c4b7109f8faa7fd3.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></a></p>
 
 The upper tray slides vertically; the lower body stays fixed. Tap the artwork or [Extend screen tray](../../pages/black/d-1-5-1-off-open.md "Extend screen tray; preserve the selection and power state.") to resume.
-
-[Extend screen tray](../../pages/black/d-1-5-1-off-open.md "Extend screen tray; preserve the selection and power state.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 

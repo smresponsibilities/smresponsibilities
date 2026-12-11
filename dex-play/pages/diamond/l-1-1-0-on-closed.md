@@ -4,11 +4,11 @@
 
 **Sinnoh · Diamond / Pearl** · Closed / compact
 
+**Device controls:** [Open top cover](../../pages/diamond/l-1-1-0-on-open.md "Open top cover; preserve the selection and power state.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/diamond/l-1-1-0-on-open.md" title="Open top cover: Open top cover; preserve the selection and power state."><img src="../../art/a508419b65b3720c7ac93967.svg" width="100%" alt="Sinnoh Diamond / Pearl Pokédex — complete device view"></a></p>
 
 The top cover hinges vertically in the original design. Tap the artwork or [Open top cover](../../pages/diamond/l-1-1-0-on-open.md "Open top cover; preserve the selection and power state.") to resume.
-
-[Open top cover](../../pages/diamond/l-1-1-0-on-open.md "Open top cover; preserve the selection and power state.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 

@@ -4,11 +4,11 @@
 
 **Johto · Gold / Silver** · Closed / compact
 
+**Device controls:** [Unfold device](../../pages/gold/d-1-17-0-on-open.md "Unfold device; preserve the selection and power state.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/gold/d-1-17-0-on-open.md" title="Unfold device: Unfold device; preserve the selection and power state."><img src="../../art/748aca4a787813c9ef01de26.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
 Two leaves fold in the original design: upper leaf and right leaf. Tap the artwork or [Unfold device](../../pages/gold/d-1-17-0-on-open.md "Unfold device; preserve the selection and power state.") to resume.
-
-[Unfold device](../../pages/gold/d-1-17-0-on-open.md "Unfold device; preserve the selection and power state.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 

@@ -4,11 +4,11 @@
 
 **Johto · HeartGold / SoulSilver** · Closed / compact
 
+**Device controls:** [Open top cover](../../pages/heartgold/d-4-12-1-off-open.md "Open top cover; preserve the selection and power state.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
 <p align="center"><a href="../../pages/heartgold/d-4-12-1-off-open.md" title="Open top cover: Open top cover; preserve the selection and power state."><img src="../../art/2d7786477ae1588df271b0b8.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></a></p>
 
 The top cover hinges vertically in the original design. Tap the artwork or [Open top cover](../../pages/heartgold/d-4-12-1-off-open.md "Open top cover; preserve the selection and power state.") to resume.
-
-[Open top cover](../../pages/heartgold/d-4-12-1-off-open.md "Open top cover; preserve the selection and power state.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
