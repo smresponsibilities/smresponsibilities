@@ -51,11 +51,10 @@ const browser=await engine.launch();
 const context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage();
 const results=[];
-const surfaceSelector='table:has(img), img[alt*="complete device view"]';
-const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator(surfaceSelector)}).first();
+const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
 const link=label=>article().getByRole('link',{name:label,exact:true}).first();
 const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
-const slices=async()=>{await article().locator('table:has(img)').first().waitFor({state:'visible'});};
+const slices=async()=>{await guide();const summary=article().getByText('Direct artwork buttons (experimental)',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
 async function visit(url){
  const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
  assert.ok(r&&(r.ok()||r.status()===304),'start HTTP '+r?.status()+' '+url);
@@ -77,8 +76,7 @@ async function verify(d,s){
  // connected image only after the intended textual state has appeared.
  const art=await (await page.waitForFunction(async ({region,games})=>{
   for(const a of document.querySelectorAll('article.markdown-body')){
-   if(!a.innerText.includes(region+' · '+games))continue;
-   const img=[...a.querySelectorAll('table:has(img) img, img[alt*="complete device view"]')].find(e=>e.isConnected&&e.getBoundingClientRect().width>0);
+   const img=[...a.querySelectorAll('img[alt*="complete device view"]')].find(e=>e.isConnected&&e.alt.includes(region+' '+games)&&e.getBoundingClientRect().width>0);
    if(!img)continue;
    try{await img.decode();}catch{continue;}
    if(img.isConnected&&img.naturalWidth>0)return {src:img.getAttribute('src'),excerpt:a.innerText.slice(0,900)};
@@ -129,9 +127,7 @@ async function rootSuite(url,ref){
   await from(url,()=>stateClick(ref,red,expected(start,a),label));
  for(const [label,a] of [['Close / lock','toggle'],['Power off','power']])
   await from(url,async()=>{await guide();await stateClick(ref,red,expected(start,a),label);});
- for(const [i,label] of ['PROFILE','MOVES','ENCOUNTERS','RIBBONS','DEX'].entries()){
-  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),label+' screen artwork',article().locator('table img[alt^="'+(i===0?'› ':'')+label+': Open this portfolio section"]').first()));
- }
+ await from(url,async()=>{const image=article().locator('img[alt*="complete device view"]').first();await image.evaluate(e=>e.decode());assert.equal(await article().locator('table img[title][alt]').count(),0,'sliced art regression');const box=await image.boundingBox();assert.ok(box.width>0&&box.height>0);});
  await from(url,async()=>click('See my projects',link('See my projects'),url+'#projects',async()=>{
   const h=article().getByRole('heading',{name:'Projects',exact:true,level:3});
   await h.waitFor();
@@ -173,31 +169,8 @@ async function deviceSuite(ref,d){
  await stateClick(ref,d,start,'Power on');
  await from(stateURL(ref,d,closed),()=>stateClick(ref,d,start,'Reset'));
  await from(stateURL(ref,d,off),()=>stateClick(ref,d,start,'Reset'));
- // Slice actions are tested through actual image pixels (not title/href inspection).
- // The title identifies the control; the independently defined action sets the target.
- await from(root,async()=>{
-  await slices();
-  const all=article().locator('img[title][alt]');
-  const titles=await all.evaluateAll(imgs=>imgs.map(i=>i.getAttribute('title')));
-  const specs=titles.map((title,index)=>{
-   const label=title.split(': ')[0];
-   const c=d.controls.find(v=>v.label===label);
-   const screenLabel=label.replace(/^›\s*/,'').trim(),stem=screenLabel.replace(/…$/,'');
-   const row=sections.findIndex(v=>screenLabel===v.name||(screenLabel.endsWith('…')&&v.name.startsWith(stem)));
-   const a=c?.action??(row>=0?'row:'+row:('MAIN MENU'.startsWith(stem)&&stem.startsWith('MAIN'))?'menu':('‹ BACK'.startsWith(stem)&&stem.startsWith('‹'))?'back':('MENU'.startsWith(stem)&&stem.startsWith('M'))?'menu':null);
-   return {title,index,a};
-  });
-  for(const spec of specs){
-   if(!spec.a)throw Error('Unclassified active artwork slice '+spec.title);
-   await from(root,async()=>{
-    await slices();
-    await stateClick(ref,d,expected(start,spec.a),'slice '+spec.index+' '+spec.title,article().locator('img[title][alt]').nth(spec.index));
-   });
-   if(scope==='smoke')break;
-  }
- });
  await from(root,()=>click('Return to GitHub profile',link('Return to GitHub profile'),repo+'/blob/'+ref+'/README.md#sms-dex',async()=>{
-  await article().getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true}).waitFor();
+  await article().getByRole('heading',{name:"SM'S DEX",exact:true}).waitFor();
   return {returnSurface:'branch README',fragment:new URL(page.url()).hash};
  }));
 }

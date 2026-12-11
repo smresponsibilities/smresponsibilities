@@ -72,10 +72,7 @@ const personas=[
 ];
 const evidence=[];
 const browser=await engine.launch();
-const surfaceSelector='table:has(img), img[alt*="complete device view"]';
-const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator(surfaceSelector)}).first();
-const artOf=article=>article.locator('table:has(img) img, img[alt*="complete device view"]').first();
-const deviceOf=article=>article.locator(surfaceSelector).first();
+const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
 async function measure(el){return await el.evaluate(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth}});}
 try{
  for(const [version,ref] of [['before',baseline],['after',candidate]]){
@@ -91,7 +88,7 @@ try{
     assert.ok(response?.ok(),'HTTP '+response?.status());
     const article=readme(page);
     await article.waitFor({timeout:30000});
-    const image=artOf(article);
+    const image=article.locator('img[alt*="complete device view"]').first();
     await image.waitFor({state:'visible',timeout:30000});
     await image.scrollIntoViewIfNeeded();
     await image.evaluate(el=>el.decode());
@@ -99,7 +96,7 @@ try{
     await page.evaluate(()=>window.scrollTo(0,0));
     record.readyMs=Date.now()-start;
     record.firstViewport=await page.locator('body').evaluate(()=>({height:innerHeight,width:innerWidth,scrollHeight:document.documentElement.scrollHeight}));
-    record.device=await measure(deviceOf(article));
+    record.device=await measure(image);
     record.professionalProjects=await (await page.waitForFunction(()=>{for(const h of document.querySelectorAll('article.markdown-body h3')){if(h.textContent.trim()!=='Projects')continue;const r=h.getBoundingClientRect();if(h.isConnected&&r.width>0&&r.height>0)return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight};}return false;},null,{timeout:30000})).jsonValue();
     const generation=article.getByRole('link',{name:'IX',exact:true}).first();
     const guide=article.getByText(version==='before'?'How to use this device — annotated controls':'Button guide',{exact:true}).first();
@@ -151,36 +148,34 @@ try{
       const target=article.getByRole('link',{name:label,exact:true,includeHidden:true}).first();
       assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,new URL(repo+ref+'/dex-play/pages/'+dest).pathname,'incorrect button target '+label);
      }
-     const profileTile=article.locator('table img[alt^="› PROFILE: Open this portfolio section"]').first();
-     assert.equal(new URL(await profileTile.locator('..').getAttribute('href'),page.url()).pathname,new URL(repo+ref+'/dex-play/pages/red/l-0-0-0-on-open.md').pathname,'incorrect Profile screen tile');
      // Actually click every named root destination on desktop and mobile, including
      // controls inside the guide. Do not count inspecting href/title as navigation.
      if(mode==='local'&&['technical-recruiter','impatient-mobile'].includes(id)){
       record.rootClickProof=[];
       const probe=await context.newPage();
-      const cases=[...Object.entries(rootTargets),['Profile screen tile','red/l-0-0-0-on-open.md'],['Ribbons screen tile','red/l-3-0-0-on-open.md']];
+      const cases=Object.entries(rootTargets);
       try{
        for(const [label,dest] of cases){
         const res=await probe.goto(root,{waitUntil:'domcontentloaded'});
         assert.ok(res?.ok(),'profile fixture unavailable');
         const profileArticle=readme(probe);
-        const control=label==='Profile screen tile'?profileArticle.locator('table img[alt^="› PROFILE: Open this portfolio section"]').first():label==='Ribbons screen tile'?profileArticle.locator('table img[alt^="RIBBONS: Open this portfolio section"]').first():profileArticle.getByRole('link',{name:label,exact:true}).first();
+        const control=label==='primary artwork'?profileArticle.locator('img[alt*="complete device view"]').first().locator('..'):profileArticle.getByRole('link',{name:label,exact:true}).first();
         if(['Close / lock','Power off','Dex'].includes(label))await profileArticle.getByText('Button guide',{exact:true}).first().click();
         await control.waitFor({state:'visible'});
         const expectedPath=new URL(repo+ref+'/dex-play/pages/'+dest).pathname;
-        const href=await (label.endsWith('screen tile')?control.locator('..'):control).getAttribute('href');
+        const href=await control.getAttribute('href');
         assert.equal(new URL(href,probe.url()).pathname,expectedPath);
         await control.click();
         await probe.waitForURL(u=>u.pathname===expectedPath,{timeout:15000});
         const state=readme(probe);
         await state.waitFor({timeout:15000});
-        const art=artOf(state);
+        const art=state.locator('img[alt*="complete device view"]').first();
         await art.scrollIntoViewIfNeeded();
         await art.evaluate(el=>el.decode());
         assert.ok(await art.evaluate(el=>el.naturalWidth>0));
         assert.equal(new URL(probe.url()).pathname,expectedPath,'state redirected after loading');
         const expectedMd=snapshot(candidate,'dex-play/pages/'+dest).toString('utf8');
-        const expectedArt=expectedMd.match(/<table width="100%"><tbody><tr><td align="center"><a [^>]+><img src="([^"]+)"/)?.[1]??expectedMd.match(/<p align="center"><a [^>]+><img src="([^"]+)"/)?.[1];
+        const expectedArt=expectedMd.match(/<p align="center">(?:<a [^>]+>)?<img src="([^"]+)"/)?.[1];
         assert.ok(expectedArt,'missing destination artwork in committed state');
         assert.equal(await art.getAttribute('src'),expectedArt,'wrong artwork after button click');
         record.rootClickProof.push({label,dest,finalUrl:probe.url(),art:expectedArt});
@@ -188,7 +183,7 @@ try{
       }finally{await probe.close();}
       assert.equal(record.rootClickProof.length,cases.length);
      }
-     const dexHeading=article.getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true});
+     const dexHeading=article.getByRole('heading',{name:"SM'S DEX",exact:true});
      const headingBox=await measure(dexHeading);
      const switchBox=await measure(generation);
      assert.ok(switchBox.y>=headingBox.y&&switchBox.y<record.device.y,'device selector must precede artwork and follow heading');
@@ -249,7 +244,7 @@ try{
     await next.waitFor({timeout:30000});
     assert.equal(new URL(page.url()).pathname,expected.pathname,'redirected away from intended state');
     if(goal!=='IX')assert.ok(await next.getByText(goal+' — choose an entry',{exact:true}).isVisible(),'wrong destination section '+goal);
-    const nextImage=artOf(next);
+    const nextImage=next.locator('img[alt*="complete device view"]').first();
     await nextImage.scrollIntoViewIfNeeded();
     await nextImage.evaluate(el=>el.decode());
     assert.ok(await nextImage.evaluate(el=>el.naturalWidth>0),'destination artwork did not load');
