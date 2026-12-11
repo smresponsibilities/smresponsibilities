@@ -20,9 +20,9 @@ Explore my work through an original Pokédex design. Start with **Projects** in 
 <!-- DEX-GALLERY:START -->
 **Kanto · Red / Blue** · Main menu
 
-**Start here:** [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
+**Start here: [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.")** · [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
-<p align="center"><a href="dex-play/pages/red/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
+<p align="center"><a href="dex-play/pages/red/l-1-0-0-on-open.md" title="Explore projects: Open this portfolio section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
 [Close / lock](dex-play/pages/red/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
