@@ -2,8 +2,13 @@ name: Regenerate interactive Dex pages
 on:
   push:
     branches: [fix/profile-spacing-project-logos]
-    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', 'scripts/check-dex-nested-clicks.mjs', 'scripts/check-dex-public-profile.mjs', 'scripts/check-dex-native-pixels.mjs', 'scripts/check-dex-personas.mjs', 'dex-assets/**', '.github/workflows/dex-interactive-regenerate.yml']
+    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-content.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', 'scripts/check-dex-nested-clicks.mjs', 'scripts/check-dex-public-profile.mjs', 'scripts/check-dex-native-pixels.mjs', 'scripts/check-dex-personas.mjs', 'dex-assets/**', '.github/workflows/dex-interactive-regenerate.yml']
   workflow_dispatch:
+    inputs:
+      full_live:
+        description: 'Run the expensive all-device live GitHub matrix as well as root acceptance'
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -20,13 +25,31 @@ jobs:
       head: ${{ steps.commit.outputs.head }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Detect changes that actually require regenerating artwork
+        id: changes
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = workflow_dispatch ] || [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE^{commit}"; then
+            echo 'render=true' >> "$GITHUB_OUTPUT"
+          elif git diff --quiet "$BEFORE" HEAD -- scripts/build-dex-nav.mjs scripts/dex-content.mjs dex-assets; then
+            echo 'render=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'render=true' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
+        if: steps.changes.outputs.render == 'true'
       - run: node scripts/build-dex-nav.mjs
+        if: steps.changes.outputs.render == 'true'
       - run: node scripts/build-dex-nav.mjs --check
+        if: steps.changes.outputs.render == 'true'
       - run: node scripts/check-dex-state-graph.mjs
       - uses: actions/upload-artifact@v4
         if: always()
@@ -50,6 +73,7 @@ jobs:
     needs: regenerate
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
@@ -80,9 +104,11 @@ jobs:
           include-hidden-files: true
 
   native-full:
-    needs: [regenerate, native-root]
+    needs: regenerate
+    if: github.event_name == 'workflow_dispatch' && inputs.full_live
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
@@ -114,8 +140,10 @@ jobs:
 
   live-after-regeneration:
     needs: regenerate
+    if: github.event_name == 'workflow_dispatch' && inputs.full_live
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
