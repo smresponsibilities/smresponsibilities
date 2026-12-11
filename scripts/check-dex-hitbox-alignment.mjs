@@ -16,10 +16,23 @@ await mkdir(out,{recursive:true});
 const report=[];
 function compare(a,b){
  const x=PNG.sync.read(a),y=PNG.sync.read(b);
- if(x.width!==y.width||x.height!==y.height)return {sameSize:false,actual:[x.width,x.height],baseline:[y.width,y.height]};
- let diff=0,bad=0;
- for(let i=0;i<x.data.length;i+=4){let n=0;for(let c=0;c<3;c++){const v=Math.abs(x.data[i+c]-y.data[i+c]);diff+=v;n=Math.max(n,v)}if(n>35)bad++;}
- return {sameSize:true,mean:diff/(x.width*x.height*3),badRatio:bad/(x.width*x.height)};
+ // Wrapper clips can round outward by one device pixel. Compare only a single
+ // global translation; never independently shift or align individual rows.
+ const sizeDelta=[x.width-y.width,x.height-y.height];
+ if(sizeDelta.some(v=>Math.abs(v)>2))return {sameSize:false,sizeDelta,actual:[x.width,x.height],baseline:[y.width,y.height]};
+ let best=null;
+ for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){
+  let diff=0,bad=0,n=0;
+  for(let i=0;i<x.height;i++)for(let j=0;j<x.width;j++){
+   const yy=i+dy,xx=j+dx;
+   if(xx<0||yy<0||xx>=y.width||yy>=y.height)continue;
+   const p=(i*x.width+j)*4,q=(yy*y.width+xx)*4;
+   let m=0;for(let c=0;c<3;c++){const v=Math.abs(x.data[p+c]-y.data[q+c]);diff+=v;m=Math.max(m,v);}if(m>35)bad++;n++;
+  }
+  const rec={sameSize:true,exactSize:sizeDelta.every(v=>!v),sizeDelta,dx,dy,mean:diff/(n*3),badRatio:bad/n,coverage:n/Math.max(x.width*x.height,y.width*y.height)};
+  if(!best||rec.mean<best.mean)best=rec;
+ }
+ return best;
 }
 async function save(){await writeFile(out+'/results.json',JSON.stringify(report,null,2));}
 try{
@@ -50,8 +63,11 @@ try{
    for(const name of variants){
     const rec={engine,mobile,name,status:'fail',presses:[]};report.push(rec);
     try{
-     const root=await ready(name);
-     const data=await root.evaluate(async (root,specs)=>{
+     let root,data;
+     for(let attempt=0;attempt<3;attempt++){
+     try{
+     root=await ready(name);
+     data=await root.evaluate(async (root,specs)=>{
       const images=[...root.querySelectorAll('img')],frames=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
       const first=images[0].getBoundingClientRect(),scale=first.width/specs[0].box[2];
       let maxEdge=0,maxGap=0,maxOverlap=0,last=null,row=null;
@@ -77,12 +93,15 @@ try{
       }
       return {maxEdge,maxGap,maxOverlap,scale,geometry,hits};
      },specs);
+     break;
+     }catch(e){if(attempt===2||!String(e).match(/DOM replaced|detached|execution context|not attached/i))throw e;}
+     }
      rec.geometry={maxEdge:data.maxEdge,maxGap:data.maxGap,maxOverlap:data.maxOverlap,scale:data.scale};
      rec.samples=data.hits.length;rec.wrong=data.hits.filter(h=>!h.within||h.actual!==h.expected);rec.boxes=data.geometry;
-     const img=await root.screenshot({path:out+'/'+(mobile?'mobile':'desktop')+'-'+variants.indexOf(name)+'.png',scale:'device',timeout:20000});
+     const img=await (await ready(name)).screenshot({path:out+'/'+(mobile?'mobile':'desktop')+'-'+variants.indexOf(name)+'.png',scale:'device',timeout:20000});
      if(name===variants[0])baseline=img;
      rec.visual=baseline?compare(img,baseline):null;
-     rec.status=rec.wrong.length===0&&data.maxEdge<=2&&data.maxGap<=1.5&&data.maxOverlap<=1.5&&rec.visual?.sameSize&&rec.visual.mean<=1&&rec.visual.badRatio<=.01?'candidate-pass':'fail';
+     rec.status=rec.wrong.length===0&&data.maxEdge<=2&&data.maxGap<=1.5&&data.maxOverlap<=1.5&&rec.visual?.sameSize&&rec.visual.coverage>=.98&&rec.visual.mean<=1&&rec.visual.badRatio<=.01?'candidate-pass':'fail';
     }catch(e){rec.error=String(e);}
     await save();console.log('PROBE '+JSON.stringify({engine,mobile,name,status:rec.status,samples:rec.samples,wrong:rec.wrong?.length,examples:rec.wrong?.slice(0,3),visual:rec.visual,geometry:rec.geometry,error:rec.error}));
    }
