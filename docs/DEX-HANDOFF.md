@@ -13,3 +13,7 @@ The ten original open art blobs and manifest are unchanged; cropped derivatives 
 
 ## Generation
 Run node scripts/build-dex-nav.mjs then node scripts/build-dex-nav.mjs --check and node scripts/check-dex-assets.mjs. The draft-only workflow builds and commits the generated pages on its own branch, without touching main. GitHub desktop/mobile visual acceptance and actual pointer testing remain necessary; static graph validation is not browser certification.
+
+## Mobile clipping correction
+
+The previous Kanto state used 188 slices over 31 rows. Thin rows inherit GitHub line-box height, and rounded widths can cause wrapping. The default display is now one complete, state-specific SVG at responsive width, with screen and hardware actions immediately beneath. The individual-hitbox mode remains available in a clearly labeled disclosure, with a single-cell table and 94% row budget. This is a deliberate visual-fidelity fallback, not a claim of seamless in-art controls. Browser checks test complete-view aspect ratio and clipping in Chromium and WebKit at 320, 375, 390, 430, 768 and 1024 px, using local GitHub-like CSS; screenshots are uploaded. Actual GitHub client rendering remains a separate acceptance gate.

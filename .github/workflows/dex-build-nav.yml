@@ -21,6 +21,14 @@ jobs:
       - run: node scripts/build-dex-nav.mjs
       - run: node scripts/check-dex-assets.mjs
       - run: node scripts/build-dex-nav.mjs --check
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node scripts/check-dex-responsive.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-responsive-proof
+          path: .scratch/dex-responsive
       - name: Publish generated state pages to draft branch
         run: |
           git config user.name 'github-actions[bot]'
