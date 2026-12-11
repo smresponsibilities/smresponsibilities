@@ -144,7 +144,7 @@ try{
      assert.equal(record.generationInitiallyVisible,true,'generation menu must be visible initially');
      const rootTargets={'About me':'red/l-0-0-0-on-open.md','Projects':'red/l-1-0-0-on-open.md','Work experience':'red/l-2-0-0-on-open.md','Achievements':'red/l-3-0-0-on-open.md','Developer Dex':'red/l-4-0-0-on-open.md','↑ Previous':'red/m-4-0-0-on-open.md','↓ Next':'red/m-1-0-0-on-open.md','Open selected':'red/l-0-0-0-on-open.md','Reset':'red/m-0-0-0-on-open.md','II':'gold/m-0-0-0-on-open.md','III':'ruby/m-0-0-0-on-open.md','IV':'diamond/m-0-0-0-on-open.md','IV-r':'heartgold/m-0-0-0-on-open.md','V':'black/m-0-0-0-on-open.md','VI':'x/m-0-0-0-on-open.md','VII':'sun-moon/m-0-0-0-on-open.md','VIII':'sword-shield/m-0-0-0-on-open.md','IX':'scarlet-violet/m-0-0-0-on-open.md','Close / lock':'red/m-0-0-0-on-closed.md','Power off':'red/m-0-0-0-off-open.md','Dex':'red/l-4-0-0-on-open.md'};
      for(const [label,dest] of Object.entries(rootTargets)){
-      const target=article.getByRole('link',{name:label,exact:true}).first();
+      const target=article.getByRole('link',{name:label,exact:true,includeHidden:true}).first();
       assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest,'incorrect button target '+label);
      }
      assert.equal(new URL(await image.locator('..').getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/red/l-0-0-0-on-open.md','incorrect primary artwork destination');
