@@ -1,12 +1,13 @@
 name: Pokédex persona acceptance
 on:
   push:
-    branches: [main, feat/github-dex-controls-20261211, fix/visible-dex-device-selector]
+    branches: [main, feat/github-dex-controls-20261211, fix/visible-dex-device-selector, fix/profile-spacing-project-logos]
     paths:
       - 'README.md'
       - 'scripts/check-dex-personas.mjs'
       - 'dex-play/**'
       - 'dex-preview.*'
+      - 'profile-assets/**'
       - '.github/workflows/dex-personas.yml'
   workflow_dispatch:
     inputs:

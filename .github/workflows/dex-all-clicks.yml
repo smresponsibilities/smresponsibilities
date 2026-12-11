@@ -1,0 +1,175 @@
+name: Dex exhaustive native click audit
+on:
+  push:
+    branches: [fix/profile-spacing-project-logos, main]
+    paths: ['README.md', 'dex-play/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dex-all-clicks-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: |
+          for shard in root 0 1 2 3 4 5 6 7 8 9; do
+            DEX_SHARD="$shard" DEX_PLAN_ONLY=1 node scripts/check-dex-all-clicks.mjs || exit 1
+          done
+        env:
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_TEST_SHA: ${{ github.sha }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-click-plan
+          path: .scratch/dex-all-clicks
+          include-hidden-files: true
+  root:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-all-clicks.mjs
+        env:
+          DEX_SHARD: root
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_TEST_SHA: ${{ github.sha }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-click-root-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-all-clicks
+          include-hidden-files: true
+  devices:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+        pair: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Test both devices even if the first fails
+        run: |
+          status=0
+          for shard in "$((PAIR * 2))" "$((PAIR * 2 + 1))"; do
+            DEX_SHARD="$shard" node scripts/check-dex-all-clicks.mjs || status=1
+          done
+          exit "$status"
+        env:
+          PAIR: ${{ matrix.pair }}
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_TEST_SHA: ${{ github.sha }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-click-devices-${{ matrix.engine }}-${{ matrix.viewport }}-${{ matrix.pair }}
+          path: .scratch/dex-all-clicks
+          include-hidden-files: true
+  report:
+    needs: [plan, root, devices]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: dex-click-*
+          path: evidence
+      - name: Reconcile every planned case with independent actual receipts
+        run: |
+          python - <<'PY'
+          import json, pathlib, collections, os
+          base=pathlib.Path('evidence')
+          templates={}
+          for p in (base/'dex-click-plan').rglob('plan.json'):
+              d=json.loads(p.read_text())
+              templates[d['shard']]=d
+          engines=['chromium','firefox','webkit']
+          widths=[1280,390]
+          shards=['root']+[str(i) for i in range(10)]
+          actual={}
+          for p in base.glob('dex-click-*'):
+              if p.name=='dex-click-plan': continue
+              for q in p.rglob('plan.json'):
+                  d=json.loads(q.read_text())
+                  actual[(d['engine'],d['width'],d['shard'])]=(q,d)
+          report={'head':os.environ['GITHUB_SHA'],'configurations':[],'missing_plans':[]}
+          for engine in engines:
+              for width in widths:
+                  for shard in shards:
+                      k=(engine,width,shard)
+                      template=templates.get(shard)
+                      if not template:
+                          report['missing_plans'].append(k)
+                          continue
+                      expected={c['id']:c for c in template['cases']}
+                      receipts={}
+                      duplicate=[]
+                      errors=[]
+                      if k in actual:
+                          p,d=actual[k]
+                          if d['sha']!=report['head'] or d['cases']!=template['cases']:
+                              errors.append('plan identity mismatch')
+                          q=p.parent/'receipts.jsonl'
+                          if q.exists():
+                              for line in q.read_text().splitlines():
+                                  try: r=json.loads(line)
+                                  except ValueError:
+                                      errors.append('truncated receipt'); continue
+                                  if r['id'] in receipts: duplicate.append(r['id'])
+                                  receipts[r['id']]=r
+                      missing=sorted(set(expected)-set(receipts))
+                      unexpected=sorted(set(receipts)-set(expected))
+                      invalid=[i for i,r in receipts.items() if i in expected and (r['expected']!=expected[i]['expected'] or r['source']!=expected[i]['source'])]
+                      passed=sum(r['status']=='pass' and r['pressed'] for i,r in receipts.items() if i in expected and i not in invalid)
+                      report['configurations'].append({'engine':engine,'width':width,'shard':shard,'planned':len(expected),'attempted':len(set(expected)&set(receipts)),'actual_presses':sum(r['pressed'] for r in receipts.values()),'passed':passed,'failed':len(set(expected)&set(receipts))-passed,'unattempted':len(missing),'missing_ids':missing,'unexpected_ids':unexpected,'duplicate_ids':duplicate,'invalid_ids':invalid,'errors':errors,'failure_classifications':dict(collections.Counter(r.get('classification') for r in receipts.values() if r['status']!='pass'))})
+          for name in ['planned','attempted','actual_presses','passed','failed','unattempted']:
+              report[name]=sum(x[name] for x in report['configurations'])
+          pathlib.Path('click-audit-summary.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps({k:v for k,v in report.items() if k!='configurations'},indent=2))
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Actual GitHub click audit\n\n')
+              for k in ['planned','attempted','actual_presses','passed','failed','unattempted']:
+                  f.write(f'- {k}: {report[k]}\n')
+          assert len(templates)==11 and len(report['configurations'])==66 and not report['missing_plans'],'missing coverage plans'
+          assert not any(x['unexpected_ids'] or x['duplicate_ids'] or x['invalid_ids'] or x['errors'] for x in report['configurations']),'receipt reconciliation failed'
+          assert report['unattempted']==0 and report['failed']==0,'not all planned clicks passed'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-click-audit-summary
+          path: click-audit-summary.json

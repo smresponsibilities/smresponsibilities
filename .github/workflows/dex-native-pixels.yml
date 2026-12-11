@@ -1,0 +1,73 @@
+name: Native Dex pixel and physical-control acceptance
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'dex-play/**'
+      - 'scripts/check-dex-native-pixels.mjs'
+      - '.github/workflows/dex-native-pixels.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: dex-native-pixels-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  root:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-native-pixels.mjs
+        env:
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: ${{ github.ref_name == 'main' && 'public' || 'candidate' }}
+          DEX_NATIVE_SCOPE: root
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-root-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-pixels
+          include-hidden-files: true
+  full:
+    needs: root
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-native-pixels.mjs
+        env:
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: ${{ github.ref_name == 'main' && 'public' || 'candidate' }}
+          DEX_NATIVE_SCOPE: full
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-full-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-pixels
+          include-hidden-files: true

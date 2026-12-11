@@ -19,7 +19,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/red/d-1-1-
 
 | # | Control | What it does |
 | --- | --- | --- |
-| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
 | 2 | Back one level | Return from an entry to its list, or from a list to the main menu. |
 | 3 | Main menu | Return to the five-section main menu. |
 | 4 | Open selected entry | Open the selected section or entry. |

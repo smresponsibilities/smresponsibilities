@@ -1,0 +1,34 @@
+name: Dex non-regression hitbox isolation
+on:
+  push:
+    branches: [fix/profile-spacing-project-logos]
+    paths: ['docs/dex-hitbox-alignment.md','scripts/check-dex-hitbox-alignment.mjs','.github/workflows/dex-hitbox-alignment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-hitbox-alignment.mjs
+        env:
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_BRANCH: ${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hitbox-alignment-${{ matrix.engine }}
+          path: .scratch/dex-hitbox-alignment
+          include-hidden-files: true
