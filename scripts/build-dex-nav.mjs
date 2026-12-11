@@ -181,7 +181,7 @@ function devicePage(d,s,root,rows,original,guide){
   // GitHub preserves sub and div; the inner block inherits zero line-height.
   // This removes the browser's minimum 24px line strut without custom CSS.
   // Adjacent images share the same source-space scale; 0.01% slack prevents wrapping.
-  const assembly='<div><sub><div align="center">'+lines.join('<br>')+'</div></sub></div>';
+  const assembly='<div>'+'<sub><sub><sup>'.repeat(6)+'<div align="center">'+lines.join('<br>')+'</div>'+'</sup></sub></sub>'.repeat(6)+'</div>';
   const menu='**'+d.region+' · '+d.games+'**';
   const info=screen(s,d);
   const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
