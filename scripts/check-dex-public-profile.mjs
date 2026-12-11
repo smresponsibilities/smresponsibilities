@@ -57,17 +57,12 @@ const guide=async()=>{const summary=article().getByText('Button guide',{exact:tr
 const slices=async()=>{await guide();const summary=article().getByText('Direct artwork buttons (experimental)',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
 async function visit(url){
  const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
- assert.ok(r?.ok(),'start HTTP '+r?.status()+' '+url);
+ assert.ok(r&&(r.ok()||r.status()===304),'start HTTP '+r?.status()+' '+url);
  await article().waitFor({timeout:30000});
 }
 async function verify(d,s){
  const a=article();
  await a.waitFor({timeout:30000});
- const image=a.locator('img[alt*="complete device view"]').first();
- await image.scrollIntoViewIfNeeded();
- await image.evaluate(e=>e.decode());
- assert.ok(await image.evaluate(e=>e.naturalWidth>0),'missing device art');
- assert.ok((await image.getAttribute('alt')).includes(d.region+' '+d.games),'wrong generation');
  if(!s.open)await a.getByText('This device is closed.',{exact:false}).first().waitFor();
  else if(!s.power)await a.getByText('The screen is off.',{exact:false}).first().waitFor();
  else if(s.mode==='m')await a.getByText(d.region+' · '+d.games+' · Main menu',{exact:true}).first().waitFor();
@@ -77,7 +72,18 @@ async function verify(d,s){
   await a.getByText(item.name,{exact:true}).first().waitFor();
   await a.getByText(s.page?item.facts[0]:item.copy,{exact:true}).first().waitFor();
  }
- return {key:stateKey(s),device:d.id,art:await image.getAttribute('src'),excerpt:(await a.innerText()).slice(0,900)};
+ // Turbo may replace the old article after history changes. Resolve a fresh,
+ // connected image only after the intended textual state has appeared.
+ const art=await (await page.waitForFunction(async ({region,games})=>{
+  for(const a of document.querySelectorAll('article.markdown-body')){
+   const img=[...a.querySelectorAll('img[alt*="complete device view"]')].find(e=>e.isConnected&&e.alt.includes(region+' '+games)&&e.getBoundingClientRect().width>0);
+   if(!img)continue;
+   try{await img.decode();}catch{continue;}
+   if(img.isConnected&&img.naturalWidth>0)return {src:img.getAttribute('src'),excerpt:a.innerText.slice(0,900)};
+  }
+  return false;
+ },{region:d.region,games:d.games},{timeout:30000})).jsonValue();
+ return {key:stateKey(s),device:d.id,art:art.src,excerpt:art.excerpt};
 }
 async function click(label,locator,target,check){
  const record={surface,engine:engineName,mobile,label,startURL:page.url(),expectedURL:target,status:'fail'};
@@ -103,6 +109,7 @@ async function click(label,locator,target,check){
  finally{
   page.off('response',observe);
   record.actualURL=page.url();
+  record.httpStatus=responses.filter(r=>decodeURI(new URL(r.url).pathname)===decodeURI(new URL(target).pathname)).at(-1)?.status??null;
   record.responses=responses.filter(r=>r.status>=400||decodeURI(new URL(r.url).pathname)===decodeURI(new URL(target).pathname));
   const name=String(results.length).padStart(5,'0')+'.png';
   try{await page.screenshot({path:out+'/'+name,timeout:10000});record.screenshot=name;}catch(e){record.screenshotError=String(e);record.status='fail';}
@@ -171,8 +178,9 @@ async function deviceSuite(ref,d){
   const specs=titles.map((title,index)=>{
    const label=title.split(': ')[0];
    const c=d.controls.find(v=>v.label===label);
-   const row=sections.findIndex(v=>label.replace(/^›\s*/,'').trim()===v.name);
-   const a=c?.action??(row>=0?'row:'+row:label==='MAIN MENU'?'menu':label==='‹ BACK'?'back':label==='MENU'?'menu':null);
+   const screenLabel=label.replace(/^›\s*/,'').trim(),stem=screenLabel.replace(/…$/,'');
+   const row=sections.findIndex(v=>screenLabel===v.name||(screenLabel.endsWith('…')&&v.name.startsWith(stem)));
+   const a=c?.action??(row>=0?'row:'+row:('MAIN MENU'.startsWith(stem)&&stem.startsWith('MAIN'))?'menu':('‹ BACK'.startsWith(stem)&&stem.startsWith('‹'))?'back':('MENU'.startsWith(stem)&&stem.startsWith('M'))?'menu':null);
    return {title,index,a};
   });
   for(const spec of specs){

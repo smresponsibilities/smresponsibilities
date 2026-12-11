@@ -18,3 +18,7 @@ GitHub rewrites root-relative markup paths as repo-relative. The old local fixtu
 - Every executed click records start, expected and actual URL, observed HTTP status (null when no matching network response), rendered state and screenshot. A missing screenshot, wrong state or URL fails the job. GitHub rate limits, unavailable browser, and unclassified slices are failures/blockers, never passes.
 - The full matrix is not exhaustive over the state graph: inactive decorative slices, every hardware button in every possible selected detail/power/lock state, physical iOS Safari and all cross-generation transitions outside the initial menu remain uncertified. Return-to-profile currently means the branch README anchor, not the public profile URL. The animated preview is intentionally not interactive.
 - No merge until candidate browser evidence is reviewed. A successful local regression cannot waive live acceptance.
+
+## First live CI execution
+
+Run 48791237805: Chromium desktop Projects and Chromium mobile About me clicked the correct candidate URL with observed HTTP 200. The rendered-state check hit GitHub Turbo DOM replacement; Firefox desktop encountered a cache revalidation HTTP 304 on a repeat starting page. Neither failure was treated as a certification pass. Screenshots are in the run artifacts. The follow-up test waits for the intended state and fresh connected image, accepts cached 304 for starting pages, and preserves HTTP status even on failures.
