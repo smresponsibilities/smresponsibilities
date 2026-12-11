@@ -16,7 +16,13 @@ for(const [name,engine] of [['chromium',chromium],['webkit',webkit]]){
     for(const d of manifest.devices){
       const path='dex-play/pages/'+d.id+'/m-0-0-0-on-open.md';
       const md=await readFile(path,'utf8');
-      const image=md.match(/<p align="center">(<img [^>]+>)<\/p>/)?.[1];
+      const primary=md.match(/<p align="center"><a href="([^"]+)" title="[^"]+">(<img [^>]+>)<\/a><\/p>/);
+      assert.ok(primary,'missing linked complete device '+d.id);
+      assert.ok(primary[1].startsWith('../../pages/'),'external primary action');
+      const image=primary[2];
+      assert.ok(!md.includes('https://'),'external state link');
+      const target=resolve(dirname(path),primary[1]);
+      await readFile(target);
       assert.ok(image,'missing full device '+d.id);
       const absolute=image.replace('src="../../','src="https://dex.test/dex-play/');
       for(const width of [320,375,390,430,768,1024]){
