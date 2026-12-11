@@ -21,3 +21,7 @@ The previous Kanto state used 188 slices over 31 rows. Thin rows inherit GitHub 
 ## GitHub-only control navigation
 
 Removed the external Full-motion portfolio link from every generated state and the main gallery. The full device image is explicitly linked to a local state (unlock, power on, confirm, or next detail page) so GitHub cannot auto-link it to the raw SVG. Decorative slices link back to the current state rather than opening raw images. Generation, hardware, screen and reset actions use local Markdown files. A generator gate rejects external URLs in every state and gallery, and browser smoke checks require a local primary action. This does not turn a GitHub README into a JavaScript app; controls still navigate between GitHub state pages. The separate general portfolio link outside SM'S DEX is preserved.
+
+## Actual GitHub acceptance
+
+The live browser test visits the immutable commit on github.com, rather than using synthetic Markdown CSS. It checks the complete SVG, project navigation, detail-page progression, generation switching and reset on Chromium and WebKit at 375, 430 and 1024px. Every action must stay on the same repository and commit. Screenshots and per-case results are retained on success or failure. This workflow runs on the draft branch only; HTTP/rate-limit failures are reported as blockers, not successful acceptance.
