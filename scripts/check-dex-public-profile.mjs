@@ -148,8 +148,7 @@ async function rootSuite(url,ref){
  // The current intact preview is NOT a multi-hotspot implementation.
  // Test the independently linked original graphics, rather than accepting any external launch.
  for(const [i,name] of friendly.entries()){
-  const section=sections[i].name;
-  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'illustrated screen '+name,article().locator('img[alt="Dex control: '+section+'"]').first()));
+  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'illustrated screen '+name,article().locator('img[alt^="Dex control: Screen row:'+i+' "]').first()));
  }
  for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
  for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
@@ -175,14 +174,14 @@ async function deviceSuite(ref,d){
  const root=stateURL(ref,d,start);
  for(const [i,name] of friendly.entries()){
   const list=expected(start,'row:'+i);
-  await from(root,()=>stateClick(ref,d,list,'illustrated screen '+name,article().locator('img[alt="Dex control: '+sections[i].name+'"]').first()));
+  await from(root,()=>stateClick(ref,d,list,'illustrated screen '+name,article().locator('img[alt^="Dex control: Screen row:'+i+' "]').first()));
   for(const [j,item] of sections[i].items.entries()){
    if(scope==='smoke'&&j>0)break;
    const detail=expected(list,'row:'+j), facts=expected(detail,'right');
-   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'illustrated entry '+item.name,article().locator('img[alt="Dex control: '+item.name+'"]').first()));
-   await stateClick(ref,d,facts,'Facts');
-   await stateClick(ref,d,detail,'Description');
-   await stateClick(ref,d,expected(detail,'back'),'Back to entries');
+   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'illustrated entry '+item.name,article().locator('img[alt^="Dex control: Screen row:'+j+' "]').first()));
+   await stateClick(ref,d,facts,'illustrated facts',article().locator('img[alt="Dex control: PAGE ›"]').first());
+   await stateClick(ref,d,detail,'illustrated description',article().locator('img[alt="Dex control: PAGE ›"]').first());
+   await stateClick(ref,d,expected(detail,'back'),'illustrated back',article().locator('img[alt="Dex control: ‹ BACK"]').first());
   }
  }
  for(const target of devices){
@@ -209,8 +208,34 @@ async function deviceSuite(ref,d){
   return {returnSurface:'branch README',fragment:new URL(page.url()).hash};
  }));
 }
+async function strictHotspot(url,ref,d){
+ const expectedURL=stateURL(ref,d,expected(start,'row:3'));
+ const record={surface,engine:engineName,mobile,label:'STRICT: Ribbons on complete device artwork',startURL:url,expectedURL,status:'fail'};
+ results.push(record);
+ try{
+  await visit(url);
+  const image=article().locator('img[alt*="complete device view"]').first();
+  await image.scrollIntoViewIfNeeded();
+  const box=await image.boundingBox();
+  assert.ok(box);
+  const screen=d.screens.find(x=>x.role==='main');
+  const position={x:(screen.x+screen.w/2)*box.width/d.width,y:(screen.y+screen.h*4.5/7)*box.height/d.height};
+  record.position=position;
+  if(mobile)await image.tap({position});else await image.click({position});
+  await page.waitForURL(u=>u.origin===origin&&normalize(u.href)===normalize(expectedURL),{timeout:15000});
+  record.renderedState=await verify(d,expected(start,'row:3'));
+  record.status='pass';
+ }catch(e){record.error=String(e);}
+ finally{record.actualURL=page.url();record.screenshot='strict-artwork-'+results.length+'.png';await page.screenshot({path:out+'/'+record.screenshot}).catch(e=>{record.screenshotError=String(e)});await writeFile(out+'/results.json',JSON.stringify(results,null,2));}
+ return record;
+}
 try{
- if(surface==='public'){
+ if(process.env.DEX_STRICT_ARTWORK==='1'){
+  const ref=surface==='public'?'main':branch;
+  const urls=surface==='public'?[origin+'/'+owner,repo]:[repo+'/tree/'+ref,repo+'/blob/'+ref+'/README.md',stateURL(ref,devices[0],start)];
+  for(const url of urls)await strictHotspot(url,ref,devices[0]);
+  assert.ok(results.every(x=>x.status==='pass'),'Actual full-artwork Ribbons hotspot not certified');
+ }else if(surface==='public'){
   await rootSuite(origin+'/'+owner,'main');
   await rootSuite(repo,'main');
  }else{
