@@ -23,12 +23,14 @@
 
 [Back to menu](../../pages/red/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/red/m-4-0-0-on-open.md "Return to the five-section main menu.")
 
-[Close / lock](../../pages/red/l-4-4-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/red/l-4-4-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+**Controls:** [↑ Previous](../../pages/red/l-4-3-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](../../pages/red/l-4-5-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](../../pages/red/d-4-4-0-on-open.md "Open the selected entry.") · [Reset](../../pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](../../pages/red/l-4-4-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/red/l-4-4-0-off-open.md "Turn the screen off; keep the current selection.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/c12e6e6ab16b62336f3c72c9.svg" width="100%" alt="Numbered diagram of Kanto Pokédex: 1 is the screen; 2 is Back one level; 3 is Main menu; 4 is Open selected entry; 5 is Change detail page; 6 is Previous item; 7 is Previous page; 8 is Next page; 9 is Next item; 10 is Profile; 11 is Moves; 12 is Encounters; 13 is Ribbons; 14 is Dex; 15 is Main menu; 16 is Previous item; 17 is Next item; 18 is Open selected entry; 19 is Back one level; 20 is Previous page, white key; 21 is Next page, white key; 22 is Previous item, black key; 23 is Next item, black key; 24 is Power on or off">
 
@@ -61,7 +63,7 @@
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/red/l-4-3-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/red/l-4-5-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/red/l-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/red/l-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/red/d-4-4-0-on-open.md "Open the selected entry.") · [Back](../../pages/red/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/red/m-4-0-0-on-open.md "Return to the five-section main menu.")
 

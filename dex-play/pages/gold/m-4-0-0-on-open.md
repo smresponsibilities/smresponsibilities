@@ -6,16 +6,16 @@
 
 <p align="center"><a href="../../pages/gold/l-4-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="../../art/9e469b70dc43f118d33b30c7.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
-**Explore my portfolio:** [About me](../../pages/gold/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/gold/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/gold/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/gold/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/gold/l-4-0-0-on-open.md "Open this portfolio section.")
+[About me](../../pages/gold/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/gold/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/gold/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/gold/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/gold/l-4-0-0-on-open.md "Open this portfolio section.")
 
-Choose a section above. All controls stay on GitHub; no sign-in required.
+**Controls:** [↑ Previous](../../pages/gold/m-3-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](../../pages/gold/m-0-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](../../pages/gold/l-4-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-[Close / lock](../../pages/gold/m-4-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/gold/m-4-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Close / lock](../../pages/gold/m-4-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/gold/m-4-0-0-off-open.md "Turn the screen off; keep the current selection.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/6465b7eb25dfe73fa90ef735.svg" width="100%" alt="Numbered diagram of Johto Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Back; 7 is Open entry; 8 is Main menu; 9 is Open profile">
 
@@ -33,7 +33,7 @@ Choose a section above. All controls stay on GitHub; no sign-in required.
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/gold/m-3-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/gold/m-0-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/gold/m-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/gold/m-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/gold/l-4-0-0-on-open.md "Open the selected section.") · [Back](../../pages/gold/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/gold/m-4-0-0-on-open.md "Return to the five-section main menu.")
 

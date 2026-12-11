@@ -6,16 +6,16 @@
 
 <p align="center"><a href="../../pages/black/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="../../art/c2e9f641b77b9583cfa5551b.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></a></p>
 
-**Explore my portfolio:** [About me](../../pages/black/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/black/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/black/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/black/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/black/l-4-0-0-on-open.md "Open this portfolio section.")
+[About me](../../pages/black/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/black/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/black/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/black/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/black/l-4-0-0-on-open.md "Open this portfolio section.")
 
-Choose a section above. All controls stay on GitHub; no sign-in required.
+**Controls:** [↑ Previous](../../pages/black/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](../../pages/black/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](../../pages/black/l-0-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-[Close / lock](../../pages/black/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/black/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Close / lock](../../pages/black/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/black/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/6da412fd31b41a0f32306b6c.svg" width="100%" alt="Numbered diagram of Unova Pokédex: 1 is the screen; 2 is Open entry; 3 is Toggle power">
 
@@ -27,7 +27,7 @@ Choose a section above. All controls stay on GitHub; no sign-in required.
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/black/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/black/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/black/m-4-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/black/m-1-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/black/l-0-0-0-on-open.md "Open the selected section.") · [Back](../../pages/black/m-0-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/black/m-0-0-0-on-open.md "Return to the five-section main menu.")
 

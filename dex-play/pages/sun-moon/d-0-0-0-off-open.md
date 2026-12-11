@@ -13,7 +13,7 @@ The screen is off. [Power on](../../pages/sun-moon/d-0-0-0-on-open.md "Turn the 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/8b111d8385d934dfc092832c.svg" width="100%" alt="Numbered diagram of Alola Pokédex: 1 is the screen; ">
 
@@ -23,7 +23,7 @@ The screen is off. [Power on](../../pages/sun-moon/d-0-0-0-on-open.md "Turn the 
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 <details>
 <summary>Direct artwork buttons (experimental)</summary>

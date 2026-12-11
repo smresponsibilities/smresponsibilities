@@ -20,7 +20,7 @@
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/6465b7eb25dfe73fa90ef735.svg" width="100%" alt="Numbered diagram of Johto Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Back; 7 is Open entry; 8 is Main menu; 9 is Open profile">
 
@@ -38,7 +38,7 @@
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/gold/d-4-2-1-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/gold/d-4-4-1-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/gold/d-4-3-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/gold/d-4-3-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/gold/d-4-3-0-on-open.md "Return to the first detail page.") · [Back](../../pages/gold/l-4-3-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/gold/m-4-0-0-on-open.md "Return to the five-section main menu.")
 

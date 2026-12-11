@@ -13,7 +13,7 @@ The screen is off. [Power on](../../pages/gold/l-0-1-0-on-open.md "Turn the scre
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/6465b7eb25dfe73fa90ef735.svg" width="100%" alt="Numbered diagram of Johto Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Back; 7 is Open entry; 8 is Main menu; 9 is Open profile">
 
@@ -31,7 +31,7 @@ The screen is off. [Power on](../../pages/gold/l-0-1-0-on-open.md "Turn the scre
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 <details>
 <summary>Direct artwork buttons (experimental)</summary>

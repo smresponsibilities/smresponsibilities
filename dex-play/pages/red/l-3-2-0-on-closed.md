@@ -13,7 +13,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/red/l-3-2-
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/c12e6e6ab16b62336f3c72c9.svg" width="100%" alt="Numbered diagram of Kanto Pokédex: 1 is the screen; 2 is Back one level; 3 is Main menu; 4 is Open selected entry; 5 is Change detail page; 6 is Previous item; 7 is Previous page; 8 is Next page; 9 is Next item; 10 is Profile; 11 is Moves; 12 is Encounters; 13 is Ribbons; 14 is Dex; 15 is Main menu; 16 is Previous item; 17 is Next item; 18 is Open selected entry; 19 is Back one level; 20 is Previous page, white key; 21 is Next page, white key; 22 is Previous item, black key; 23 is Next item, black key; 24 is Power on or off">
 
@@ -46,6 +46,6 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/red/l-3-2-
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 </details>

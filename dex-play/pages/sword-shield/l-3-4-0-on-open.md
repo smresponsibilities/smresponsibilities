@@ -16,12 +16,14 @@
 
 [Back to menu](../../pages/sword-shield/m-3-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sword-shield/m-3-0-0-on-open.md "Return to the five-section main menu.")
 
-[Close / lock](../../pages/sword-shield/l-3-4-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/sword-shield/l-3-4-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+**Controls:** [↑ Previous](../../pages/sword-shield/l-3-3-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](../../pages/sword-shield/l-3-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](../../pages/sword-shield/d-3-4-0-on-open.md "Open the selected entry.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](../../pages/sword-shield/l-3-4-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/sword-shield/l-3-4-0-off-open.md "Turn the screen off; keep the current selection.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/adcee7a053d79bcb677679bc.svg" width="100%" alt="Numbered diagram of Galar Pokédex: 1 is the screen; ">
 
@@ -31,7 +33,7 @@
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/sword-shield/l-3-3-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/sword-shield/l-3-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/sword-shield/l-2-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/sword-shield/l-4-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/sword-shield/d-3-4-0-on-open.md "Open the selected entry.") · [Back](../../pages/sword-shield/m-3-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sword-shield/m-3-0-0-on-open.md "Return to the five-section main menu.")
 

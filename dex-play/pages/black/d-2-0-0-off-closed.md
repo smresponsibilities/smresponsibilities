@@ -13,7 +13,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/black/d-2-
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/6da412fd31b41a0f32306b6c.svg" width="100%" alt="Numbered diagram of Unova Pokédex: 1 is the screen; 2 is Open entry; 3 is Toggle power">
 
@@ -25,6 +25,6 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/black/d-2-
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 </details>

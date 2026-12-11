@@ -17,7 +17,7 @@ Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/016e86d0ae80c526f951403c.svg" width="100%" alt="Numbered diagram of Paldea Pokédex: 1 is the screen; ">
 
@@ -27,7 +27,7 @@ Co-founded a coding challenge that extended from 1,001 days to 2,002 days. Kept 
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](../../pages/scarlet-violet/d-3-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/scarlet-violet/d-3-2-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/scarlet-violet/d-3-1-1-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/scarlet-violet/d-3-1-1-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/scarlet-violet/d-3-1-0-on-open.md "Return to the first detail page.") · [Back](../../pages/scarlet-violet/l-3-1-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/scarlet-violet/m-3-0-0-on-open.md "Return to the five-section main menu.")
 

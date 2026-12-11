@@ -13,7 +13,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/ruby/d-0-0
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 <img src="../../art/1760d7cd15dd6c47b922e556.svg" width="100%" alt="Numbered diagram of Hoenn Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Open entry; 7 is Back; 8 is Main menu">
 
@@ -30,6 +30,6 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/ruby/d-0-0
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 </details>
