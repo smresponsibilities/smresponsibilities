@@ -1,8 +1,6 @@
 # Shivam Mahajan [![Profile views](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20views&color=dc4056&extraCount=1974)](https://github.com/smresponsibilities)
 
-I build backend systems, data pipelines and Android apps.
-
-Former Technology Apprentice at Morgan Stanley — CIAM warehouse, 5M+ events.
+I make desktop tools, browser extensions and Android apps. My last role was a Technology Apprentice at Morgan Stanley, working on a CIAM data warehouse with Kafka, PySpark and Snowflake.
 
 **[See my projects](#projects)**
 
@@ -11,7 +9,7 @@ Former Technology Apprentice at Morgan Stanley — CIAM warehouse, 5M+ events.
 <!-- DEX-GALLERY:START -->
 **Kanto · Red / Blue** · Main menu
 
-Click the Pokédex to open the selected entry.
+Choose a section or use the controls below. Each action opens another GitHub page.
 
 [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
@@ -81,28 +79,24 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 <!-- DEX-GALLERY:END -->
 
 <!-- DEX-MOTION:START -->
-<details open>
-<summary>Original Pokédex preview</summary>
-
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="480" alt="Original animated Pokédex preview — nine generations"></picture></p>
-
-</details>
 <!-- DEX-MOTION:END -->
 
 ### Projects
 
-- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Android call reminders · 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
-- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT · HackIndia Regional 3rd place.
-- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Multiplayer quiz backend · Socket.IO. [Source](https://github.com/smresponsibilities/QuizDeck)
-- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · CSV import/export · ClickHouse. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
+- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) — an Android app that calls you when a task is due. [Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing)
+- [Clickless](https://github.com/smresponsibilities/clickless) — move and click the mouse using a keyboard. [Browser demo](https://shivammahajan.com/clickless/)
+- [DIYPets](https://github.com/smresponsibilities/diypets) — animated desktop pets in Rust. [Browser playground](https://shivammahajan.com/diypets/)
+- [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — a browser extension for tracking what you watch and read, with local history.
+- [Chaincode](https://github.com/smresponsibilities/Chain-Code) — code-to-NFT platform; third place at HackIndia Regionals.
+- [QuizDeck](https://github.com/smresponsibilities/QuizDeck) — multiplayer quizzes with Socket.IO rooms and scoring. [Case study](https://shivammahajan.com/projects/quizdeck/)
+- [ClickHouse CSV tool](https://github.com/smresponsibilities/Ingestion-Tool) — CSV import and export. [Case study](https://shivammahajan.com/projects/clickhouse-ingestion/)
 
 [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
 
 ### Tech stack
 
-![Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=6)
-
-PySpark, Snowflake, SQL, Jetpack Compose and Jenkins.
+Rust for desktop tools, Kotlin and Jetpack Compose for Android, JavaScript for web and browser extensions, and Python, SQL, Kafka and PySpark for data work.
 
 ### Open source
 

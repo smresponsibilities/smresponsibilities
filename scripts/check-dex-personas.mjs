@@ -20,7 +20,8 @@ const personas=[
  ['impatient-mobile','Projects',390,10],
  ['accessibility','Projects',1024,60],
  ['new-github-user','About me',1024,30],
- ['collaborator','Developer Dex',1024,60]
+ ['collaborator','Developer Dex',1024,60],
+ ['ai-skeptical-developer','Projects',1280,60]
 ];
 const evidence=[];
 const browser=await engine.launch();
@@ -67,19 +68,26 @@ try{
       assert.ok(await button.getAttribute('title'),'missing action hint '+name);
      }
      assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
-     const motion=article.getByText('Original Pokédex preview',{exact:true});
      const gif=article.locator('img[alt="Original animated Pokédex preview — nine generations"]').first();
-     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),true,'embedded motion should be visible initially');
+     assert.equal(await gif.evaluate(e=>e.closest('details')===null),true,'original motion must not be in a disclosure');
+     assert.ok(await gif.isVisible(),'motion must be visible without interaction');
      await gif.scrollIntoViewIfNeeded();
      await page.waitForFunction(()=>[...document.querySelectorAll('article.markdown-body img[alt="Original animated Pokédex preview — nine generations"]')].some(e=>e.isConnected&&e.complete&&e.naturalWidth>0&&e.getBoundingClientRect().width>0),null,{timeout:30000});
      record.motion=await gif.evaluate(e=>({src:e.currentSrc,width:e.getBoundingClientRect().width,naturalWidth:e.naturalWidth}));
      assert.ok(record.motion.width<=481,'motion preview exceeds secondary visual size');
      if(id!=='accessibility')assert.ok(/dex-preview\.svg/.test(record.motion.src),'original animated SVG not displayed '+record.motion.src);
      if(id==='accessibility')assert.ok(/dex-preview\.png/.test(record.motion.src),'reduced-motion fallback missing '+record.motion.src);
-     await motion.click();
-     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion cannot be hidden');
-     await motion.click();
-     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),true,'motion cannot be reopened');
+     if(id==='ai-skeptical-developer'){
+      const body=await article.innerText();
+      assert.ok(body.includes('Each action opens another GitHub page.'),'navigation limitation missing');
+      assert.ok(!/passionate about|cutting-edge|innovative solutions|seamlessly|tech enthusiast|skillicons/i.test(body),'generic marketing copy');
+      for(const [name,slug] of [['Clickless','clickless'],['DIYPets','diypets'],['OmniScrobbler','omniscrobbler']]){
+       const link=article.getByRole('link',{name,exact:true});
+       assert.ok(await link.isVisible(),'missing source '+name);
+       assert.equal(await link.getAttribute('href'),'https://github.com/smresponsibilities/'+slug);
+      }
+      record.sourceLinksVerified=true;
+     }
      await page.evaluate(()=>window.scrollTo(0,0));
     }
     await page.screenshot({path:out+'/'+version+'-'+id+'-initial.png'});
@@ -107,4 +115,4 @@ try{
  }
 }finally{await browser.close();}
 assert.equal(evidence.filter(x=>x.status!=='pass').length,0,JSON.stringify(evidence.filter(x=>x.status!=='pass')));
-console.log('PASS: 20 fresh browser contexts; machine timings are not human usability timings');
+console.log('PASS: 22 fresh browser contexts; machine timings are not human usability timings');

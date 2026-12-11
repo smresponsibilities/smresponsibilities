@@ -43,7 +43,6 @@ jobs:
           ffmpeg -v error -y -framerate 8 -i .scratch/dex-motion/frames/%04d.png -i /tmp/dex-palette.png -lavfi 'scale=640:-2:flags=lanczos[x];[x][1:v]paletteuse=dither=bayer:bayer_scale=3' -loop 0 dex-motion.gif
           test -s dex-motion.gif
           ffprobe -v error -select_streams v:0 -show_entries stream=width,height,nb_frames,duration -of json dex-motion.gif
-          python3 -c "from pathlib import Path; p=Path('README.md'); s=p.read_text(); p.write_text(s.replace('src=\"dex-preview.svg\"','src=\"dex-motion.gif\"'))"
       - run: node scripts/build-dex-nav.mjs
       - run: node scripts/check-dex-assets.mjs
       - run: node scripts/build-dex-nav.mjs --check
