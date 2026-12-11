@@ -77,18 +77,18 @@ async function rootPlan(){
  for(const root of roots){
   // Every single slice, including decorative ones; every physical control center;
   // both Ribbons hotspots additionally tested at nine interior points.
-  await tiles(d,s,root,true);
-  for(const z of zones(d,s)){
+  for(const z of zones(d,s).sort((a,b)=>Number(b.action==='row:3'||b.action==='section-3')-Number(a.action==='row:3'||a.action==='section-3'))){
    await point(d,s,z,.5,.5,root);
    if(z.action==='row:3'||z.action==='section-3')for(const fx of [.1,.5,.9])for(const fy of [.1,.5,.9])if(fx!==.5||fy!==.5)await point(d,s,z,fx,fy,root);
   }
+  await tiles(d,s,root,true);
   mainText(d,s,root);gen(d,s,root);
   for(const c of d.controls)text(d,s,c.label,c.action,root,true);
  }
 }
 async function devicePlan(d){
+ for(const z of zones(d,initial).sort((a,b)=>Number(b.action==='row:3'||b.action==='section-3')-Number(a.action==='row:3'||a.action==='section-3')))await point(d,initial,z);
  await tiles(d,initial,undefined,true);
- for(const z of zones(d,initial))await point(d,initial,z);
  mainText(d,initial);gen(d,initial);
  for(let i=0;i<sections.length;i++){
   const menu={...initial,section:i},list=transition(menu,'row:'+i);
