@@ -1,28 +1,53 @@
 name: Public profile navigation
 on:
   push:
-    branches: [main]
-    paths: ['README.md', 'dex-play/**', 'scripts/check-dex-public-profile.mjs', '.github/workflows/dex-public-profile.yml']
+    branches: [main, fix/profile-spacing-project-logos]
+    paths: ['README.md', 'dex-play/**', 'dex-assets/manifest.json', 'scripts/build-dex-nav.mjs', 'scripts/dex-content.mjs', 'scripts/check-dex-public-profile.mjs', '.github/workflows/dex-public-profile.yml']
   workflow_dispatch:
+    inputs:
+      scope:
+        description: 'Smoke or full device entry / cross-generation / artwork matrix'
+        type: choice
+        options: [smoke, full]
+        default: full
 permissions:
   contents: read
 concurrency:
-  group: dex-public-profile
+  group: dex-public-profile-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  public-profile:
+  live-github:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright
-      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
       - run: node scripts/check-dex-public-profile.mjs
+        env:
+          DEX_BRANCH: ${{ github.ref_name }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_LIVE_SCOPE: ${{ inputs.scope || 'smoke' }}
+      - run: node scripts/check-dex-public-profile.mjs
+        if: github.ref_name == 'main'
+        env:
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: public
+          DEX_LIVE_SCOPE: smoke
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dex-public-profile-evidence
+          name: dex-github-${{ matrix.engine }}-${{ matrix.viewport }}
           path: .scratch/dex-profile-live

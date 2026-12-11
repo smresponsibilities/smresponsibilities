@@ -1,44 +1,206 @@
-import {chromium,webkit} from 'playwright';
+import {chromium,firefox,webkit} from 'playwright';
 import assert from 'node:assert/strict';
-import {mkdir,writeFile} from 'node:fs/promises';
-const root='https://github.com/smresponsibilities';
-const prefix='/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/';
-const out='.scratch/dex-profile-live';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
+import {sections} from './dex-content.mjs';
+
+// This suite never intercepts GitHub requests or uses href as its oracle.
+// The public profile serves main, whereas a branch tree or blob must keep that ref.
+const owner='smresponsibilities', origin='https://github.com';
+const repo=origin+'/'+owner+'/'+owner;
+const branch=process.env.DEX_BRANCH||'main';
+const engineName=process.env.DEX_ENGINE||'chromium';
+const engine={chromium,firefox,webkit}[engineName];
+assert.ok(engine,'unknown engine');
+const scope=process.env.DEX_LIVE_SCOPE||'smoke';
+assert.ok(['smoke','full'].includes(scope));
+const surface=process.env.DEX_SURFACE||'candidate';
+assert.ok(['candidate','public'].includes(surface));
+const mobile=process.env.DEX_VIEWPORT==='mobile';
+const out='.scratch/dex-profile-live/'+surface+'/'+engineName+'/'+(mobile?'mobile':'desktop');
 await mkdir(out,{recursive:true});
-const results=[];
-for(const [name,engine,width] of [['chromium',chromium,1280],['webkit',webkit,390]]){
- const browser=await engine.launch();
- const context=await browser.newContext({viewport:{width,height:900},hasTouch:width<500});
- const page=await context.newPage();
- try{
-  for(const [label,target,section] of [
-   ['Developer Dex','red/l-4-0-0-on-open.md','Developer Dex — choose an entry'],
-   ['Projects','red/l-1-0-0-on-open.md','Projects — choose an entry'],
-   ['IX','scarlet-violet/m-0-0-0-on-open.md','Main menu'],
-   ['↑ Previous','red/m-4-0-0-on-open.md','Main menu'],
-   ['Open selected','red/l-0-0-0-on-open.md','About me — choose an entry']]){
-   const record={name,label,target};results.push(record);
-   try{
-    const response=await page.goto(root,{waitUntil:'domcontentloaded',timeout:60000});
-    assert.ok(response?.ok(),'profile HTTP '+response?.status());
-    const article=page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
-    await article.waitFor({timeout:30000});
-    const link=article.getByRole('link',{name:label,exact:true}).first();
-    assert.equal(new URL(await link.getAttribute('href'),page.url()).pathname,prefix+target);
-    await link.click();
-    await page.waitForURL(u=>u.origin==='https://github.com'&&u.pathname===prefix+target,{timeout:30000});
-    const state=page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
-    await state.waitFor({timeout:30000});
-    await state.getByText(section,{exact:section!=='Main menu'}).first().waitFor({state:'visible',timeout:30000});
-    const image=state.locator('img[alt*="complete device view"]').first();
-    await image.scrollIntoViewIfNeeded();await image.evaluate(el=>el.decode());
-    assert.ok(await image.evaluate(el=>el.naturalWidth>0));
-    assert.equal(new URL(page.url()).pathname,prefix+target);
-    record.status='pass';
-   }catch(e){record.status='fail';record.error=String(e);}
-   finally{record.finalUrl=page.url();await page.screenshot({path:out+'/'+name+'-'+results.length+'.png'}).catch(()=>{});await writeFile(out+'/results.json',JSON.stringify(results,null,2));}
-  }
- }finally{await browser.close();}
+const manifest=JSON.parse(await readFile('dex-assets/manifest.json','utf8'));
+const devices=manifest.devices;
+const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
+const counts=sections.map(s=>s.items.length);
+const start={mode:'m',section:0,item:0,page:0,power:true,open:true};
+const stateKey=s=>[s.mode,s.section,s.item,s.page,s.power?'on':'off',s.open?'open':'closed'].join('-');
+const stateURL=(ref,d,s)=>repo+'/blob/'+ref+'/dex-play/pages/'+d.id+'/'+stateKey(s)+'.md';
+const normalize=u=>decodeURI(new URL(u).pathname)+new URL(u).hash;
+const wrap=(n,k)=>(n+k)%k;
+// Independent transition oracle: deliberately does not import the generator or reduce().
+function expected(s,a){
+ const t={...s};
+ if(a==='reset')return {...start};
+ if(a==='toggle')return {...t,open:!t.open};
+ if(!t.open)return t;
+ if(a==='power')return {...t,power:!t.power};
+ if(!t.power)return t;
+ if(a.startsWith('section-'))return {...t,mode:'l',section:Number(a.slice(8)),item:0,page:0};
+ if(a.startsWith('row:'))return t.mode==='m'?{...t,mode:'l',section:Number(a.slice(4)),item:0,page:0}:t.mode==='l'?{...t,mode:'d',item:Number(a.slice(4)),page:0}:t;
+ if(a==='menu')return {...t,mode:'m',item:0,page:0};
+ if(a==='back')return t.mode==='d'?{...t,mode:'l',page:0}:{...t,mode:'m',item:0,page:0};
+ if(a==='confirm')return {...t,mode:t.mode==='m'?'l':'d',page:0};
+ if(a==='up'||a==='down'){
+  const delta=a==='up'?-1:1;
+  return t.mode==='m'?{...t,section:wrap(t.section+delta,5),item:0}:{...t,item:wrap(t.item+delta,counts[t.section])};
+ }
+ if(['left','right','page'].includes(a))return t.mode==='d'?{...t,page:1-t.page}:{...t,section:wrap(t.section+(a==='left'?-1:1),5),item:0};
+ throw Error('unknown action '+a);
 }
-assert.equal(results.filter(r=>r.status!=='pass').length,0,JSON.stringify(results));
-console.log('PASS: 10 actual public GitHub profile click-to-state checks');
+const browser=await engine.launch();
+const context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
+const page=await context.newPage();
+const results=[];
+const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
+const link=label=>article().getByRole('link',{name:label,exact:true}).first();
+const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
+const slices=async()=>{await guide();const summary=article().getByText('Direct artwork buttons (experimental)',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
+async function visit(url){
+ const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
+ assert.ok(r?.ok(),'start HTTP '+r?.status()+' '+url);
+ await article().waitFor({timeout:30000});
+}
+async function verify(d,s){
+ const a=article();
+ await a.waitFor({timeout:30000});
+ const image=a.locator('img[alt*="complete device view"]').first();
+ await image.scrollIntoViewIfNeeded();
+ await image.evaluate(e=>e.decode());
+ assert.ok(await image.evaluate(e=>e.naturalWidth>0),'missing device art');
+ assert.ok((await image.getAttribute('alt')).includes(d.region+' '+d.games),'wrong generation');
+ if(!s.open)await a.getByText('This device is closed.',{exact:false}).first().waitFor();
+ else if(!s.power)await a.getByText('The screen is off.',{exact:false}).first().waitFor();
+ else if(s.mode==='m')await a.getByText(d.region+' · '+d.games+' · Main menu',{exact:true}).first().waitFor();
+ else if(s.mode==='l')await a.getByText(friendly[s.section]+' — choose an entry',{exact:true}).first().waitFor();
+ else{
+  const item=sections[s.section].items[s.item];
+  await a.getByText(item.name,{exact:true}).first().waitFor();
+  await a.getByText(s.page?item.facts[0]:item.copy,{exact:true}).first().waitFor();
+ }
+ return {key:stateKey(s),device:d.id,art:await image.getAttribute('src'),excerpt:(await a.innerText()).slice(0,900)};
+}
+async function click(label,locator,target,check){
+ const record={surface,engine:engineName,mobile,label,startURL:page.url(),expectedURL:target,status:'fail'};
+ results.push(record);
+ const responses=[];
+ const observe=r=>{if(new URL(r.url()).origin===origin)responses.push({url:r.url(),status:r.status()});};
+ page.on('response',observe);
+ try{
+  await locator.waitFor({state:'visible',timeout:15000});
+  // No force, JS click, or destination goto: the pointer must hit the rendered anchor.
+  await locator.click({timeout:15000});
+  await page.waitForURL(u=>normalize(u.href)===normalize(target),{timeout:30000});
+  record.renderedState=await check();
+  assert.equal(normalize(page.url()),normalize(target),'redirected after render');
+  const match=responses.filter(r=>decodeURI(new URL(r.url).pathname)===decodeURI(new URL(target).pathname));
+  record.httpStatus=match.at(-1)?.status??null;
+  assert.ok(match.every(r=>r.status<400),'destination network error');
+  // Same-document fragments and cached navigations may not emit a response.
+  // Never invent 200: absence of a response is explicitly recorded.
+  if(record.httpStatus===null)record.httpObservation='No matching network response observed';
+  record.status='pass';
+ }catch(e){record.error=String(e);}
+ finally{
+  page.off('response',observe);
+  record.actualURL=page.url();
+  record.responses=responses.filter(r=>r.status>=400||decodeURI(new URL(r.url).pathname)===decodeURI(new URL(target).pathname));
+  const name=String(results.length).padStart(5,'0')+'.png';
+  try{await page.screenshot({path:out+'/'+name,timeout:10000});record.screenshot=name;}catch(e){record.screenshotError=String(e);record.status='fail';}
+  await writeFile(out+'/results.json',JSON.stringify(results,null,2));
+ }
+ if(record.status!=='pass')throw Error(JSON.stringify(record));
+}
+const stateClick=(ref,d,s,label,loc=link(label))=>click(label,loc,stateURL(ref,d,s),()=>verify(d,s));
+async function from(url,fn){await visit(url);await fn();}
+async function rootSuite(url,ref){
+ const red=devices[0];
+ for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
+ for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
+ for(const [label,a] of [['↑ Previous','up'],['↓ Next','down'],['Open selected','confirm'],['Reset','reset']])
+  await from(url,()=>stateClick(ref,red,expected(start,a),label));
+ for(const [label,a] of [['Close / lock','toggle'],['Power off','power']])
+  await from(url,async()=>{await guide();await stateClick(ref,red,expected(start,a),label);});
+ await from(url,()=>stateClick(ref,red,expected(start,'confirm'),'complete device artwork',article().locator('img[alt*="complete device view"]').first()));
+ await from(url,async()=>click('See my projects',link('See my projects'),url+'#projects',async()=>{
+  const h=article().getByRole('heading',{name:'Projects',exact:true,level:3});
+  await h.waitFor();
+  await page.waitForFunction(()=>[...document.querySelectorAll('article.markdown-body h3')].some(e=>e.textContent.trim()==='Projects'&&e.getBoundingClientRect().bottom>0&&e.getBoundingClientRect().top<innerHeight));
+  return {heading:'Projects',fragment:new URL(page.url()).hash};
+ }));
+}
+async function deviceSuite(ref,d){
+ const root=stateURL(ref,d,start);
+ for(const [i,name] of friendly.entries()){
+  const list=expected(start,'row:'+i);
+  await from(root,()=>stateClick(ref,d,list,name));
+  for(const [j,item] of sections[i].items.entries()){
+   if(scope==='smoke'&&j>0)break;
+   const detail=expected(list,'row:'+j), facts=expected(detail,'right');
+   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,item.name));
+   await stateClick(ref,d,facts,'Facts');
+   await stateClick(ref,d,detail,'Description');
+   await stateClick(ref,d,expected(detail,'back'),'Back to entries');
+  }
+ }
+ for(const target of devices){
+  if(target.id===d.id)continue;
+  if(scope==='smoke'&&target.id!==devices[(devices.indexOf(d)+1)%devices.length].id)continue;
+  await from(root,()=>stateClick(ref,target,start,target.generation));
+ }
+ // Test every numbered hardware button from a rendered menu, not the tooltip.
+ for(const [i,c] of d.controls.entries()){
+  await from(root,async()=>{
+   await guide();
+   const row=article().locator('tr').filter({has:page.getByRole('cell',{name:String(i+2),exact:true})}).filter({has:page.getByRole('link',{name:c.label,exact:true})});
+   await stateClick(ref,d,expected(start,c.action),'hardware '+(i+2)+' '+c.label,row.getByRole('link',{name:c.label,exact:true}));
+  });
+ }
+ const closed=expected(start,'toggle'),off=expected(start,'power');
+ await from(root,()=>stateClick(ref,d,closed,'Close / lock'));
+ await stateClick(ref,d,start,'Open / unlock',article().locator('img[alt*="complete device view"]').first());
+ await stateClick(ref,d,off,'Power off');
+ await stateClick(ref,d,start,'Power on');
+ await from(stateURL(ref,d,closed),()=>stateClick(ref,d,start,'Reset'));
+ await from(stateURL(ref,d,off),()=>stateClick(ref,d,start,'Reset'));
+ // Slice actions are tested through actual image pixels (not title/href inspection).
+ // The title identifies the control; the independently defined action sets the target.
+ await from(root,async()=>{
+  await slices();
+  const all=article().locator('img[title][alt]');
+  const titles=await all.evaluateAll(imgs=>imgs.map(i=>i.getAttribute('title')));
+  const specs=titles.map((title,index)=>{
+   const label=title.split(': ')[0];
+   const c=d.controls.find(v=>v.label===label);
+   const row=sections.findIndex(v=>label.replace(/^›\s*/,'').trim()===v.name);
+   const a=c?.action??(row>=0?'row:'+row:label==='MAIN MENU'?'menu':label==='‹ BACK'?'back':label==='MENU'?'menu':null);
+   return {title,index,a};
+  });
+  for(const spec of specs){
+   if(!spec.a)throw Error('Unclassified active artwork slice '+spec.title);
+   await from(root,async()=>{
+    await slices();
+    await stateClick(ref,d,expected(start,spec.a),'slice '+spec.index+' '+spec.title,article().locator('img[title][alt]').nth(spec.index));
+   });
+   if(scope==='smoke')break;
+  }
+ });
+ await from(root,()=>click('Return to GitHub profile',link('Return to GitHub profile'),repo+'/blob/'+ref+'/README.md#sms-dex',async()=>{
+  await article().getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true}).waitFor();
+  return {returnSurface:'branch README',fragment:new URL(page.url()).hash};
+ }));
+}
+try{
+ if(surface==='public'){
+  await rootSuite(origin+'/'+owner,'main');
+  await rootSuite(repo,'main');
+ }else{
+  await rootSuite(repo+'/tree/'+branch,branch);
+  await rootSuite(repo+'/blob/'+branch+'/README.md',branch);
+  for(const d of devices)await deviceSuite(branch,d);
+ }
+}finally{
+ await browser.close();
+ await writeFile(out+'/results.json',JSON.stringify(results,null,2));
+}
+assert.ok(results.length>0,'zero click coverage');
+console.log('PASS: '+results.length+' actual GitHub clicks; '+results.filter(r=>r.httpStatus===null).length+' without observable HTTP response; '+surface+' '+scope+' '+engineName);
