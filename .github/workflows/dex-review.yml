@@ -1,7 +1,7 @@
 name: Publish parallel Dex review
 on:
   push:
-    branches: [fix/profile-spacing-project-logos]
+    branches: [feat/dex-optimized-review]
     paths: ['scripts/build-dex-review.mjs','.github/workflows/dex-review.yml']
   workflow_dispatch:
 permissions:
@@ -31,7 +31,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Publish original versus optimized native Dex review [skip ci]'
-          git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
+          git push origin HEAD:refs/heads/feat/dex-optimized-review
       - uses: actions/upload-artifact@v4
         if: always()
         with:
