@@ -1,7 +1,7 @@
 name: Pokédex persona acceptance
 on:
   push:
-    branches: [feat/github-dex-controls-20261211]
+    branches: [main, feat/github-dex-controls-20261211, fix/visible-dex-device-selector]
     paths:
       - 'README.md'
       - 'scripts/check-dex-personas.mjs'
