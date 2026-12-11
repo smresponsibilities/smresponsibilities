@@ -162,8 +162,8 @@ function devicePage(d,s,root,rows,original,guide){
   const main=d.screens.find(v=>v.role==='main');
   const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
-  const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
-  const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
+  const primaryAction=root?'row:1':!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
+  const primaryLabel=root?'Explore projects':!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
   const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s))+'">'+wholeImage+'</a>';
   for(const row of rows){
     const images=[];
@@ -193,7 +193,7 @@ function devicePage(d,s,root,rows,original,guide){
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
-    ...(root&&screenLinks?['**Start here:** '+screenLinks,'']:[]),
+    ...(root&&screenLinks?['**Start here: '+link('Projects','row:1')+'** · '+[0,2,3,4].map(i=>link(friendly[i],'row:'+i)).join(' · '),'']:[]),
     '<p align="center">'+primaryImage+'</p>','',
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
