@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import {sections,initial,reduce} from './dex-content.mjs';
-import {controlName,actionDescription,screenDescription,guidePoints} from './dex-button-guide.mjs';
+import {controlName,actionDescription,screenDescription,guidePoints,movement} from './dex-button-guide.mjs';
 
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const hash=v=>createHash('sha256').update(v).digest('hex').slice(0,24);
@@ -204,16 +204,16 @@ function screenRegion(d,s,z){
 function pagePath(d,s){return 'dex-play/pages/'+d.id+'/'+key(s)+'.md';}
 function relative(path,root){return root?path:path.replace(/^dex-play\//,'../../');}
 function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return relative(pagePath(d,s),root);}
-function explain(action,s){return actionDescription(action,s);}
+function explain(action,s,d){if(action==='toggle'){const m=movement(d);return (s.open?m.close:m.open)+'; preserve the selection and power state.';}return actionDescription(action,s);}
 function annotatedGuide(d,original){
-  const main=d.screens.find(v=>v.role==='main'),points=guidePoints(d);
-  const highlight='<rect x="'+main.x+'" y="'+main.y+'" width="'+main.w+'" height="'+main.h+'" fill="none" stroke="#facc15" stroke-width="3"/>';
+  const points=guidePoints(d);
   const lines=points.map(p=>'<g data-guide-target="'+esc(p.id)+'"><path d="M'+p.tx+' '+p.ty+' L'+p.x+' '+p.y+'" stroke="#0b1220" stroke-width="5" fill="none"/><path d="M'+p.tx+' '+p.ty+' L'+p.x+' '+p.y+'" stroke="#facc15" stroke-width="2.5" fill="none"/><circle cx="'+p.tx+'" cy="'+p.ty+'" r="3.5" fill="#facc15" stroke="#0b1220" stroke-width="1.5"/></g>').join('');
   const badges=points.map((p,i)=>'<g data-guide-number="'+(i+1)+'"><circle cx="'+p.x+'" cy="'+p.y+'" r="14" fill="#0b1220" stroke="#facc15" stroke-width="2.5"/><text x="'+p.x+'" y="'+(p.y+5)+'" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">'+(i+1)+'</text></g>').join('');
-  return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+highlight+lines+badges));
+  return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+lines+badges));
 }
 async function devicePage(d,s,root,rows,original,guide){
-  const link=(label,action)=>'['+label+']('+makeLink(d,next(s,action),root)+' "'+explain(action,s)+'")';
+  const motion=movement(d);
+  const link=(label,action)=>'['+label+']('+makeLink(d,next(s,action),root)+' "'+explain(action,s,d)+'")';
   const gen=manifest.devices.map(g=>g.id===d.id?'**'+g.generation+'**':'['+g.generation+']('+makeLink(g,s,root)+')').join(' · ');
   const lines=[];
   const master=original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('');
@@ -221,8 +221,8 @@ async function devicePage(d,s,root,rows,original,guide){
   const raster=s.open?await rasterMaster(d,whole,rows):null;
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
   const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
-  const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
-  const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s))+'">'+wholeImage+'</a>';
+  const primaryLabel=!s.open?motion.open:!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
+  const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s,d))+'">'+wholeImage+'</a>';
   if(s.open)for(const row of rows){
     const images=[];
     for(const box of row){
@@ -230,7 +230,7 @@ async function devicePage(d,s,root,rows,original,guide){
       if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);action=v.action;label=v.label;}
       else if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=controlName(d,z);}
       const path=raster.tiles.get(boxKey(box));assert.ok(path,'missing master crop '+d.id+' '+boxKey(box));
-      const tip=action?label+': '+explain(action,s):'';
+      const tip=action?label+': '+explain(action,s,d):'';
       const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*97).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
       images.push('<a href="'+makeLink(d,action?next(s,action):s,root)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>'+image+'</a>');
     }
@@ -250,25 +250,25 @@ async function devicePage(d,s,root,rows,original,guide){
     ...(s.mode==='list'?[link('Back to menu','back')]:[]),
     ...(s.mode!=='menu'?[link('Main menu','menu')]:[])
   ].join(' · '):'';
-  const position=!s.open?'Locked':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
+  const position=!s.open?(d.layers.some(l=>l.motion)?'Closed / compact':'Rear view'):!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
-  const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region+' · '+d.games)+' Pokédex, open reference view: 1 is the interactive main display'+d.controls.map((c,i)=>'; '+(i+2)+' is '+esc(controlName(d,c))).join('')+'">';
-  const guideRows=['| # | Physical location | What it does in this state |','| --- | --- | --- |','| 1 | Main display (outlined) | '+screenDescription(s)+' |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')];
+  const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Button guide diagram of '+esc(d.region+' · '+d.games)+' Pokédex, open reference view'+d.controls.map((c,i)=>'; '+(i+1)+' is '+esc(controlName(d,c))).join('')+'">';
+  const guideRows=d.controls.length?['| # | Physical location | What it does in this state |','| --- | --- | --- |',...d.controls.map((c,i)=>'| '+(i+1)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')]:[];
   const guideNote=d.controls.length?'Only the '+d.controls.length+' numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.':'This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.';
   const secondaryNote=d.screens.some(x=>x.role!=='main')?' The secondary display is decorative in this native GitHub version.':'';
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
-    ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
+    ...(!s.open?[motion.note+' Tap the artwork or '+link(motion.open,'toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','', 'Selected '+(s.item+1)+' of '+sections[s.section].items.length+'. Previous / Next moves the five-row viewport; every entry is linked below.','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
-    ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
+    ...(!root?[[link(s.open?motion.close:motion.open,'toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
     ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
-    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Text controls:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). Numbers identify physical locations, not a sequence of presses.', '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
-    '**Lock / unlock:** Use the text link or tap the locked artwork. This is a portfolio view lock on designs without a hinged or sliding shell. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Text controls:** '+[link(motion.close,'toggle'),link('Power off','power')].join(' · '),'','Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). '+(d.controls.length?'Numbers mark physical buttons only.':'No numbered callouts: this device uses its screen and text controls.'), '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
+    '**Device movement:** '+motion.note+' GitHub switches between static artwork endpoints; it does not animate the transition. Use the '+(s.open?motion.close:motion.open)+' link. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
     'Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.','',
     ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
@@ -310,7 +310,7 @@ const nextReadme=readme.replace(/\[Play the interactive Pokédex on my portfolio
 const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length,rasterMasters:rasterCache.size,rasterTiles:rawCropCache.size};
 const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
-  assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
+  assert.ok(body.includes('Button guide diagram of '),'missing annotated artwork '+path);
   assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'unexpected external navigation '+path);
   for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
 };

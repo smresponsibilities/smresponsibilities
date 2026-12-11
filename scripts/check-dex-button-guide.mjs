@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {resolve,dirname,relative} from 'node:path';
 import {devices,states,initial,pathFor,transition} from './dex-nav-oracle.mjs';
-import {controlName,actionDescription,screenDescription,guidePoints} from './dex-button-guide.mjs';
+import {controlName,actionDescription,screenDescription,guidePoints,movement} from './dex-button-guide.mjs';
 function checkGeometry(d,ps){
  const target=p=>({x:p.tx,y:p.ty});
  const orient=(a,b,c)=>(b.x-a.x)*(c.y-a.y)-(b.y-a.y)*(c.x-a.x);
@@ -10,7 +10,7 @@ function checkGeometry(d,ps){
  const distance=(p,a,b)=>{const dx=b.x-a.x,dy=b.y-a.y,t=Math.max(0,Math.min(1,((p.x-a.x)*dx+(p.y-a.y)*dy)/(dx*dx+dy*dy||1)));return Math.hypot(p.x-a.x-t*dx,p.y-a.y-t*dy)};
  const assert=(ok,msg)=>{if(!ok)throw Error(d.id+': '+msg)};
  const main=d.screens.find(s=>s.role==='main');
- const targets=[{id:'main-screen',tx:main.x+main.w/2,ty:main.y},...d.controls.map(c=>({id:c.id,tx:c.x+c.w/2,ty:c.y+c.h/2}))];
+ const targets=d.controls.map(c=>({id:c.id,tx:c.x+c.w/2,ty:c.y+c.h/2}));
  assert(ps.length===targets.length,'marker count');
  for(const [i,p] of ps.entries()){
   const t=targets[i];assert(p.id===t.id&&p.tx===t.tx&&p.ty===t.ty,'incorrect physical target '+p.id);
@@ -33,11 +33,12 @@ async function audit(d,s,file,body){
  const guide=body.match(/<details>\s*<summary><strong>Button guide<\/strong><\/summary>([\s\S]*?)<\/details>/)?.[1];
  assert.ok(guide,'missing guide '+file);
  assert.ok(guide.includes('Open reference diagram (not a live view).'));
- const path=guide.match(/<img src="([^"]+)"[^>]*alt="Numbered diagram of /)?.[1];
+ const path=guide.match(/<img src="([^"]+)"[^>]*alt="Button guide diagram of /)?.[1];
  assert.ok(path,'missing diagram '+file);
  const absolute=resolve(dirname(file),path);
  if(!cache.has(absolute)){
   const svg=await read(absolute),pts=guidePoints(d);
+  assert.ok(!svg.includes('data-guide-target="main-screen"'),'screen must not receive a button number');
   assert.deepEqual([...svg.matchAll(/data-guide-target="([^"]+)"/g)].map(m=>m[1]),pts.map(p=>p.id));
   assert.deepEqual([...svg.matchAll(/data-guide-number="(\d+)"/g)].map(m=>Number(m[1])),pts.map((p,i)=>i+1));
   for(const p of pts)assert.ok(svg.includes('M'+p.tx+' '+p.ty+' L'+p.x+' '+p.y),'wrong leader '+d.id+' '+p.id);
@@ -51,11 +52,12 @@ async function audit(d,s,file,body){
  }
  assert.equal(cache.get(absolute),d.id,'wrong device diagram '+file);
  const table=[...guide.matchAll(/^\| (\d+) \| (.*?) \| (.*?) \|$/gm)];
- assert.equal(table.length,d.controls.length+1,'wrong row count '+file);
- assert.equal(table[0][1],'1');assert.equal(table[0][3],screenDescription(s));
+ assert.equal(table.length,d.controls.length,'wrong row count '+file);
+ assert.ok(guide.includes('**How to use this view:** '+screenDescription(s)),'wrong display help '+file);
+ assert.ok(guide.includes(movement(d).note),'wrong movement guide '+file);
  for(const [i,c] of d.controls.entries()){
-  const row=table[i+1],active=s.open&&(s.power||c.action==='power');
-  assert.equal(Number(row[1]),i+2);
+  const row=table[i],active=s.open&&(s.power||c.action==='power');
+  assert.equal(Number(row[1]),i+1);
   assert.equal(row[3],actionDescription(c.action,s));
   if(active){
    const m=row[2].match(/^\[([^\]]+)\]\(([^ ]+) "[^"]+"\)$/);
@@ -64,7 +66,7 @@ async function audit(d,s,file,body){
   }else assert.equal(row[2],controlName(d,c),'inactive physical control linked '+file+' '+c.id);
   rows++;
  }
- if(!d.controls.length)assert.ok(guide.includes('no mapped physical navigation buttons'));
+ if(!d.controls.length){assert.ok(guide.includes('no mapped physical navigation buttons'));assert.ok(guide.includes('No numbered callouts'));}
  if(d.screens.some(x=>x.role!=='main'))assert.ok(guide.includes('secondary display is decorative'));
  pages++;
 }
@@ -77,6 +79,7 @@ for(const d of devices){
 }
 await audit(devices[0],initial,'README.md',(await read('README.md')).match(/<!-- DEX-GALLERY:START -->([\s\S]*?)<!-- DEX-GALLERY:END -->/)[1]);
 assert.equal(pages,devices.length*[...states()].length+1);assert.equal(cache.size,devices.length);
+assert.equal(geometry.reduce((n,x)=>n+x.markers,0),devices.reduce((n,d)=>n+d.controls.length,0));
 await mkdir('.scratch/dex-guide',{recursive:true});
 const result={pages,diagrams:cache.size,hardwareRows:rows,activeHardwareLinks:links,devices:report,geometry,markerCount:geometry.reduce((n,g)=>n+g.markers,0),nativeVisualCertification:false};
 await writeFile('.scratch/dex-guide/report.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));

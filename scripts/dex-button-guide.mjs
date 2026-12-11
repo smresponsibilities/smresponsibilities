@@ -344,9 +344,18 @@ const layouts={
   ]
 };
 function buildGuidePoints(d,layout){
- const main=d.screens.find(s=>s.role==='main');
- const targets=[{id:'main-screen',tx:main.x+main.w/2,ty:main.y},...d.controls.map(c=>({id:c.id,tx:c.x+c.w/2,ty:c.y+c.h/2}))];
+ const targets=d.controls.map(c=>({id:c.id,tx:c.x+c.w/2,ty:c.y+c.h/2}));
  if(!layout||layout.length!==targets.length)throw Error('Review marker layout for '+d.id);
  return targets.map((p,i)=>({...p,x:layout[i][0],y:layout[i][1]}));
 }
-export function guidePoints(d){return buildGuidePoints(d,layouts[d.id]);}
+export function guidePoints(d){return buildGuidePoints(d,layouts[d.id]?.slice(1));}
+
+export function movement(d){
+ const type=d.layers.filter(l=>l.motion).map(l=>l.motion.type);
+ if(d.id==='gold')return {open:'Unfold device',close:'Fold device',note:'Two leaves fold in the original design: upper leaf and right leaf.'};
+ if(type.includes('hinge-y'))return {open:'Open side cover',close:'Close side cover',note:'The side cover hinges sideways in the original design.'};
+ if(type.includes('hinge-x'))return {open:'Open top cover',close:'Close top cover',note:'The top cover hinges vertically in the original design.'};
+ if(d.id==='black')return {open:'Extend screen tray',close:'Retract screen tray',note:'The upper tray slides vertically; the lower body stays fixed.'};
+ if(d.id==='x')return {open:'Separate display halves',close:'Close display halves',note:'The upper and lower halves slide in opposite vertical directions.'};
+ return {open:'Return to front',close:'View rear',note:'This design has no closing lid; the alternate artwork shows the rear view.'};
+}

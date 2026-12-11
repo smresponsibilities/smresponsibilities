@@ -12,7 +12,7 @@ try{
   for(const d of devices){
    const path=pathFor(d,initial),body=await readFile(path,'utf8');
    const detail=body.match(/<details>\s*<summary><strong>Button guide<\/strong><\/summary>([\s\S]*?)<\/details>/)?.[1];
-   const guide=detail?.match(/<img src="([^"]+)"[^>]*alt="Numbered diagram of /)?.[1];
+   const guide=detail?.match(/<img src="([^"]+)"[^>]*alt="Button guide diagram of /)?.[1];
    assert.ok(guide,'missing actual generated guide '+d.id);
    const svg=await readFile(resolve(dirname(path),guide),'utf8');
    // Render actual generated diagram in an isolated browser, not a live GitHub page.

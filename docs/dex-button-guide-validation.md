@@ -1,7 +1,7 @@
-# Button guide second-pass verification
+# Hardware-only button guide and movement audit
 
-All 57 numbered locations (47 hardware controls and 10 main displays) use original manifest coordinates. Guide-only marker positions have been refined; no live artwork layout or slicing coordinates changed.
+No screen number or screen outline. Numbered callouts are reserved for real mapped hardware only (47 across five designs). The other five have zero markers. Screen instructions are outside the artwork. Each physical name and action is drawn from the original manifest and linked to its actual state transition.
 
-Geometric source check: crossing leaders 0, obscured markers 0 (previously 1), proximity to unrelated targets 0 (previously 2). CI independently parses the emitted SVG marker/leader coordinates and verifies target identity, bounds, clearance and separation. It also verifies all actual per-state guide links against the independent state oracle and captures the emitted guide SVGs in Chromium at 390px and 960px. These are local browser screenshots, not live GitHub visual certification.
+Native GitHub uses static artwork endpoints, not animated hinges: Red/Ruby side covers; Gold two leaves; Diamond/HeartGold top covers; Black vertical tray; X opposite sliding halves; Sun/Moon, Sword/Shield and Scarlet/Violet rear/front views. These are authored portfolio adaptations, not claims about canonical game movement.
 
-Physical control tooltips now use the same location names as the numbered guide. Lock/power instructions and display navigation text reflect the actual state. No optimization changes to primary artwork.
+Check all state transitions against the independent oracle and production reducer, preserve selected section, entry, page and power during a two-way endpoint toggle, verify original hardware SVG identifiers and closed PNG signatures. The guide publication workflow cancels superseded jobs and checks out the current branch; no force push. Browser screenshots and generated state verification remain required before merge.

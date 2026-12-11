@@ -22,6 +22,7 @@ jobs:
       - run: node scripts/check-dex-assets.mjs
       - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
+      - run: node scripts/check-dex-movement.mjs
       - run: node scripts/check-dex-state-graph.mjs
       - run: node scripts/check-dex-button-guide.mjs
       - run: node scripts/capture-dex-button-guides.mjs
