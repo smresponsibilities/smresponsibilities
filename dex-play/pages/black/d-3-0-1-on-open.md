@@ -4,9 +4,9 @@
 
 **Unova · Black / White** · Achievements / CORE CONTRIBUTOR
 
-<p align="center"><img src="../../art/1a06e6c44e5c991ecef16e0a.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/1a06e6c44e5c991ecef16e0a.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **CORE CONTRIBUTOR**
 

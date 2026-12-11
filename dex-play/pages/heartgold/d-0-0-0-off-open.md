@@ -4,9 +4,9 @@
 
 **Johto · HeartGold / SoulSilver** · Powered off
 
-<p align="center"><img src="../../art/64a05fcbe2c6c78264dc3c84.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/64a05fcbe2c6c78264dc3c84.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 The screen is off. [Power on](../../pages/heartgold/d-0-0-0-on-open.md "Turn the screen back on; restore the current selection.") to resume.
 

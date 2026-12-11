@@ -4,9 +4,9 @@
 
 **Sinnoh · Diamond / Pearl** · Work experience / CHITKARA UNIVERSITY
 
-<p align="center"><img src="../../art/3695c2dee9bb73dfb6dc18e4.svg" width="100%" alt="Sinnoh Diamond / Pearl Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/3695c2dee9bb73dfb6dc18e4.svg" width="100%" alt="Sinnoh Diamond / Pearl Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **CHITKARA UNIVERSITY**
 

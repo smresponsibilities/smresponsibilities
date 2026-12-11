@@ -4,9 +4,9 @@
 
 **Paldea · Scarlet / Violet** · Developer Dex / 004 · SHIVAMBAJPAI04
 
-<p align="center"><img src="../../art/e8e1ef372a537d33c62fc382.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/e8e1ef372a537d33c62fc382.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **004 · SHIVAMBAJPAI04**
 

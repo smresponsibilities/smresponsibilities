@@ -4,9 +4,9 @@
 
 **Johto · Gold / Silver** · Projects
 
-<p align="center"><img src="../../art/cf49e43f10d2ebcf53b838f5.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/cf49e43f10d2ebcf53b838f5.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **Projects — choose an entry**
 

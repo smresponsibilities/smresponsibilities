@@ -4,9 +4,9 @@
 
 **Galar · Sword / Shield** · Work experience
 
-<p align="center"><img src="../../art/461255c8dcc0df5c090a464e.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/461255c8dcc0df5c090a464e.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **Work experience — choose an entry**
 

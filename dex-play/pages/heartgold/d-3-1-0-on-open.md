@@ -4,9 +4,9 @@
 
 **Johto · HeartGold / SoulSilver** · Achievements / ENDURANCE
 
-<p align="center"><img src="../../art/6fce9802d9909089a3ae8afb.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/6fce9802d9909089a3ae8afb.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **ENDURANCE**
 

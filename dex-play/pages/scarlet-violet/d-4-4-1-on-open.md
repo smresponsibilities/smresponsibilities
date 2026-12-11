@@ -4,9 +4,9 @@
 
 **Paldea · Scarlet / Violet** · Developer Dex / 005 · ANMOL0127
 
-<p align="center"><img src="../../art/82d38e2167b1c41fbdae08e2.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/82d38e2167b1c41fbdae08e2.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **005 · ANMOL0127**
 

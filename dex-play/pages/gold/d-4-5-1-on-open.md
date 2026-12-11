@@ -4,9 +4,9 @@
 
 **Johto · Gold / Silver** · Developer Dex / 006 · SANYA0312
 
-<p align="center"><img src="../../art/0cd714570c3d5d4fa46bf047.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/0cd714570c3d5d4fa46bf047.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **006 · SANYA0312**
 

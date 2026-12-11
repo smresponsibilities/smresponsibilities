@@ -4,9 +4,9 @@
 
 **Kalos · X / Y** · Main menu
 
-<p align="center"><img src="../../art/d5a81d10446d9d38a9d4d382.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/d5a81d10446d9d38a9d4d382.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 [About me](../../pages/x/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/x/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/x/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/x/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/x/l-4-0-0-on-open.md "Open this portfolio section.")
 

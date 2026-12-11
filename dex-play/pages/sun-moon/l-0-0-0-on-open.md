@@ -4,9 +4,9 @@
 
 **Alola · Sun / Moon** · About me
 
-<p align="center"><img src="../../art/de6f1f868ca9a626621e1552.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/de6f1f868ca9a626621e1552.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **About me — choose an entry**
 

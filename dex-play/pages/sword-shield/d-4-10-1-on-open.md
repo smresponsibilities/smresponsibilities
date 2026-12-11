@@ -4,9 +4,9 @@
 
 **Galar · Sword / Shield** · Developer Dex / 011 · MOHIT-JPG-DOT
 
-<p align="center"><img src="../../art/d6027e656464a160b15cc3d5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/d6027e656464a160b15cc3d5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **011 · MOHIT-JPG-DOT**
 

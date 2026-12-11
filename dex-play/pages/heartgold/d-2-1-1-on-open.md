@@ -4,9 +4,9 @@
 
 **Johto · HeartGold / SoulSilver** · Work experience / CHITKARA UNIVERSITY
 
-<p align="center"><img src="../../art/fbd17f1a5d8cccb0696f844a.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/fbd17f1a5d8cccb0696f844a.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **CHITKARA UNIVERSITY**
 

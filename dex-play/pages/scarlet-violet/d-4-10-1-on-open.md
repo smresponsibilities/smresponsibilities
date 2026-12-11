@@ -4,9 +4,9 @@
 
 **Paldea · Scarlet / Violet** · Developer Dex / 011 · MOHIT-JPG-DOT
 
-<p align="center"><img src="../../art/51316a3c411f5fc5d180492f.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/51316a3c411f5fc5d180492f.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **011 · MOHIT-JPG-DOT**
 

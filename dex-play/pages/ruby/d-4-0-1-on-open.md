@@ -4,9 +4,9 @@
 
 **Hoenn · Ruby / Sapphire** · Developer Dex / 001 · SHIVAM
 
-<p align="center"><img src="../../art/fdb86e0839869d35298a4f31.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/fdb86e0839869d35298a4f31.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **001 · SHIVAM**
 

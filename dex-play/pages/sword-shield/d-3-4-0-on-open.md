@@ -4,9 +4,9 @@
 
 **Galar · Sword / Shield** · Achievements / DEAN'S LIST
 
-<p align="center"><img src="../../art/fdb8b8b2a5c11835aa2cf62c.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/fdb8b8b2a5c11835aa2cf62c.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **DEAN'S LIST**
 

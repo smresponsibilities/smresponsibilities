@@ -4,9 +4,9 @@
 
 **Kanto · Red / Blue** · Main menu
 
-<p align="center"><img src="../../art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 [About me](../../pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 

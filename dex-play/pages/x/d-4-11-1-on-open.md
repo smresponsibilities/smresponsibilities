@@ -4,9 +4,9 @@
 
 **Kalos · X / Y** · Developer Dex / PUBLIC ROSTER
 
-<p align="center"><img src="../../art/9df36ad12c0d11458a4b1650.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/9df36ad12c0d11458a4b1650.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **PUBLIC ROSTER**
 

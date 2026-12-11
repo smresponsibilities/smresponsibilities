@@ -4,9 +4,9 @@
 
 **Kalos · X / Y** · About me
 
-<p align="center"><img src="../../art/b4368623efe20f675dc02d86.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/b4368623efe20f675dc02d86.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **About me — choose an entry**
 

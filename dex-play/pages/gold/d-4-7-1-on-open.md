@@ -4,9 +4,9 @@
 
 **Johto · Gold / Silver** · Developer Dex / 008 · PULKITGXRG
 
-<p align="center"><img src="../../art/a960514abc41d1f9b133529a.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/a960514abc41d1f9b133529a.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **008 · PULKITGXRG**
 

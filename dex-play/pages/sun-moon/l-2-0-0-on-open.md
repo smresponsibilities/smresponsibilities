@@ -4,9 +4,9 @@
 
 **Alola · Sun / Moon** · Work experience
 
-<p align="center"><img src="../../art/884080cc50eb3d35be4bcff8.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/884080cc50eb3d35be4bcff8.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **Work experience — choose an entry**
 

@@ -4,9 +4,9 @@
 
 **Hoenn · Ruby / Sapphire** · Main menu
 
-<p align="center"><img src="../../art/a175fe7e92233a54f9e626cb.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/a175fe7e92233a54f9e626cb.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 [About me](../../pages/ruby/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/ruby/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/ruby/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/ruby/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/ruby/l-4-0-0-on-open.md "Open this portfolio section.")
 

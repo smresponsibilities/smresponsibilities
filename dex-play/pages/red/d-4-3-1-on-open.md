@@ -4,9 +4,9 @@
 
 **Kanto · Red / Blue** · Developer Dex / 004 · SHIVAMBAJPAI04
 
-<p align="center"><img src="../../art/2dfbd97b7555f997e6571b32.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/2dfbd97b7555f997e6571b32.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **004 · SHIVAMBAJPAI04**
 

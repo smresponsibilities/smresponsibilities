@@ -4,9 +4,9 @@
 
 **Galar · Sword / Shield** · Main menu
 
-<p align="center"><img src="../../art/b5057e27668b5df4c05ca618.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/b5057e27668b5df4c05ca618.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 [About me](../../pages/sword-shield/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](../../pages/sword-shield/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](../../pages/sword-shield/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](../../pages/sword-shield/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](../../pages/sword-shield/l-4-0-0-on-open.md "Open this portfolio section.")
 

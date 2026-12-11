@@ -4,9 +4,9 @@
 
 **Kalos · X / Y** · Work experience / CHITKARA UNIVERSITY
 
-<p align="center"><img src="../../art/6de0dc1d412f4c2f95d697f6.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/6de0dc1d412f4c2f95d697f6.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **CHITKARA UNIVERSITY**
 

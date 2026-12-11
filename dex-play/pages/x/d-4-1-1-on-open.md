@@ -4,9 +4,9 @@
 
 **Kalos · X / Y** · Developer Dex / 002 · RIYASAINII448
 
-<p align="center"><img src="../../art/8f6004cf75eff45a0e4313df.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/8f6004cf75eff45a0e4313df.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **002 · RIYASAINII448**
 

@@ -4,9 +4,9 @@
 
 **Hoenn · Ruby / Sapphire** · Developer Dex / PUBLIC ROSTER
 
-<p align="center"><img src="../../art/1b5772ffbe5392a999a62966.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/1b5772ffbe5392a999a62966.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **PUBLIC ROSTER**
 

@@ -4,9 +4,9 @@
 
 **Galar · Sword / Shield** · Developer Dex / 010 · THARUKESH288
 
-<p align="center"><img src="../../art/99c64bec57e792fc6340a0e2.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/99c64bec57e792fc6340a0e2.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **010 · THARUKESH288**
 

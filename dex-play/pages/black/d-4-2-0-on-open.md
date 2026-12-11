@@ -4,9 +4,9 @@
 
 **Unova · Black / White** · Developer Dex / 003 · NITISHMEHAN
 
-<p align="center"><img src="../../art/347690bf26437f741c7290fa.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></p>
+<p align="center"><a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio"><img src="../../art/347690bf26437f741c7290fa.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></a></p>
 
-Use the section and device controls to navigate.
+Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.
 
 **003 · NITISHMEHAN**
 
