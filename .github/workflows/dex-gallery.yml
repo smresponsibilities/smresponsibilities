@@ -23,10 +23,13 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: npx playwright install --with-deps chromium
       - run: node scripts/check-dex-state-graph.mjs
+      - run: node scripts/check-dex-button-guide.mjs
       - run: node scripts/build-dex-nav.mjs --check
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: original-dex-state-graph
-          path: .scratch/dex-graph/results.json
+          path: |
+            .scratch/dex-graph/results.json
+            .scratch/dex-guide/report.json
           include-hidden-files: true

@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import {sections,initial,reduce} from './dex-content.mjs';
+import {controlName,actionDescription,screenDescription,guidePoints} from './dex-button-guide.mjs';
 
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const hash=v=>createHash('sha256').update(v).digest('hex').slice(0,24);
@@ -203,53 +204,13 @@ function screenRegion(d,s,z){
 function pagePath(d,s){return 'dex-play/pages/'+d.id+'/'+key(s)+'.md';}
 function relative(path,root){return root?path:path.replace(/^dex-play\//,'../../');}
 function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return relative(pagePath(d,s),root);}
-const descriptions={
-  up:'Select the previous item; wrap from the first to the last.',
-  down:'Select the next item; wrap from the last to the first.',
-  left:'Previous section in menus; switch detail pages inside an entry.',
-  right:'Next section in menus; switch detail pages inside an entry.',
-  page:'Switch between the description and facts pages; otherwise select the next section.',
-  confirm:'Open the selected section or entry.',
-  back:'Return from an entry to its list, or from a list to the main menu.',
-  menu:'Return to the five-section main menu.',
-  power:'Turn the screen on or off without losing the selected entry.',
-  toggle:'Close or lock the device; reopen it to resume the selected entry.',
-  reset:'Return this generation to its initial menu, open and powered on.',
-  'section-0':'Open Profile: biography and numbers.',
-  'section-1':'Open Moves: software projects.',
-  'section-2':'Open Encounters: work experience.',
-  'section-3':'Open Ribbons: achievements.',
-  'section-4':'Open Dex: developer entries.'
-};
-function explain(action,s){
-  if(action?.startsWith('row:'))return s.mode==='menu'?'Open this portfolio section.':'Open this entry and read its description.';
-  if(action==='power')return s.power?'Turn the screen off; keep the current selection.':'Turn the screen back on; restore the current selection.';
-  if(action==='toggle')return s.open?'Close or lock the device; keep the selection.':'Open or unlock the device; restore the selection.';
-  if(action==='confirm')return s.mode==='menu'?'Open the selected section.':s.mode==='list'?'Open the selected entry.':'Return to the first detail page.';
-  return descriptions[action]||'Stay on the current device state.';
-}
+function explain(action,s){return actionDescription(action,s);}
 function annotatedGuide(d,original){
-  // Non-destructive guide: original art and native control coordinates, with
-  // separated number badges linked by leaders when neighboring controls crowd.
-  const main=d.screens.find(v=>v.role==='main'),radius=14;
-  const points=[{x:main.x+main.w/2,y:main.y+main.h/2},...d.controls.map(c=>({x:c.x+c.w/2,y:c.y+c.h/2}))];
-  const placed=[];
-  const markup=points.map((p,i)=>{
-    let loc=null;
-    for(const distance of [0,24,40,56,72,96,120,150]){
-      for(let a=0;a<16;a++){
-        const x=Math.max(radius+2,Math.min(d.width-radius-2,p.x+Math.cos(a*Math.PI/8)*distance));
-        const y=Math.max(radius+2,Math.min(d.height-radius-2,p.y+Math.sin(a*Math.PI/8)*distance));
-        if(placed.every(q=>Math.hypot(x-q.x,y-q.y)>=radius*2+5)){loc={x,y};break;}
-      }
-      if(loc)break;
-    }
-    assert.ok(loc,'annotation layout '+d.id+' '+i);
-    placed.push(loc);
-    const {x,y}=loc;
-    return '<path d="M'+p.x+' '+p.y+' L'+x+' '+y+'" stroke="#facc15" stroke-width="2.5" fill="none"/><circle cx="'+x+'" cy="'+y+'" r="'+radius+'" fill="#0b1220" stroke="#facc15" stroke-width="2.5"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">'+(i+1)+'</text>';
-  }).join('');
-  return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+markup));
+  const main=d.screens.find(v=>v.role==='main'),points=guidePoints(d);
+  const highlight='<rect x="'+main.x+'" y="'+main.y+'" width="'+main.w+'" height="'+main.h+'" fill="none" stroke="#facc15" stroke-width="3"/>';
+  const lines=points.map(p=>'<g data-guide-target="'+esc(p.id)+'"><path d="M'+p.tx+' '+p.ty+' L'+p.x+' '+p.y+'" stroke="#0b1220" stroke-width="5" fill="none"/><path d="M'+p.tx+' '+p.ty+' L'+p.x+' '+p.y+'" stroke="#facc15" stroke-width="2.5" fill="none"/><circle cx="'+p.tx+'" cy="'+p.ty+'" r="3.5" fill="#facc15" stroke="#0b1220" stroke-width="1.5"/></g>').join('');
+  const badges=points.map((p,i)=>'<g data-guide-number="'+(i+1)+'"><circle cx="'+p.x+'" cy="'+p.y+'" r="14" fill="#0b1220" stroke="#facc15" stroke-width="2.5"/><text x="'+p.x+'" y="'+(p.y+5)+'" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff">'+(i+1)+'</text></g>').join('');
+  return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+highlight+lines+badges));
 }
 async function devicePage(d,s,root,rows,original,guide){
   const link=(label,action)=>'['+label+']('+makeLink(d,next(s,action),root)+' "'+explain(action,s)+'")';
@@ -291,8 +252,10 @@ async function devicePage(d,s,root,rows,original,guide){
   ].join(' · '):'';
   const position=!s.open?'Closed':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
-  const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
-  const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
+  const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region+' · '+d.games)+' Pokédex, open reference view: 1 is the interactive main display'+d.controls.map((c,i)=>'; '+(i+2)+' is '+esc(controlName(d,c))).join('')+'">';
+  const guideRows=['| # | Physical location | What it does in this state |','| --- | --- | --- |','| 1 | Main display (outlined) | '+screenDescription(s)+' |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')];
+  const guideNote=d.controls.length?'Only the '+d.controls.length+' numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.':'This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.';
+  const secondaryNote=d.screens.some(x=>x.role!=='main')?' The secondary display is decorative in this native GitHub version.':'';
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
@@ -304,10 +267,10 @@ async function devicePage(d,s,root,rows,original,guide){
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
     ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
     ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
-    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the numbered controls to navigate the device.','']:[]),guideImage,'',...guideRows,'',
-    '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Text controls:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). Numbers identify physical locations, not a sequence of presses.', '',guideImage,'',guideNote+secondaryNote,'',...guideRows,'',
+    '**Lock / unlock:** Use the text link or tap the locked artwork. On designs without a hinged or sliding shell, this is a portfolio view lock, not a physical lid. **Power:** '+(d.controls.some(c=>c.action==='power')?'Use the mapped hardware switch or text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
     'Each press opens a new GitHub page.','',
-    ...(s.open&&s.power?['**Directional controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑ Previous item',down:'↓ Next item',left:'← Previous section / page',right:'→ Next section / page',confirm:'Open selected',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
+    ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
   ].join('\n');
 }
