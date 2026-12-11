@@ -20,6 +20,8 @@ I make everything from desktop tools and browser extensions to mobile apps, webs
 
 **Kanto · Red / Blue** · Main menu
 
+**Device controls:** [Close side cover](dex-play/pages/red/m-0-0-0-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Power off the screen; preserve the current selection.")
+
 Choose a section or use the controls below. Each action opens another GitHub page.
 
 [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this section and select its first entry.")
@@ -32,8 +34,6 @@ Choose a section or use the controls below. Each action opens another GitHub pag
 
 <details>
 <summary><strong>Button guide</strong></summary>
-
-**Text controls:** [Close side cover](dex-play/pages/red/m-0-0-0-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 Use the guide below to locate mapped hardware.
 

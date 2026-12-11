@@ -101,6 +101,9 @@ export function expectedLinks(d,s,root=false,slices=[]){
  const out=[];
  const add=a=>out.push(pathFor(d,transition(s,a)));
  for(const g of devices)if(g.id!==d.id)out.push(pathFor(g,s));
+ add('toggle');
+ if(s.open)add('power');
+ if(!root&&(!s.open||!s.power||s.mode==='d'))add('reset');
  const menu=s.open&&s.power&&s.mode==='m';
  const rows=()=>{for(let i=0;i<5;i++)add('row:'+i);};
  if(root&&menu)rows();
@@ -114,12 +117,7 @@ export function expectedLinks(d,s,root=false,slices=[]){
   if(s.mode!=='m')add('menu');
   if(s.mode!=='d')for(const a of ['up','down','confirm','reset'])add(a);
  }
- if(!root){
-  add('toggle');
-  if(s.open)add('power');
-  if(!s.open||!s.power||s.mode==='d')add('reset');
-  out.push('README.md#sms-dex');
- }else{add('toggle');add('power');}
+ if(!root)out.push('README.md#sms-dex');
  for(const c of d.controls)if(s.open&&(s.power||c.action==='power'))add(c.action);
  if(s.open&&s.power)for(const a of ['up','down','left','right','confirm','back','menu'])add(a);
  return out;

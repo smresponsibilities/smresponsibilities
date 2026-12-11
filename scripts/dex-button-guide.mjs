@@ -357,5 +357,6 @@ export function movement(d){
  if(type.includes('hinge-x'))return {open:'Open top cover',close:'Close top cover',note:'The top cover hinges vertically in the original design.'};
  if(d.id==='black')return {open:'Extend screen tray',close:'Retract screen tray',note:'The upper tray slides vertically; the lower body stays fixed.'};
  if(d.id==='x')return {open:'Separate display halves',close:'Close display halves',note:'The upper and lower halves slide in opposite vertical directions.'};
- return {open:'Return to front',close:'View rear',note:'This design has no closing lid; the alternate artwork shows the rear view.'};
+ if(d.rear)return {open:'Flip to front',close:'Flip to rear',note:'This design has no closing lid; the alternate artwork shows the rear view.'};
+ throw Error('Unmapped device movement '+d.id);
 }

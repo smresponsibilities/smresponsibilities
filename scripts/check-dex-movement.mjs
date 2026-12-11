@@ -13,7 +13,7 @@ for(const d of devices){
  assert.ok(pts.every((p,i)=>p.id===d.controls[i].id&&raw.includes('id="export-'+d.id+'-'+p.id+'"')));
  assert.equal(new Set(pts.map(p=>p.id)).size,pts.length);
  assert.ok(movement(d).note.length>0);
- if(!d.layers.some(l=>l.motion))assert.ok(movement(d).close==='View rear');
+ if(!d.layers.some(l=>l.motion))assert.ok(movement(d).close==='Flip to rear');
  for(const s of states()){
   const toggle=transition(s,'toggle');assert.equal(toggle.open,!s.open);assert.equal(key(transition(toggle,'toggle')),key(s));
   assert.equal(toggle.item,s.item);assert.equal(toggle.section,s.section);assert.equal(toggle.page,s.page);assert.equal(toggle.power,s.power);transitions++;

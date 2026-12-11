@@ -56,7 +56,9 @@ jobs:
       - if: steps.changed.outputs.render == 'true'
         run: node scripts/build-dex-nav.mjs
       - if: steps.changed.outputs.render == 'true'
-        run: node scripts/check-dex-state-graph.mjs
+        run: |
+          node scripts/check-dex-pose-controls.mjs
+          node scripts/check-dex-state-graph.mjs
       - if: steps.changed.outputs.render == 'true'
         run: node scripts/check-dex-button-guide.mjs
       - name: Publish only validated original Dex content
