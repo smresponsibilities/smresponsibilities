@@ -89,8 +89,10 @@ try{
    // Real pointer tests on the unchanged baseline and the best viable candidate;
    // no mass navigation or retries against a rate-limited host.
    const current=report.filter(r=>r.mobile===mobile&&r.samples);
-   const best=current.filter(r=>r.status==='candidate-pass'&&r.name!==variants[0]).sort((a,b)=>a.visual.mean-b.visual.mean)[0];
-   for(const rec of [current.find(r=>r.name===variants[0]),best].filter(Boolean)){
+   // Even variants failing screenshot parity or generic tile probes need actual
+   // physical edge receipts. Never skip a mobile candidate on wrapper rounding.
+   // These tests do not change or bypass the existing final acceptance gate.
+   for(const rec of current){
     for(const z of physical)for(const fy of [.5,.9]){
      const press={id:z.id,fy,expected:target,status:'fail'};rec.presses.push(press);
      try{
@@ -100,9 +102,16 @@ try{
       assert.ok(sp,'source point missing');
       const p=await root.locator('img').nth(sp.index).evaluate(async (im,{fx,fy})=>{
        im.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
-       await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
-       const b=im.getBoundingClientRect(),x=b.x+b.width*fx,y=b.y+b.height*fy;
-       return {x,y,hit:document.elementFromPoint(x,y)?.closest('a')?.href||null};
+       let last=null;
+       for(let i=0;i<12;i++){
+        await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+        if(!im.isConnected)throw Error('article replaced before physical click');
+        const b=im.getBoundingClientRect(),x=b.x+b.width*fx,y=b.y+b.height*fy;
+        const p={x,y,hit:document.elementFromPoint(x,y)?.closest('a')?.href||null,box:b.toJSON()};
+        if(last&&Math.abs(last.x-x)<.05&&Math.abs(last.y-y)<.05&&last.hit===p.hit&&x>=0&&x<innerWidth&&y>=0&&y<innerHeight)return p;
+        last=p;
+       }
+       throw Error('physical point did not stabilize');
       },{fx:(x-sp.box[0])/sp.box[2],fy:(y-sp.box[1])/sp.box[3]});
       press.point=p;
       assert.ok(p.hit?.startsWith(base+'dex-play/pages/'),'non-native hit');
@@ -113,7 +122,7 @@ try{
       else press.error='wrong native destination';
      }catch(e){press.actual=page.url();press.error=String(e);}
      await save();console.log('PRESS '+JSON.stringify({engine,mobile,name:rec.name,...press}));
-     if(press.error?.includes('HTTP 403')||press.error?.includes('HTTP 429'))break;
+     if(press.error?.includes('HTTP 403')||press.error?.includes('HTTP 429'))throw Error('GitHub access denied; remaining probe presses are uncertified');
     }
    }
   }catch(e){report.push({engine,mobile,status:'blocked',error:String(e)});await save();}
