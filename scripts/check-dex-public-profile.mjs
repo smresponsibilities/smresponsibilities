@@ -17,7 +17,7 @@ assert.ok(['smoke','full'].includes(scope));
 const surface=process.env.DEX_SURFACE||'candidate';
 assert.ok(['candidate','public'].includes(surface));
 const mobile=process.env.DEX_VIEWPORT==='mobile';
-const out='.scratch/dex-profile-live/'+surface+'/'+engineName+'/'+(mobile?'mobile':'desktop');
+const out='.scratch/dex-profile-live/'+surface+'/'+engineName+'/'+(mobile?'mobile':'desktop')+(process.env.DEX_STRICT_ARTWORK==='1'?'/strict':'/navigation');
 await mkdir(out,{recursive:true});
 const manifest=JSON.parse(await readFile('dex-assets/manifest.json','utf8'));
 const devices=manifest.devices;
@@ -54,6 +54,7 @@ const page=await context.newPage();
 const results=[];
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt^="Dex tile:"], img[alt*="complete device view"]')}).first();
 const link=label=>article().getByRole('link',{name:label,exact:true}).first();
+const largestTile=async prefix=>{const imgs=article().locator('img[alt^="'+prefix+'"]');await imgs.first().waitFor();const index=await imgs.evaluateAll(es=>es.map((e,i)=>({i,area:e.getBoundingClientRect().width*e.getBoundingClientRect().height})).sort((a,b)=>b.area-a.area)[0].i);return imgs.nth(index);};
 const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
 async function visit(url){
  const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
@@ -160,7 +161,7 @@ async function rootSuite(url,ref){
  const red=devices[0];
  // Test the actual visible artwork, not separate control links.
  for(const [i,name] of friendly.entries()){
-  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'artwork screen '+name,article().locator('img[alt^="Dex tile: Screen row:'+i+' "]').first()));
+  await from(url,async()=>stateClick(ref,red,expected(start,'row:'+i),'artwork screen '+name,await largestTile('Dex tile: Screen row:'+i+' ')));
  }
  for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
  for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
@@ -186,14 +187,14 @@ async function deviceSuite(ref,d){
  const root=stateURL(ref,d,start);
  for(const [i,name] of friendly.entries()){
   const list=expected(start,'row:'+i);
-  await from(root,()=>stateClick(ref,d,list,'artwork screen '+name,article().locator('img[alt^="Dex tile: Screen row:'+i+' "]').first()));
+  await from(root,async()=>stateClick(ref,d,list,'artwork screen '+name,await largestTile('Dex tile: Screen row:'+i+' ')));
   for(const [j,item] of sections[i].items.entries()){
    if(scope==='smoke'&&j>0)break;
    const detail=expected(list,'row:'+j), facts=expected(detail,'right');
-   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'artwork entry '+item.name,article().locator('img[alt^="Dex tile: Screen row:'+j+' "]').first()));
-   await stateClick(ref,d,facts,'artwork facts',article().locator('img[alt^="Dex tile: Screen right "]').first());
-   await stateClick(ref,d,detail,'artwork description',article().locator('img[alt^="Dex tile: Screen right "]').first());
-   await stateClick(ref,d,expected(detail,'back'),'artwork back',article().locator('img[alt^="Dex tile: Screen back "]').first());
+   await from(stateURL(ref,d,list),async()=>stateClick(ref,d,detail,'artwork entry '+item.name,await largestTile('Dex tile: Screen row:'+j+' ')));
+   await stateClick(ref,d,facts,'artwork facts',await largestTile('Dex tile: Screen right '));
+   await stateClick(ref,d,detail,'artwork description',await largestTile('Dex tile: Screen right '));
+   await stateClick(ref,d,expected(detail,'back'),'artwork back',await largestTile('Dex tile: Screen back '));
   }
  }
  for(const target of devices){
@@ -204,7 +205,7 @@ async function deviceSuite(ref,d){
  // Test every numbered hardware button from a rendered menu, not the tooltip.
  for(const [i,c] of d.controls.entries()){
   await from(root,async()=>{
-   const image=article().locator('img[alt^="Dex tile: Hardware '+c.id+' "]').first();
+   const image=await largestTile('Dex tile: Hardware '+c.id+' ');
    await stateClick(ref,d,expected(start,c.action),'artwork hardware '+(i+2)+' '+c.label,image);
   });
  }
