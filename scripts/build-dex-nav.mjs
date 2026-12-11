@@ -178,6 +178,21 @@ function devicePage(d,s,root,rows,original,guide){
     }
     lines.push(images.join(''));
   }
+  // Provisional native alternative: keep the full art intact; independently linked
+  // original screen/control crops are explicit controls, not simulated hotspots.
+  // The actual-device coordinate acceptance gate is separate and must not be waived.
+  const illustrated=(box,body,label,action,width)=>'<a href="'+makeLink(d,next(s,action),root)+'" title="'+esc(explain(action,s))+'"><img src="'+relative(art(svg(box,body)),root)+'" width="'+width+'" align="middle" alt="Dex control: '+esc(label)+'"></a>';
+  const panel=[];
+  if(s.open){
+    for(const z of screenRegions(d)){
+      const v=screenRegion(d,s,z);
+      if(v.action)panel.push(illustrated(z,v.body,v.label,v.action,z.kind==='row'?'260':'125'));
+    }
+    for(const c of d.controls){
+      if(s.power||c.action==='power')panel.push(illustrated(c,original,c.label,c.action,'56'));
+    }
+  }
+  const illustratedPanel=panel.length?['**Illustrated controls (separate from the preview):**','',...panel.map(a=>'<p>'+a+'</p>'),'']:[];
   const menu='**'+d.region+' · '+d.games+'**';
   const info=screen(s,d);
   const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
@@ -194,8 +209,9 @@ function devicePage(d,s,root,rows,original,guide){
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
-    '<p align="center">'+(s.open?'<a href="https://shivammahajan.com/" title="Launch interactive Pokédex on the portfolio">'+wholeImage+'</a>':primaryImage)+'</p>','',
-    ...(s.open?['Tap the device to launch the interactive portfolio, or use the GitHub section and device controls below.','']:[]),
+    '<p align="center">'+(s.open&&s.power?'<a href="'+makeLink(d,s,root)+'" title="Device preview — separate illustrated controls below">'+wholeImage+'</a>':primaryImage)+'</p>','',
+    ...(s.open&&s.power?['The intact artwork is a preview, not a multi-hotspot control. Use the individually linked illustrated controls below; all stay on GitHub.','']:[]),
+    ...illustratedPanel,
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
@@ -239,13 +255,13 @@ const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSour
 const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
-const nextReadme=readme.replace(pattern,()=>gallery);
+const nextReadme=readme.replace(/\[Play the interactive Pokédex on my portfolio\]\(https:\/\/shivammahajan\.com\/\)\n\nTap the device to open the interactive portfolio\. GitHub section links also work without leaving GitHub\.\n\n/,'').replace(pattern,()=>gallery);
 const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
 const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
-  assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body.replaceAll('href="https://shivammahajan.com/"','')),'unexpected external navigation '+path);
-  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(m[1]==='https://shivammahajan.com/'||/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
+  assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'unexpected external navigation '+path);
+  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
 };
 verifyInternal(gallery,'README gallery');
 for(const match of gallery.matchAll(/(?:src|href)="(dex-play\/[^"]+)"/g))assert.ok(files.has(match[1]),'missing root target '+match[1]);
