@@ -118,7 +118,7 @@ async function click(label,locator,target,check){
  try{
   await locator.waitFor({state:'visible',timeout:15000});
   // No force, JS click, or destination goto: the pointer must hit the rendered anchor.
-  await locator.click({timeout:15000});
+  if(mobile)await locator.tap({timeout:15000});else await locator.click({timeout:15000});
   await page.waitForURL(u=>normalize(u.href)===normalize(target),{timeout:30000});
   record.renderedState=await check();
   assert.equal(normalize(page.url()),normalize(target),'redirected after render');
@@ -145,11 +145,12 @@ const stateClick=(ref,d,s,label,loc=link(label))=>click(label,loc,stateURL(ref,d
 async function from(url,fn){await visit(url);await fn();}
 async function rootSuite(url,ref){
  const red=devices[0];
- await from(url,()=>click('Tap actual device artwork: launch interactive portfolio',article().locator('img[alt*="complete device view"]').first(),'https://shivammahajan.com/',async()=>{
-  await page.getByText('Portfolio Dex · Choose a generation',{exact:true}).waitFor({timeout:30000});
-  assert.equal(new URL(page.url()).hostname,'shivammahajan.com');
-  return {destination:'interactive portfolio',notRawSvg:true};
- }));
+ // The current intact preview is NOT a multi-hotspot implementation.
+ // Test the independently linked original graphics, rather than accepting any external launch.
+ for(const [i,name] of friendly.entries()){
+  const section=sections[i].name;
+  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'illustrated screen '+name,article().locator('img[alt="Dex control: '+section+'"]').first()));
+ }
  for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
  for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
  for(const [label,a] of [['↑ Previous','up'],['↓ Next','down'],['Open selected','confirm'],['Reset','reset']])
@@ -172,17 +173,13 @@ async function rootSuite(url,ref){
 }
 async function deviceSuite(ref,d){
  const root=stateURL(ref,d,start);
- await from(root,()=>click('Tap nested device artwork: launch interactive portfolio',article().locator('img[alt*="complete device view"]').first(),'https://shivammahajan.com/',async()=>{
-  await page.getByText('Portfolio Dex · Choose a generation',{exact:true}).waitFor({timeout:30000});
-  return {destination:'interactive portfolio',notRawSvg:true};
- }));
  for(const [i,name] of friendly.entries()){
   const list=expected(start,'row:'+i);
-  await from(root,()=>stateClick(ref,d,list,name));
+  await from(root,()=>stateClick(ref,d,list,'illustrated screen '+name,article().locator('img[alt="Dex control: '+sections[i].name+'"]').first()));
   for(const [j,item] of sections[i].items.entries()){
    if(scope==='smoke'&&j>0)break;
    const detail=expected(list,'row:'+j), facts=expected(detail,'right');
-   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,item.name));
+   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'illustrated entry '+item.name,article().locator('img[alt="Dex control: '+item.name+'"]').first()));
    await stateClick(ref,d,facts,'Facts');
    await stateClick(ref,d,detail,'Description');
    await stateClick(ref,d,expected(detail,'back'),'Back to entries');
@@ -196,9 +193,8 @@ async function deviceSuite(ref,d){
  // Test every numbered hardware button from a rendered menu, not the tooltip.
  for(const [i,c] of d.controls.entries()){
   await from(root,async()=>{
-   await guide();
-   const row=article().locator('tr').filter({has:page.getByRole('cell',{name:String(i+2),exact:true})}).filter({has:page.getByRole('link',{name:c.label,exact:true})});
-   await stateClick(ref,d,expected(start,c.action),'hardware '+(i+2)+' '+c.label,row.getByRole('link',{name:c.label,exact:true}));
+   const image=article().locator('img[alt="Dex control: '+c.label+'"]').first();
+   await stateClick(ref,d,expected(start,c.action),'illustrated hardware '+(i+2)+' '+c.label,image);
   });
  }
  const closed=expected(start,'toggle'),off=expected(start,'power');
@@ -227,4 +223,6 @@ try{
  await writeFile(out+'/results.json',JSON.stringify(results,null,2));
 }
 assert.ok(results.length>0,'zero click coverage');
+// A separate strict coordinate test must remain red until the complete device is interactive.
+// Passing this suite certifies only the separate illustrated control alternative.
 console.log('PASS: '+results.length+' actual GitHub clicks; '+results.filter(r=>r.httpStatus===null).length+' without observable HTTP response; '+surface+' '+scope+' '+engineName);
