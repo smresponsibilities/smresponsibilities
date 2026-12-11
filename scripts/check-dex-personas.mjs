@@ -43,10 +43,9 @@ try{
     record.readyMs=Date.now()-start;
     record.firstViewport=await page.locator('body').evaluate(()=>({height:innerHeight,width:innerWidth,scrollHeight:document.documentElement.scrollHeight}));
     record.device=await measure(image);
-    const projectHeading=article.getByRole('heading',{name:'Projects',exact:true}).first();
-    record.professionalProjects=await measure(projectHeading);
+    record.professionalProjects=await (await page.waitForFunction(()=>{for(const h of document.querySelectorAll('article.markdown-body h3')){if(h.textContent.trim()!=='Projects')continue;const r=h.getBoundingClientRect();if(h.isConnected&&r.width>0&&r.height>0)return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight};}return false;},null,{timeout:30000})).jsonValue();
     const generation=article.getByRole('link',{name:'IX',exact:true}).first();
-    const guide=article.getByText('How to use this device — annotated controls',{exact:true}).first();
+    const guide=article.getByText(version==='before'?'How to use this device — annotated controls':'Button guide',{exact:true}).first();
     record.generationInitiallyVisible=await generation.isVisible();
     record.guideInitiallyOpen=await guide.evaluate(e=>e.closest('details')?.open);
     assert.equal(record.guideInitiallyOpen,false);
@@ -68,13 +67,24 @@ try{
       assert.ok(await button.getAttribute('title'),'missing action hint '+name);
      }
      assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
-     const motion=article.getByText('See all ten original devices in motion (animated preview)',{exact:true});
-     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion should be opt-in');
+     const motion=article.getByText('All ten Pokédex designs in motion',{exact:true});
+     const gif=article.locator('img[alt="Original Pokédex opening and generation animation"]').first();
+     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),true,'embedded motion should be visible initially');
+     await gif.scrollIntoViewIfNeeded();
+     await page.waitForFunction(()=>[...document.querySelectorAll('article.markdown-body img[alt="Original Pokédex opening and generation animation"]')].some(e=>e.isConnected&&e.complete&&e.naturalWidth>0&&e.getBoundingClientRect().width>0),null,{timeout:30000});
+     record.motion=await gif.evaluate(e=>({src:e.currentSrc,width:e.getBoundingClientRect().width,naturalWidth:e.naturalWidth}));
+     assert.ok(record.motion.width<=481,'motion preview exceeds secondary visual size');
+     if(id==='accessibility')assert.ok(/dex-preview\.png/.test(record.motion.src),'reduced-motion fallback missing '+record.motion.src);
+     await motion.click();
+     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion cannot be hidden');
+     await motion.click();
+     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),true,'motion cannot be reopened');
+     await page.evaluate(()=>window.scrollTo(0,0));
     }
     await page.screenshot({path:out+'/'+version+'-'+id+'-initial.png'});
     const target=article.getByRole('link',{name:goal,exact:true}).first();
     if(goal==='IX'&&!(await target.isVisible())){
-     await article.getByText('Switch device — all ten original designs',{exact:true}).click();record.clicks++;
+     await article.getByText('Switch device (10 designs)',{exact:true}).click();record.clicks++;
     }
     record.target=await measure(target);
     const href=await target.getAttribute('href');assert.ok(href);

@@ -1,43 +1,37 @@
 # Shivam Mahajan [![Profile views](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20views&color=dc4056&extraCount=1974)](https://github.com/smresponsibilities)
 
-Backend Developer · AI · Data Systems · Android
+I build backend systems, data pipelines and Android apps.
 
-Former Morgan Stanley Technology Apprentice · CIAM warehouse processing 5M+ events.
-
-Python · Java · Kotlin · JavaScript
+Former Technology Apprentice at Morgan Stanley — CIAM warehouse, 5M+ events.
 
 **[See my projects](#projects)**
 
 ### SM'S DEX
 
-An interactive portfolio inspired by the original Pokédex devices.
-
 <!-- DEX-GALLERY:START -->
 **Kanto · Red / Blue** · Main menu
 
-Tap the device to open the highlighted entry, or choose a section:
+Click the Pokédex to open the selected entry.
 
 [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
 <p align="center"><a href="dex-play/pages/red/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
-**Try the controls:** [↑ Previous](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
-
-For individual hardware buttons, expand the button guide below.
+**Controls:** [↑ Previous](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
 <details>
-<summary>Switch device — all ten original designs</summary>
+<summary>Switch device (10 designs)</summary>
 
 **Choose a generation:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
 
 </details>
 
 <details>
-<summary><strong>How to use this device — annotated controls</strong></summary>
+<summary><strong>Button guide</strong></summary>
 
 **Device buttons:** [Close / lock](dex-play/pages/red/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.")
 
-Match the numbered buttons to the named links below. Hover over links for hints; no hover needed on mobile. Each action opens a GitHub state page.
+Use the numbered links to press individual buttons. Hover for hints.
 
 <img src="dex-play/art/c12e6e6ab16b62336f3c72c9.svg" width="100%" alt="Numbered diagram of Kanto Pokédex: 1 is the screen; 2 is Back one level; 3 is Main menu; 4 is Open selected entry; 5 is Change detail page; 6 is Previous item; 7 is Previous page; 8 is Next page; 9 is Next item; 10 is Profile; 11 is Moves; 12 is Encounters; 13 is Ribbons; 14 is Dex; 15 is Main menu; 16 is Previous item; 17 is Next item; 18 is Open selected entry; 19 is Back one level; 20 is Previous page, white key; 21 is Next page, white key; 22 is Previous item, black key; 23 is Next item, black key; 24 is Power on or off">
 
@@ -70,7 +64,7 @@ Match the numbered buttons to the named links below. Hover over links for hints;
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
+Each press opens a new GitHub page.
 
 **Directional controls:** [↑ Previous item](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](dex-play/pages/red/m-4-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](dex-play/pages/red/m-1-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Back](dex-play/pages/red/m-0-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](dex-play/pages/red/m-0-0-0-on-open.md "Return to the five-section main menu.")
 
@@ -84,25 +78,16 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 </details>
 
 </details>
-
-Explore the portfolio with the named links above, or expand the annotated controls for the original hardware.
 <!-- DEX-GALLERY:END -->
 
 <!-- DEX-MOTION:START -->
-<details>
-<summary>See all ten original devices in motion (animated preview)</summary>
+<details open>
+<summary>All ten Pokédex designs in motion</summary>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-motion.gif" width="100%" alt="Original Pokédex opening and generation animation"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-motion.gif" width="480" alt="Original Pokédex opening and generation animation"></picture></p>
+
 </details>
 <!-- DEX-MOTION:END -->
-
-[Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
-
-### Tech stack
-
-![Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=6)
-
-Also working with PySpark, Snowflake, SQL, Jetpack Compose, and Jenkins.
 
 ### Projects
 
@@ -111,7 +96,15 @@ Also working with PySpark, Snowflake, SQL, Jetpack Compose, and Jenkins.
 - [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Multiplayer quiz backend · Socket.IO. [Source](https://github.com/smresponsibilities/QuizDeck)
 - [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · CSV import/export · ClickHouse. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
 
-### Open source & beyond
+[Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
+
+### Tech stack
+
+![Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=6)
+
+PySpark, Snowflake, SQL, Jetpack Compose and Jenkins.
+
+### Open source
 
 Contributed to core MediaWiki through Wikimedia's Road to Wiki cohort. Co-founded [1001 Days of Code](https://github.com/smresponsibilities/1001daysofcode), now continuing to 2,002 days. Solved 2,670+ DSA problems.
 

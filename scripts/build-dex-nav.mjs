@@ -193,18 +193,19 @@ function devicePage(d,s,root,rows,original,guide){
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
-    ...(root&&screenLinks?['Tap the device to open the highlighted entry, or choose a section:','',screenLinks,'']:[]),
+    ...(root&&screenLinks?['Click the Pokédex to open the selected entry.','',screenLinks,'']:[]),
     '<p align="center">'+primaryImage+'</p>','',
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
-    ...(screenLinks&&!root?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
+    ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
-    ...(root?['**Try the controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'','For individual hardware buttons, expand the button guide below.','']:[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),link('Reset','reset')].join(' · '),'']),
-    ...(root?['<details>','<summary>Switch device — all ten original designs</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
-    '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Match the numbered buttons to the named links below. Hover over links for hints; no hover needed on mobile. Each action opens a GitHub state page.','']:[]),guideImage,'',...guideRows,'',
+    ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
+    ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
+    ...(root?['<details>','<summary>Switch device (10 designs)</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the numbered links to press individual buttons. Hover for hints.','']:[]),guideImage,'',...guideRows,'',
     '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
-    'Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.','',
+    'Each press opens a new GitHub page.','',
     ...(s.open&&s.power?['**Directional controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑ Previous item',down:'↓ Next item',left:'← Previous section / page',right:'→ Next section / page',confirm:'Open selected',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     ...(s.open?['<details>','<summary>Direct artwork buttons (experimental)</summary>','','This optional layout can have gaps on narrow screens. For reliable navigation use the links above.','',
       '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','']:[]),
@@ -235,14 +236,14 @@ for(const d of manifest.devices){
   }
 }
 const rootD=manifest.devices[0],rootSource=sources.get(rootD.id);
-const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n\nExplore the portfolio with the named links above, or expand the annotated controls for the original hardware.\n<!-- DEX-GALLERY:END -->';
+const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n<!-- DEX-GALLERY:END -->';
 const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
 const nextReadme=readme.replace(pattern,()=>gallery);
 const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
 const verifyInternal=(body,path)=>{
-  assert.ok(body.includes('How to use this device — annotated controls'),'missing human guide '+path);
+  assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
   assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'external navigation '+path);
   for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
