@@ -2,7 +2,7 @@ name: Intact Dex player browser acceptance
 on:
   push:
     branches: [fix/profile-spacing-project-logos]
-    paths: ['scripts/dex-player-template.html','scripts/build-dex-player.mjs','scripts/check-dex-player.mjs','scripts/build-dex-nav.mjs','.github/workflows/dex-player.yml']
+    paths: ['scripts/dex-player-template.html','scripts/build-dex-player.mjs','scripts/check-dex-player.mjs','.github/workflows/dex-player.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,9 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
-      - run: npx playwright install --with-deps chromium
-      - run: node scripts/build-dex-nav.mjs
+      - run: npm install --no-save --no-package-lock playwright
       - run: node scripts/build-dex-player.mjs
       - uses: actions/upload-artifact@v4
         if: matrix.engine == 'chromium' && matrix.viewport == 'desktop'
