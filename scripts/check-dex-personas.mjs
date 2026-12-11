@@ -72,9 +72,9 @@ const personas=[
 ];
 const evidence=[];
 const browser=await engine.launch();
-const surfaceSelector='table:has(img[title][alt]), img[alt*="complete device view"]';
+const surfaceSelector='table:has(img), img[alt*="complete device view"]';
 const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator(surfaceSelector)}).first();
-const artOf=article=>article.locator('table:has(img[title][alt]) img, img[alt*="complete device view"]').first();
+const artOf=article=>article.locator('table:has(img) img, img[alt*="complete device view"]').first();
 const deviceOf=article=>article.locator(surfaceSelector).first();
 async function measure(el){return await el.evaluate(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth}});}
 try{

@@ -51,10 +51,11 @@ const browser=await engine.launch();
 const context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage();
 const results=[];
-const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
+const surfaceSelector='table:has(img), img[alt*="complete device view"]';
+const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator(surfaceSelector)}).first();
 const link=label=>article().getByRole('link',{name:label,exact:true}).first();
 const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
-const slices=async()=>{await guide();const summary=article().getByText('Direct artwork buttons (experimental)',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
+const slices=async()=>{await article().locator('table:has(img)').first().waitFor({state:'visible'});};
 async function visit(url){
  const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
  assert.ok(r&&(r.ok()||r.status()===304),'start HTTP '+r?.status()+' '+url);
@@ -76,7 +77,8 @@ async function verify(d,s){
  // connected image only after the intended textual state has appeared.
  const art=await (await page.waitForFunction(async ({region,games})=>{
   for(const a of document.querySelectorAll('article.markdown-body')){
-   const img=[...a.querySelectorAll('img[alt*="complete device view"]')].find(e=>e.isConnected&&e.alt.includes(region+' '+games)&&e.getBoundingClientRect().width>0);
+   if(!a.innerText.includes(region+' · '+games))continue;
+   const img=[...a.querySelectorAll('table:has(img) img, img[alt*="complete device view"]')].find(e=>e.isConnected&&e.getBoundingClientRect().width>0);
    if(!img)continue;
    try{await img.decode();}catch{continue;}
    if(img.isConnected&&img.naturalWidth>0)return {src:img.getAttribute('src'),excerpt:a.innerText.slice(0,900)};
@@ -127,7 +129,9 @@ async function rootSuite(url,ref){
   await from(url,()=>stateClick(ref,red,expected(start,a),label));
  for(const [label,a] of [['Close / lock','toggle'],['Power off','power']])
   await from(url,async()=>{await guide();await stateClick(ref,red,expected(start,a),label);});
- await from(url,()=>stateClick(ref,red,expected(start,'confirm'),'complete device artwork',article().locator('img[alt*="complete device view"]').first()));
+ for(const [i,label] of ['PROFILE','MOVES','ENCOUNTERS','RIBBONS','DEX'].entries()){
+  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),label+' screen artwork',article().locator('table img[alt^="'+(i===0?'› ':'')+label+': Open this portfolio section"]').first()));
+ }
  await from(url,async()=>click('See my projects',link('See my projects'),url+'#projects',async()=>{
   const h=article().getByRole('heading',{name:'Projects',exact:true,level:3});
   await h.waitFor();

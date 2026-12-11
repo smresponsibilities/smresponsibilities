@@ -11,9 +11,9 @@ const engine={chromium,firefox,webkit}[engineName];
 const browser=await engine.launch(),context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage(),out='.scratch/dex-nested',results=[];
 await mkdir(out,{recursive:true});
-const surface='table:has(img[title][alt]), img[alt*="complete device view"]';
+const surface='table:has(img), img[alt*="complete device view"]';
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator(surface)}).first();
-const tile=spec=>article().locator('table:has(img[title][alt]) img').nth(spec.index);
+const tile=spec=>article().locator('table:has(img) img').nth(spec.index);
 const text=label=>article().getByRole('link',{name:label,exact:true}).first();
 const normalize=u=>decodeURI(new URL(u).pathname)+new URL(u).hash;
 const cache=new Map();
@@ -32,9 +32,10 @@ async function verify(dev,s){
  const result=await (await page.waitForFunction(async ({marker,open,device})=>{
   for(const a of document.querySelectorAll('article.markdown-body')){
    if(!a.innerText.includes(marker)||!a.innerText.includes(device))continue;
-   const images=open?[...a.querySelectorAll('table:has(img[title][alt]) img')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
+   const images=open?[...a.querySelectorAll('table:has(img) img')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
    if(!images.length||images.some(i=>!i.isConnected||!i.getBoundingClientRect().width))continue;
    const first=images.find(i=>i.title)||images[0];
+   first.scrollIntoView({block:'center',inline:'nearest'});
    try{await first.decode();}catch{continue;}
    if(!first.isConnected||!first.naturalWidth)continue;
    return {marker,tiles:images.length,art:first.getAttribute('src'),excerpt:a.innerText.slice(0,500)};

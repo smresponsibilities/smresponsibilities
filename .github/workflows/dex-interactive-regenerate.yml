@@ -2,13 +2,13 @@ name: Regenerate interactive Dex pages
 on:
   push:
     branches: [fix/profile-spacing-project-logos]
-    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', '.github/workflows/dex-interactive-regenerate.yml']
+    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', 'scripts/check-dex-nested-clicks.mjs', '.github/workflows/dex-interactive-regenerate.yml']
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
   group: dex-interactive-regenerate
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   regenerate:
     if: github.ref == 'refs/heads/fix/profile-spacing-project-logos'
