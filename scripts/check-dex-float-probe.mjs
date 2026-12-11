@@ -9,7 +9,7 @@ const browser=await ({chromium,firefox,webkit}[engine]).launch();
 const context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engine!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage();
 const result={engine,mobile,variants:[]};
-const variants=['Float left','Float left uppercase','Float left block rows','Float right reverse','Nested sub inline','Font size zero'];
+const variants=['Float left','Float left uppercase','Float left block rows','Float right reverse','Nested sub inline','Font size zero','Sub block zero line height','Sup block zero line height','Sub separate blocks'];
 const url=base+'/docs/dex-float-probe.md';
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.getByRole('heading',{name:'Native slice line-box experiments',exact:true})}).first();
 try{
