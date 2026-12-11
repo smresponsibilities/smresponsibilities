@@ -53,31 +53,41 @@ export async function sliceSpecs(markdown,file,d,s){
  const table=markdown.match(/<div>(?:<sub><sub><sup>){6}<div align="center">([\s\S]*?)<\/div>(?:<\/sup><\/sub><\/sub>){6}<\/div>/)?.[1];
  if(!table){assert.ok(!s.open,'missing primary interactive artwork '+file);return [];}
  assert.ok(s.open,'closed device must use unlock artwork');
- const matches=[...table.matchAll(/<a href="([^"]+)"[^>]*><img src="([^"]+)"[^>]*>/g)];
- const main=d.screens.find(b=>b.role==='main');
+ const matches=[...table.matchAll(/<a href="([^"]+)"[^>]*><img src="([^"]+)"[^>]*alt="([^"]+)"[^>]*>/g)];
+ const main=d.screens.find(b=>b.role==='main'),unit=main.h/7;
+ const zones=[];
+ const rowAction=i=>{if(i===0)return 'menu';if(i===6)return null;if(s.mode==='m')return 'row:'+(i-1);if(s.mode==='l'){const first=Math.max(0,Math.min(s.item-2,counts[s.section]-5)),n=first+i-1;return n<counts[s.section]?'row:'+n:null;}return null;};
+ for(let i=0;i<6;i++)zones.push({x:main.x,y:main.y+unit*i,w:main.w,h:unit,action:s.power?rowAction(i):null,control:null});
+ for(let i=0;i<2;i++)zones.push({x:main.x+main.w*i/2,y:main.y+6*unit,w:main.w/2,h:unit,action:s.power?(i===0?'back':s.mode==='d'?'right':'menu'):null,control:null});
+ for(const [i,c] of d.controls.entries())zones.push({...c,action:s.power||c.action==='power'?c.action:null,control:i});
+ const intersects=(a,b)=>a[0]<b.x+b.w&&a[0]+a[2]>b.x&&a[1]<b.y+b.h&&a[1]+a[3]>b.y;
  const result=[];
  for(const [index,m] of matches.entries()){
-  const [x,y,w,h]=await viewbox(resolve(dirname(file),m[2]));
-  const cx=x+w/2,cy=y+h/2;
+  const box=await viewbox(resolve(dirname(file),m[2]));
+  assert.ok(box.every(Number.isInteger)&&box[2]>=24&&box[3]>=23,'fractional or thin crop '+file);
   let action=null,control=null;
-  if(inside(cx,cy,main)){
-   if(s.power){
-    const row=Math.min(6,Math.floor((cy-main.y)/(main.h/7)));
-    if(row===0)action='menu';
-    else if(row===6)action=cx<main.x+main.w/2?'back':s.mode==='d'?'right':'menu';
-    else if(s.mode==='m')action='row:'+(row-1);
-    else if(s.mode==='l'){
-     const first=Math.max(0,Math.min(s.item-2,counts[s.section]-5)),i=first+row-1;
-     if(i<counts[s.section])action='row:'+i;
-    }
-   }
-  }else{
-   const i=d.controls.findIndex(b=>inside(cx,cy,b)),c=d.controls[i];
-   if(c&&(s.power||c.action==='power')){action=c.action;control=i;}
-  }
-  result.push({index,action,control,src:m[2],target:m[1],box:[x,y,w,h]});
+  const hardware=m[3].match(/^Dex tile: Hardware ([^ ]+) /),screen=m[3].match(/^Dex tile: Screen ([^ ]+) /);
+  if(hardware){
+   control=d.controls.findIndex(c=>c.id===hardware[1]);
+   assert.ok(control>=0,'unknown hardware '+hardware[1]);
+   const zone=zones.find(z=>z.control===control);
+   assert.ok(zone.action&&intersects(box,zone),'hardware not within physical region '+file+' '+hardware[1]);action=zone.action;
+  }else if(screen){
+   action=screen[1];
+   assert.ok(zones.some(z=>z.control===null&&z.action===action&&intersects(box,z)),'screen action outside physical region '+file+' '+action);
+  }else assert.equal(m[3],'Dex tile: Decorative','unknown tile markup '+file);
+  result.push({index,action,control,src:m[2],target:m[1],box});
  }
- assert.ok(matches.length>0,'slice artwork has zero anchors '+file);
+ assert.ok(result.length>0,'slice artwork has zero anchors '+file);
+ for(const z of zones){
+  for(const fx of [.1,.5,.9])for(const fy of [.1,.5,.9]){
+   const x=z.x+z.w*fx,y=z.y+z.h*fy;
+   const hit=result.find(({box:b})=>x>=b[0]&&x<b[0]+b[2]&&y>=b[1]&&y<b[1]+b[3]);
+   assert.ok(hit,'uncovered control point '+file);
+   assert.equal(hit.action,z.action,'wrong action at physical point '+file+' '+x+','+y);
+   if(z.action&&z.control!==null)assert.equal(hit.control,z.control,'wrong hardware identity '+file);
+  }
+ }
  return result;
 }
 export function expectedLinks(d,s,root=false,slices=[]){
