@@ -53,7 +53,7 @@ async function audit(d,s,file,body){
  assert.equal(cache.get(absolute),d.id,'wrong device diagram '+file);
  const table=[...guide.matchAll(/^\| (\d+) \| (.*?) \| (.*?) \|$/gm)];
  assert.equal(table.length,d.controls.length,'wrong row count '+file);
- assert.ok(guide.includes('**How to use this view:** '+screenDescription(s)),'wrong display help '+file);
+ assert.ok(guide.includes('**How to use this view:**  \n'+screenDescription(s)),'wrong display help '+file);
  assert.ok(guide.includes(movement(d).note),'wrong movement guide '+file);
  for(const [i,c] of d.controls.entries()){
   const row=table[i],active=s.open&&(s.power||c.action==='power');

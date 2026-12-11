@@ -9,6 +9,7 @@ on:
       - 'scripts/dex-button-guide.mjs'
       - 'scripts/check-dex-pose-controls.mjs'
       - 'scripts/dex-nav-oracle.mjs'
+      - 'scripts/check-dex-button-guide.mjs'
       - '.github/workflows/dex-pose-publish.yml'
   workflow_dispatch:
 permissions:

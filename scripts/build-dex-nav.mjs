@@ -271,7 +271,6 @@ async function devicePage(d,s,root,rows,original,guide){
   const entries=s.open&&s.power&&s.mode==='list'?sections[s.section].items.map((item,i)=>'- '+(i===s.item?'**Selected:** ':'')+link(item.name,'row:'+i)).join('\n'):'';
   const navigation=s.open&&s.power?[
     ...(s.mode==='detail'?[link(s.page?'Description':'Facts','right'),link('Back to entries','back')]:[]),
-    ...(s.mode==='list'?[link('Back to menu','back')]:[]),
     ...(s.mode!=='menu'?[link('Main menu','menu')]:[])
   ].join(' · '):'';
   const position=!s.open?(d.layers.some(l=>l.motion)?'Closed / compact':'Rear view'):!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
@@ -284,16 +283,15 @@ async function devicePage(d,s,root,rows,original,guide){
     '**Device controls:** '+[link(s.open?motion.close:motion.open,'toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!root&&(!s.open||!s.power||s.mode==='detail')?[link('Reset','reset')]:[])].join(' · '),'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
-    ...(!s.open?[motion.note+' Tap the artwork or '+link(motion.open,'toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
+    ...(!s.open?[(d.rear?'Tap the device to return to the front.':'Tap the device to reopen.'),'']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
-    ...(entries?['**'+friendly[s.section]+' — choose an entry**','', 'Selected '+(s.item+1)+' of '+sections[s.section].items.length+'. Previous / Next moves the five-row viewport; every entry is linked below.','',entries,'']:[]),
+    ...(entries?['**'+friendly[s.section]+' — choose an entry**','', 'Selected '+(s.item+1)+' of '+sections[s.section].items.length+'.','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
     ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
-    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). '+(d.controls.length?'Numbers mark physical buttons only.':'No numbered callouts: this device uses its screen and text controls.'), '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
-    '**Device movement:** '+motion.note+' GitHub switches between static artwork endpoints; it does not animate the transition. Use the '+(s.open?motion.close:motion.open)+' link. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
-    'Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.','',
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['Find the buttons.','']:[]),'Open reference diagram (not a live view). '+(d.controls.length?'Numbers mark physical buttons only.':'No numbered callouts: this device uses its screen and text controls.'), '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
+    '**Device movement:** '+motion.note+' GitHub switches between static views, without animation. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
     ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
   ].join('\n'));

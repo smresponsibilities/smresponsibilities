@@ -37,7 +37,7 @@ Choose a section or use the controls below. Each action opens another GitHub pag
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Use the guide below to locate mapped hardware.
+Find the buttons.
 
 Open reference diagram (not a live view). Numbers mark physical buttons only.
 
@@ -74,13 +74,11 @@ Only the 23 numbered physical regions are mapped as buttons. Other lights, lense
 | 22 | [Right black auxiliary key](dex-play/pages/red/m-1-0-0-on-open.md "Select the next section; wrap last to first.") | Select the next section; wrap last to first. |
 | 23 | [Yellow round button](dex-play/pages/red/m-0-0-0-off-open.md "Power off the screen; preserve the current selection.") | Power off the screen; preserve the current selection. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close side cover link.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
 
 **Power:** Use the numbered power control or the text link.
 
 **Reset:** Use the text link to return to the initial menu.
-
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 
 **Text navigation controls:**  
 [↑ Previous section](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](dex-play/pages/red/m-1-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](dex-play/pages/red/m-1-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Back](dex-play/pages/red/m-0-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](dex-play/pages/red/m-0-0-0-on-open.md "Show the main menu with the current section selected.")
@@ -89,7 +87,9 @@ Mapped controls and text links open the corresponding GitHub state page. Decorat
 <!-- DEX-GALLERY:END -->
 
 <!-- DEX-MOTION:START -->
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="480" alt="Original animated Pokédex preview — nine generations"></picture></p>
+<p align="center"><a href="https://shivammahajan.com/generation-device/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="480" alt="Original animated Pokédex preview — nine generations"></picture></a></p>
+
+<p align="center"><a href="https://shivammahajan.com/generation-device/"><strong>Play the live demo</strong></a></p>
 <!-- DEX-MOTION:END -->
 
 ### Projects
