@@ -83,13 +83,14 @@ Each press opens a new GitHub page.
 - <img src="profile-assets/omniscrobbler.png" width="24" height="24" align="middle" alt=""> [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — a browser extension for tracking what you watch and read, with local history.
 - <img src="profile-assets/chaincode.svg" width="24" height="24" align="middle" alt=""> [Chaincode](https://github.com/smresponsibilities/Chain-Code) — code-to-NFT platform; third place at HackIndia Regionals.
 - [QuizDeck](https://github.com/smresponsibilities/QuizDeck) — multiplayer quizzes with Socket.IO rooms and scoring. [Case study](https://shivammahajan.com/projects/quizdeck/)
-- [ClickHouse CSV tool](https://github.com/smresponsibilities/Ingestion-Tool) — CSV import and export. [Case study](https://shivammahajan.com/projects/clickhouse-ingestion/)
+- [JobScraper Hourly](https://github.com/smresponsibilities/jobscraper_hourly) — monitors 13,700+ company career boards with automated job alerts. [Case study](https://shivammahajan.com/projects/jobscraper-hourly/)
+- [Flight Sun Tracker](https://github.com/smresponsibilities/flight-sun-tracker) — calculates which side of a flight gets sunlight using great-circle routes. [Case study](https://shivammahajan.com/projects/flight-sun-tracker/)
 
 ### Tech stack
 
-![Python, Java, Kotlin, Rust, C, C++, JavaScript, TypeScript, React, Next.js, Node.js, Spring, Flask, Django, Kafka, PostgreSQL, MySQL, MongoDB, Firebase, AWS, Azure, GCP, Docker, Git, GitHub Actions, Jenkins, Linux, Android Studio, Gradle, HTML, CSS, Tailwind CSS, Solidity, scikit-learn, TensorFlow](https://skillicons.dev/icons?i=py,java,kotlin,rust,c,cpp,js,ts,react,nextjs,nodejs,spring,flask,django,kafka,postgres,mysql,mongodb,firebase,aws,azure,gcp,docker,git,githubactions,jenkins,linux,androidstudio,gradle,html,css,tailwind,solidity,sklearn,tensorflow&perline=7)
+![Python, Java, Kotlin, Rust, C++, TypeScript, React, Next.js, Node.js, Kafka, PostgreSQL, MongoDB, Firebase, AWS, Docker, GitHub Actions](https://skillicons.dev/icons?i=py,java,kotlin,rust,cpp,ts,react,nextjs,nodejs,kafka,postgres,mongodb,firebase,aws,docker,githubactions&perline=8)
 
-<img src="tech-assets/snowflake.svg" width="40" height="40" align="middle" alt="Snowflake"> **Snowflake** · PySpark / Apache Spark · SQL · Jetpack Compose · Pandas · NumPy
+<img src="tech-assets/snowflake.svg" width="40" height="40" align="middle" alt="Snowflake"> **Snowflake** · PySpark / Apache Spark · SQL · Jetpack Compose
 
 ### Open source
 
