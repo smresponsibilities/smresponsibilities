@@ -194,7 +194,7 @@ function screenRegion(d,s,z){
     if(z.kind==='head'){label=info.title;action='menu';}
     if(z.kind==='row'){label=info.rowLabels[z.i]||'';action=info.rowActions[z.i]||null;}
     if(z.kind==='nav'){label=z.i===0?'‹ BACK':s.mode==='detail'?'PAGE ›':'MENU';action=z.i===0?'back':s.mode==='detail'?'right':'menu';}
-  }else if(z.kind==='head')label=s.open?'POWER OFF':'LOCKED';
+  }else if(z.kind==='head')label=s.open?'POWERED OFF':'LOCKED';
   const cap=Math.max(5,Math.floor((z.w-10)/(info.size*.62)));
   if(label.length>cap)label=label.slice(0,cap-1)+'…';
   const body=rect(z.x,z.y,z.w,z.h,z.kind==='head'&&enabled?'#192b2e':'#0c151a')+(label?text(z.x+5,z.y+z.h*.69,label,info.size):'');
@@ -204,8 +204,8 @@ function pagePath(d,s){return 'dex-play/pages/'+d.id+'/'+key(s)+'.md';}
 function relative(path,root){return root?path:path.replace(/^dex-play\//,'../../');}
 function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return relative(pagePath(d,s),root);}
 const descriptions={
-  up:'Select the previous item, wrapping to the last at the top.',
-  down:'Select the next item, wrapping to the first at the bottom.',
+  up:'Select the previous item; wrap from the first to the last.',
+  down:'Select the next item; wrap from the last to the first.',
   left:'Previous section in menus; switch detail pages inside an entry.',
   right:'Next section in menus; switch detail pages inside an entry.',
   page:'Switch between the description and facts pages; otherwise select the next section.',
