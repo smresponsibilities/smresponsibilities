@@ -187,10 +187,31 @@ async function hitAudit(d,s,label){
   assert.ok(sp,'uncovered point '+z.id);
   points.push({id:z.id+'@'+fx+','+fy,index:sp.index,fx:(x-sp.box[0])/sp.box[2],fy:(y-sp.box[1])/sp.box[3],expected:url(d,z.action?transition(s,z.action):s)});
  }
- const observed=await article().locator('img[alt^="Dex tile:"]').evaluateAll((imgs,points)=>points.map(p=>{
-  const r=imgs[p.index].getBoundingClientRect(),x=r.x+p.fx*r.width,y=r.y+p.fy*r.height,hit=document.elementFromPoint(x,y);
-  return {...p,x,y,actual:hit?.closest('a')?.href||null,hitTag:hit?.tagName||null};
- }),points);
+ // Inspect each group of points in its own actual viewport. The whole device
+ // need not fit into a short browser window. Retry only transient DOM replacement.
+ const observed=[];
+ const groups=new Map();
+ for(const p of points){if(!groups.has(p.index))groups.set(p.index,[]);groups.get(p.index).push(p);}
+ for(const [index,group] of groups){
+  const name=specs[index].src.split('/').at(-1);
+  const rows=await (await page.waitForFunction(async ({index,name,group})=>{
+   for(const a of document.querySelectorAll('article.markdown-body')){
+    const im=a.querySelectorAll('img[alt^="Dex tile:"]')[index];
+    if(!im||!im.getAttribute('src')?.endsWith(name)||!im.complete||!im.naturalWidth||!im.getBoundingClientRect().width)continue;
+    im.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    if(!im.isConnected)continue;
+    const r=im.getBoundingClientRect();
+    const samples=group.map(p=>{
+     const x=r.x+p.fx*r.width,y=r.y+p.fy*r.height,hit=document.elementFromPoint(x,y);
+     return {...p,x,y,actual:hit?.closest('a')?.href||null,hitTag:hit?.tagName||null,visible:x>=0&&y>=0&&x<innerWidth&&y<innerHeight};
+    });
+    if(samples.every(p=>p.visible))return samples;
+   }
+   return false;
+  },{index,name,group},{timeout:15000})).jsonValue();
+  observed.push(...rows);
+ }
  const wrong=observed.filter(p=>!p.actual||new URL(p.actual).origin!=='https://github.com'||normalize(p.actual)!==normalize(p.expected));
  const rec={type:'hit-audit',label,device:d.id,state:key(s),url:page.url(),points:observed.length,wrong,observed,status:wrong.length?'fail':'pass'};
  records.push(rec);await save();
@@ -210,15 +231,17 @@ async function press(u,d,s,z){
     await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
     if(!im.isConnected)continue;
     const b=im.getBoundingClientRect(),px=b.x+fx*b.width,py=b.y+fy*b.height,hit=document.elementFromPoint(px,py)?.closest('a')?.href||null;
-    if(hit===expected)return {px,py,hit};
+    if(px>=0&&py>=0&&px<innerWidth&&py<innerHeight)return {px,py,hit};
    }
    return false;
   },{index:sp.index,filename:sp.src.split('/').at(-1),fx:(x-sp.box[0])/sp.box[2],fy:(y-sp.box[1])/sp.box[3],expected:rec.expected},{timeout:15000})).jsonValue();
   const {px,py,hit}=point;rec.point={px,py,source:{x,y}};rec.hit=hit;
+  assert.ok(hit&&new URL(hit).origin==='https://github.com'&&new URL(hit).pathname.startsWith('/smresponsibilities/smresponsibilities/blob/'+branch+'/dex-play/pages/'),'non-native or missing physical hit');
   const stem=String(++serial).padStart(4,'0')+'-'+d.id+'-'+z.id;
   await page.screenshot({path:out+'/'+stem+'-before.png',scale:'device'});
   if(mobile)await page.touchscreen.tap(px,py);else await page.mouse.click(px,py);
-  await page.waitForURL(u=>u.origin==='https://github.com'&&normalize(u.href)===normalize(rec.expected),{timeout:15000});
+  await page.waitForURL(u=>u.origin==='https://github.com'&&normalize(u.href)===normalize(hit),{timeout:15000});
+  assert.equal(normalize(page.url()),normalize(rec.expected),'physical click opened wrong state');
   const target=transition(s,z.action),marker=!target.open?'This device is closed.':!target.power?'The screen is off.':target.mode==='m'?d.region+' · '+d.games+' · Main menu':target.mode==='l'?friendly[target.section]+' — choose an entry':target.page?sections[target.section].items[target.item].facts[0]:sections[target.section].items[target.item].copy;
   await article().getByText(marker,{exact:false}).first().waitFor({timeout:30000});
   await geometry(d,target);
