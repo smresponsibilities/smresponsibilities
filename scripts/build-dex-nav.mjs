@@ -112,7 +112,7 @@ function devicePage(d,s,root,rows,original){
   const gen=manifest.devices.map(g=>g.id===d.id?'**'+g.generation+'**':'['+g.generation+']('+makeLink(g,s,root)+')').join(' · ');
   const lines=[];
   const main=d.screens.find(v=>v.role==='main');
-  const whole=art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
+  const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
   const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
   const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
@@ -138,8 +138,8 @@ function devicePage(d,s,root,rows,original){
     'Tap the device to '+primaryLabel.toLowerCase()+'.','',
     ...(screenLinks?['**Screen:** '+screenLinks,'']:[]),
     ...(hardware?['**Hardware:** '+hardware,'']:[]),
-    '<details>','<summary>Tap individual buttons on the device (experimental layout)</summary>','',
-    '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','',
+    ...(s.open?['<details>','<summary>Tap individual buttons on the device (experimental layout)</summary>','',
+    '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','']:[]),
     link(s.open?'Close / lock':'Open / unlock','toggle')+' · '+link(s.power?'Power off':'Power on','power')+' · '+link('Reset','reset'),'',
     s.open&&s.power?['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑',down:'↓',left:'←',right:'→',confirm:'A',back:'B',menu:'Menu'})[a],a)).join(' · '):'',
     ...(reader?['','**'+reader.name+'**',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy]:[]),
@@ -147,6 +147,13 @@ function devicePage(d,s,root,rows,original){
   ].join('\n');
 }
 const sources=new Map();
+const closedImages=new Map();
+for(const d of manifest.devices){
+  try{
+    const png=await readFile('dex-assets/closed/'+d.id+'.png');
+    closedImages.set(d.id,svg({x:0,y:0,w:d.width,h:d.height},'<image x="0" y="0" width="'+d.width+'" height="'+d.height+'" href="data:image/png;base64,'+png.toString('base64')+'"/>'));
+  }catch(e){if(e.code!=='ENOENT')throw e;}
+}
 for(const d of manifest.devices){
   const raw=(await readFile('dex-assets/'+d.open,'utf8')).trim();
   assert.ok(raw.startsWith('<svg')&&raw.endsWith('</svg>'));
@@ -167,7 +174,7 @@ const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
 const nextReadme=readme.replace(pattern,()=>gallery);
-const summary={devices:manifest.devices.length,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
+const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
 const verifyInternal=(body,path)=>{
   assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'external navigation '+path);
   for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
