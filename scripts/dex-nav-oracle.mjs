@@ -1,6 +1,7 @@
 import {readFile} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {sections} from './dex-content.mjs';
 export const devices=JSON.parse(await readFile('dex-assets/manifest.json','utf8')).devices;
 export const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
@@ -41,9 +42,15 @@ export function* states(){
 const cache=new Map();
 async function viewbox(file){
  if(!cache.has(file)){
-  const svg=await readFile(file,'utf8');
-  const v=svg.match(/<svg\b[^>]*\bviewBox="([^"]+)"/)?.[1]?.split(/\s+/).map(Number);
-  assert.ok(v?.length===4&&v.every(Number.isFinite),'invalid slice '+file);
+  const name=file.split(/[\\/]/).at(-1);
+  const match=name.match(/^([a-f0-9]{24})-(\d+)-(\d+)-(\d+)-(\d+)\.png$/);
+  assert.ok(match,'expected a lossless master PNG crop '+file);
+  const png=await readFile(file);
+  assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a','invalid PNG '+file);
+  assert.equal(createHash('sha256').update(png).digest('hex').slice(0,24),match[1],'crop content hash mismatch '+file);
+  const v=match.slice(2).map(Number);
+  assert.equal(png.readUInt32BE(16),v[2]*2,'crop intrinsic width '+file);
+  assert.equal(png.readUInt32BE(20),v[3]*2,'crop intrinsic height '+file);
   cache.set(file,v);
  }
  return cache.get(file);
