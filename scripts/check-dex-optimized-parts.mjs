@@ -81,7 +81,21 @@ try{
       const cells=rows.flat();
       const rendered=await page.locator('#device img').evaluateAll(ims=>ims.map(i=>i.getBoundingClientRect().toJSON()));
       const p=[...points,...stress].map(z=>{const index=cells.findIndex(b=>z.x>=b.x&&z.x<b.x+b.w&&z.y>=b.y&&z.y<b.y+b.h),b=cells[index];assert.ok(b);return {...z,index,fx:(z.x-b.x)/b.w,fy:(z.y-b.y)/b.h};});
-      const observed=await page.locator('#device img').evaluateAll((ims,p)=>p.map(z=>{const r=ims[z.index].getBoundingClientRect(),x=r.x+r.width*z.fx,y=r.y+r.height*z.fy,hit=document.elementFromPoint(x,y);return {...z,x,y,actual:hit?.closest('a')?.dataset.owner||null};}),p);
+      const observed=await page.locator('#device img').evaluateAll(async (ims,p)=>{
+       const groups=new Map(),out=[];
+       for(const z of p){if(!groups.has(z.index))groups.set(z.index,[]);groups.get(z.index).push(z);}
+       for(const [index,points] of groups){
+        const im=ims[index];im.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
+        await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+        const r=im.getBoundingClientRect();
+        for(const z of points){
+         const x=r.x+r.width*z.fx,y=r.y+r.height*z.fy,visible=x>=0&&y>=0&&x<innerWidth&&y<innerHeight;
+         const hit=visible?document.elementFromPoint(x,y):null;
+         out.push({...z,x,y,visible,actual:hit?.closest('a')?.dataset.owner||null});
+        }
+       }
+       return out;
+      },p);
       rec.points=points.length;rec.wrong=observed.filter(z=>z.required&&z.actual!==z.owner);rec.stressPoints=stress.length;rec.stressWrong=observed.filter(z=>!z.required&&z.actual!==z.owner);
       // One trusted click/tap for every distinct active control, at an existing
       // protected source coordinate, not at a substitute text link.
@@ -89,7 +103,14 @@ try{
       assert.equal(byOwner.size,new Set(points.map(z=>z.zone)).size,'physical control omitted');
       for(const z of byOwner.values()){
        const count=await page.evaluate(()=>window.presses.length);
-       if(mobile)await page.touchscreen.tap(z.x,z.y);else await page.mouse.click(z.x,z.y);
+       const point=await page.locator('#device img').nth(z.index).evaluate(async (im,{fx,fy})=>{
+        im.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
+        await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+        const b=im.getBoundingClientRect(),x=b.x+b.width*fx,y=b.y+b.height*fy;
+        return {x,y,visible:x>=0&&y>=0&&x<innerWidth&&y<innerHeight};
+       },z);
+       assert.ok(point.visible,'physical point unreachable after scrolling');
+       if(mobile)await page.touchscreen.tap(point.x,point.y);else await page.mouse.click(point.x,point.y);
        const event=await page.evaluate(n=>window.presses[n]||null,count);
        rec.clicks.push({expected:z.owner,actual:event?.owner||null,trusted:event?.trusted===true,pass:event?.owner===z.owner&&event?.trusted===true});
       }

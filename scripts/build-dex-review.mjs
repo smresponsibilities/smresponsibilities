@@ -38,7 +38,7 @@ function rewrite(md,src,dst){
   const [p,...frag]=v.split('#');
   if(!p)return v;
   const abs=resolve(dirname(src),p),r=relative(process.cwd(),abs).replaceAll('\\','/');
-  const dest=r.startsWith('dex-play/pages/')?r.replace('dex-play/pages/',root+'/optimized/'):r==='README.md'?root+'/README.md':r;
+  const dest=r.startsWith('dex-play/pages/')?r.replace('dex-play/pages/',root+'/optimized/'):r;
   return rel(dst,dest)+(frag.length?'#'+frag.join('#'):'');
  }
  return md.replace(/\b(href|src)="([^"]+)"/g,(_,k,v)=>k+'="'+convert(v)+'"')
@@ -104,6 +104,7 @@ for(const [file] of pages){
   if(v.startsWith('#'))continue;
   const dest=resolve(dirname(file),v.split('#')[0]);await access(dest);
   if(dest.endsWith('.md')&&dest.includes('/dex-play/pages/')){const line=md.split('\n').find(l=>l.includes('Same state in original'));assert.ok(line&&line.includes(']('+v+')'),'unexpected navigation to original state '+file+' '+v);}
+  if(v.endsWith('#sms-dex'))assert.equal(dest,resolve('README.md'),'profile return must point to production README');
   if(dest.endsWith('.md')&&dest.includes('/dex-review/optimized/'))assert.ok(pages.has(relative(process.cwd(),dest).replaceAll('\\','/')),'missing review state');
  }
 }

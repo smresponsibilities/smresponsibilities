@@ -2,7 +2,7 @@ name: Publish parallel Dex review
 on:
   push:
     branches: [feat/dex-optimized-review]
-    paths: ['scripts/build-dex-review.mjs','.github/workflows/dex-review.yml']
+    paths: ['scripts/build-dex-review.mjs','scripts/check-dex-review-graph.mjs','.github/workflows/dex-review.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +22,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock pngjs@7.0.0
       - run: node scripts/build-dex-review.mjs
+      - name: Verify every published state, anchor and raster crop against independent oracle
+        run: node scripts/check-dex-review-graph.mjs
       - name: Verify no original files changed and publish only separate review tree
         run: |
           git diff --exit-code -- README.md dex-play dex-assets scripts/build-dex-nav.mjs
@@ -36,4 +38,7 @@ jobs:
         if: always()
         with:
           name: dex-review-report
-          path: dex-review/report.json
+          path: |
+            dex-review/report.json
+            .scratch/dex-review-graph/report.json
+          include-hidden-files: true

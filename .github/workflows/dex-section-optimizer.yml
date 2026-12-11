@@ -1,7 +1,7 @@
 name: Dex deterministic section optimization
 on:
   push:
-    branches: [fix/profile-spacing-project-logos]
+    branches: [fix/profile-spacing-project-logos, feat/dex-optimized-review]
     paths: ['scripts/dex-section-optimizer.mjs','scripts/check-dex-section-optimizer.mjs','scripts/check-dex-optimized-parts.mjs','.github/workflows/dex-section-optimizer.yml']
   workflow_dispatch:
     inputs:
