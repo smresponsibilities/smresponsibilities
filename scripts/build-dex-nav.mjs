@@ -6,6 +6,7 @@ import {chromium} from 'playwright';
 import {PNG} from 'pngjs';
 import {sections,initial,reduce} from './dex-content.mjs';
 import {controlName,actionDescription,screenDescription,guidePoints,movement} from './dex-button-guide.mjs';
+import {formatDexSpacing} from './dex-spacing.mjs';
 
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const hash=v=>createHash('sha256').update(v).digest('hex').slice(0,24);
@@ -279,7 +280,7 @@ async function devicePage(d,s,root,rows,original,guide){
   const guideRows=d.controls.length?['| # | Physical location | What it does in this state |','| --- | --- | --- |',...d.controls.map((c,i)=>'| '+(i+1)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')]:[];
   const guideNote=d.controls.length?'Only the '+d.controls.length+' numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.':'This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.';
   const secondaryNote=d.screens.some(x=>x.role!=='main')?' The secondary display is decorative in this native GitHub version.':'';
-  return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
+  return formatDexSpacing([...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     '**Device controls:** '+[link(s.open?motion.close:motion.open,'toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!root&&(!s.open||!s.power||s.mode==='detail')?[link('Reset','reset')]:[])].join(' · '),'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
@@ -295,7 +296,7 @@ async function devicePage(d,s,root,rows,original,guide){
     'Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.','',
     ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
-  ].join('\n');
+  ].join('\n'));
 }
 const sources=new Map();
 const closedImages=new Map();

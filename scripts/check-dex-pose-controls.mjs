@@ -5,7 +5,7 @@ import {devices,states,initial,pathFor,transition} from './dex-nav-oracle.mjs';
 const labels={red:['Open side cover','Close side cover'],gold:['Unfold device','Fold device'],ruby:['Open side cover','Close side cover'],diamond:['Open top cover','Close top cover'],heartgold:['Open top cover','Close top cover'],black:['Extend screen tray','Retract screen tray'],x:['Separate display halves','Close display halves'],'sun-moon':['Flip to front','Flip to rear'],'sword-shield':['Flip to front','Flip to rear'],'scarlet-violet':['Flip to front','Flip to rear']};
 let checked=0;
 async function audit(d,s,file,body,root=false){
- const found=[...body.matchAll(/^\*\*Device controls:\*\* (.+)$/gm)];
+ const found=[...body.matchAll(/^\*\*Device controls:\*\* {2}\n(.+)$/gm)];
  assert.equal(found.length,1,file+' one visible movement control row');
  const match=found[0],expected=labels[d.id][s.open?1:0];
  const artIndex=s.open?body.indexOf('<!-- DEX-REFERENCE:'):body.indexOf('<p align="center">');

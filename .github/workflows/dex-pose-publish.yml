@@ -4,6 +4,8 @@ on:
     branches: [feat/dex-visible-pose-controls]
     paths:
       - 'scripts/build-dex-nav.mjs'
+      - 'scripts/dex-spacing.mjs'
+      - 'scripts/check-dex-spacing-only.mjs'
       - 'scripts/dex-button-guide.mjs'
       - 'scripts/check-dex-pose-controls.mjs'
       - 'scripts/dex-nav-oracle.mjs'
@@ -29,6 +31,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: node scripts/build-dex-nav.mjs --reuse-primary
+      - run: node scripts/check-dex-spacing-only.mjs f4cb402d70175f1a66f6c44c46d6008fe780a82d
       - run: node scripts/check-dex-pose-controls.mjs
       - run: node scripts/check-dex-movement.mjs
       - run: node scripts/check-dex-state-graph.mjs
@@ -45,7 +48,7 @@ jobs:
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Publish visible movement controls across every device state'
+          git commit -m 'Publish decluttered spacing across every device state'
           git push origin HEAD:refs/heads/feat/dex-visible-pose-controls
       - uses: actions/upload-artifact@v4
         if: always()
