@@ -13,7 +13,7 @@ jobs:
   regenerate:
     if: github.ref == 'refs/heads/fix/profile-spacing-project-logos'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     permissions:
       contents: write
     outputs:
@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: npx playwright install --with-deps chromium
       - run: node scripts/build-dex-nav.mjs
       - run: node scripts/build-dex-nav.mjs --check
       - run: node scripts/check-dex-state-graph.mjs
@@ -39,7 +41,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md dex-play
           if ! git diff --cached --quiet; then
-            git commit -m "Regenerate every Dex state with seamless native slice markup"
+            git commit -m "Regenerate native Dex from one lossless high-density master per visual state"
             git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
           fi
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -61,8 +63,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-save --no-package-lock playwright
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Actual GitHub pixel and all-hit-target root acceptance
+        run: node scripts/check-dex-native-pixels.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_NATIVE_SCOPE: root
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-root-pixels-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-pixels
+          include-hidden-files: true
       - name: Verify generated candidate navigation
         run: node scripts/check-dex-public-profile.mjs
         env:
@@ -70,8 +86,8 @@ jobs:
           DEX_ENGINE: ${{ matrix.engine }}
           DEX_VIEWPORT: ${{ matrix.viewport }}
           DEX_SURFACE: candidate
-          DEX_LIVE_SCOPE: smoke
-      - name: Strict full-device hotspot certification (separate from alternative)
+          DEX_LIVE_SCOPE: full
+      - name: Strict full-device hotspot certification
         if: always()
         run: node scripts/check-dex-public-profile.mjs
         env:
@@ -80,6 +96,21 @@ jobs:
           DEX_VIEWPORT: ${{ matrix.viewport }}
           DEX_SURFACE: candidate
           DEX_STRICT_ARTWORK: '1'
+      - name: Full native artwork and physical-control matrix
+        if: success()
+        run: node scripts/check-dex-native-pixels.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_NATIVE_SCOPE: full
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-full-pixels-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-pixels
+          include-hidden-files: true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
