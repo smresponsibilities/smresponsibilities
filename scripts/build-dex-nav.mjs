@@ -186,7 +186,7 @@ function devicePage(d,s,root,rows,original,guide){
   if(s.open){
     for(const z of screenRegions(d)){
       const v=screenRegion(d,s,z);
-      if(v.action)panel.push(illustrated(z,v.body,v.action.startsWith('row:')?'Screen '+v.action+' '+v.label:v.label,v.action,z.kind==='row'?'260':'125'));
+      if(v.action)panel.push(illustrated(z,v.body,'Screen '+v.action+' '+v.label,v.action,z.kind==='row'?'260':'125'));
     }
     for(const c of d.controls){
       if(s.power||c.action==='power')panel.push(illustrated(c,original,c.label,c.action,'56'));
