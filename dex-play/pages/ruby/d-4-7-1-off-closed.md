@@ -19,7 +19,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/ruby/d-4-7
 
 | # | Control | What it does |
 | --- | --- | --- |
-| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
 | 2 | Previous item | Select the previous item, wrapping to the last at the top. |
 | 3 | Next page | Next section in menus; switch detail pages inside an entry. |
 | 4 | Next item | Select the next item, wrapping to the first at the bottom. |

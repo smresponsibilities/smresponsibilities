@@ -19,7 +19,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/black/m-1-
 
 | # | Control | What it does |
 | --- | --- | --- |
-| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
 | 2 | Open entry | Open the selected section or entry. |
 | 3 | Toggle power | Turn the screen on or off without losing the selected entry. |
 

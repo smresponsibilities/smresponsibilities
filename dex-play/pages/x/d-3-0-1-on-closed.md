@@ -19,7 +19,7 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/x/d-3-0-1-
 
 | # | Control | What it does |
 | --- | --- | --- |
-| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
