@@ -2,6 +2,7 @@ import {chromium,firefox,webkit} from 'playwright';
 import assert from 'node:assert/strict';
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 import {sections} from './dex-content.mjs';
+import {sliceSpecs,pathFor} from './dex-nav-oracle.mjs';
 
 // This suite never intercepts GitHub requests or uses href as its oracle.
 // The public profile serves main, whereas a branch tree or blob must keep that ref.
@@ -51,7 +52,7 @@ const browser=await engine.launch();
 const context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage();
 const results=[];
-const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
+const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt^="Dex tile:"], img[alt*="complete device view"]')}).first();
 const link=label=>article().getByRole('link',{name:label,exact:true}).first();
 const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
 async function visit(url){
@@ -59,29 +60,52 @@ async function visit(url){
  assert.ok(r&&(r.ok()||r.status()===304),'start HTTP '+r?.status()+' '+url);
  await article().waitFor({timeout:30000});
 }
-async function intact(d,open=true){
- const result=await (await page.waitForFunction(async ({region,games,width,height,open})=>{
-  for(const a of document.querySelectorAll('article.markdown-body')){
-   const imgs=[...a.querySelectorAll('img[alt*="complete device view"]')].filter(i=>i.isConnected&&i.getBoundingClientRect().width>0);
-   const img=imgs.find(i=>i.alt.includes(region+' '+games));
-   if(!img)continue;
-   img.scrollIntoView({block:'center',inline:'nearest'});
-   try{await img.decode()}catch{continue}
-   if(!img.isConnected||!img.naturalWidth)continue;
-   const r=img.getBoundingClientRect(),parent=img.closest('p'),pr=parent?.getBoundingClientRect(),outer=a.getBoundingClientRect();
-   return {images:imgs.length,slices:a.querySelectorAll('table img[title][alt]').length,table:!!img.closest('table'),width:r.width,height:r.height,naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,parentWidth:pr?.width??0,articleWidth:outer.width,viewport:innerWidth,left:r.left,right:r.right,src:img.getAttribute('src')};
+const specCache=new Map();
+async function getSpecs(d,s){
+ const file=pathFor(d,s);
+ if(!specCache.has(file))specCache.set(file,await sliceSpecs(await readFile(file,'utf8'),file,d,s));
+ return specCache.get(file);
+}
+async function intact(d,open=true,s=start){
+ if(!open){
+  const im=article().locator('img[alt*="complete device view"]').first();
+  await im.waitFor();await im.evaluate(i=>i.decode());
+  const box=await im.boundingBox();assert.ok(box?.width&&box?.height);
+  assert.ok(Math.abs(box.width/box.height-d.width/d.height)<.03,'closed pose distortion');
+  return {closed:true,...box};
+ }
+ const specs=await getSpecs(d,s);
+ const geometry=await (await page.waitForFunction(async count=>{
+  const arts=[...document.querySelectorAll('article.markdown-body')];
+  for(const a of arts){
+   const imgs=[...a.querySelectorAll('img[alt^="Dex tile:"]')];
+   if(imgs.length!==count||!imgs[0]?.getBoundingClientRect().width)continue;
+   imgs.forEach(i=>i.loading='eager');
+   await Promise.all(imgs.map(i=>i.decode().catch(()=>{})));
+   if(imgs.some(i=>!i.isConnected||!i.naturalWidth))continue;
+   return {viewport:innerWidth,tiles:imgs.map(i=>({x:i.getBoundingClientRect().x,y:i.getBoundingClientRect().y,w:i.getBoundingClientRect().width,h:i.getBoundingClientRect().height,src:i.getAttribute('src'),line:getComputedStyle(i.parentElement).lineHeight,table:!!i.closest('table')}))};
   }
   return false;
- },{region:d.region,games:d.games,width:d.width,height:d.height,open},{timeout:30000})).jsonValue();
- assert.equal(result.images,1,'exactly one primary device image required');
- assert.equal(result.slices,0,'sliced device regression');
- assert.equal(result.table,false,'device artwork inside bordered table');
- assert.ok(result.width>0&&result.height>0,'empty artwork');
- assert.ok(Math.abs(result.width/result.height-result.naturalWidth/result.naturalHeight)<.025,'distorted artwork');
- assert.ok(Math.abs(result.naturalWidth/result.naturalHeight-d.width/d.height)<.025,'incorrect artwork aspect ratio');
- assert.ok(result.left>=-2&&result.right<=result.viewport+2,'artwork exceeds viewport');
- assert.ok(result.width>=Math.min(result.parentWidth,result.articleWidth)*.85,'artwork unexpectedly narrow');
- return result;
+ },specs.length,{timeout:45000})).jsonValue();
+ const tiles=geometry.tiles,first=tiles[0],scale=first.w/specs[0].box[2];
+ let maxEdgeError=0,maxGap=0,maxOverlap=0,lastRow=null,row=null;
+ for(const [i,sp] of specs.entries()){
+  const [x,y,w,h]=sp.box,t=tiles[i];
+  assert.equal(t.table,false,'table artwork');
+  assert.equal(t.line,'0px','GitHub zero-line-height lost');
+  assert.ok(t.src?.includes(sp.src.split('/').at(-1)),'incorrect image '+i);
+  assert.ok(t.x>=-2&&t.x+t.w<=geometry.viewport+2,'tile outside viewport '+i);
+  const edgeError=Math.max(Math.abs(t.x-first.x-x*scale),Math.abs(t.y-first.y-y*scale),Math.abs(t.w-w*scale),Math.abs(t.h-h*scale));maxEdgeError=Math.max(maxEdgeError,edgeError);
+  if(!row||row.y!==y){
+   if(row){lastRow=row;const gap=t.y-lastRow.bottom;maxGap=Math.max(maxGap,gap);maxOverlap=Math.max(maxOverlap,-gap);}
+   row={y,bottom:t.y+t.h,last:null};
+  }
+  if(row.last){const gap=t.x-row.last.x-row.last.w;maxGap=Math.max(maxGap,gap);maxOverlap=Math.max(maxOverlap,-gap);}
+  row.bottom=Math.max(row.bottom,t.y+t.h);row.last=t;
+ }
+ assert.ok(maxGap<=1.5&&maxOverlap<=1.5,'visible seam '+JSON.stringify({maxGap,maxOverlap}));
+ assert.ok(maxEdgeError<=2,'artwork distortion or wrap '+maxEdgeError);
+ return {count:tiles.length,maxGap,maxOverlap,maxEdgeError,scale,art:first.src};
 }
 async function verify(d,s){
  const a=article();
@@ -95,19 +119,8 @@ async function verify(d,s){
   await a.getByText(item.name,{exact:true}).first().waitFor();
   await a.getByText(s.page?item.facts[0]:item.copy,{exact:true}).first().waitFor();
  }
- // Turbo may replace the old article after history changes. Resolve a fresh,
- // connected image only after the intended textual state has appeared.
- const art=await (await page.waitForFunction(async ({region,games})=>{
-  for(const a of document.querySelectorAll('article.markdown-body')){
-   const img=[...a.querySelectorAll('img[alt*="complete device view"]')].find(e=>e.isConnected&&e.alt.includes(region+' '+games)&&e.getBoundingClientRect().width>0);
-   if(!img)continue;
-   try{await img.decode();}catch{continue;}
-   if(img.isConnected&&img.naturalWidth>0)return {src:img.getAttribute('src'),excerpt:a.innerText.slice(0,900)};
-  }
-  return false;
- },{region:d.region,games:d.games},{timeout:30000})).jsonValue();
- const geometry=await intact(d,s.open);
- return {key:stateKey(s),device:d.id,art:art.src,excerpt:art.excerpt,geometry};
+ const geometry=await intact(d,s.open,s);
+ return {key:stateKey(s),device:d.id,geometry};
 }
 async function click(label,locator,target,check){
  const record={surface,engine:engineName,mobile,label,startURL:page.url(),expectedURL:target,status:'fail'};
@@ -145,10 +158,9 @@ const stateClick=(ref,d,s,label,loc=link(label))=>click(label,loc,stateURL(ref,d
 async function from(url,fn){await visit(url);await fn();}
 async function rootSuite(url,ref){
  const red=devices[0];
- // The current intact preview is NOT a multi-hotspot implementation.
- // Test the independently linked original graphics, rather than accepting any external launch.
+ // Test the actual visible artwork, not separate control links.
  for(const [i,name] of friendly.entries()){
-  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'illustrated screen '+name,article().locator('img[alt^="Dex control: Screen row:'+i+' "]').first()));
+  await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),'artwork screen '+name,article().locator('img[alt^="Dex tile: Screen row:'+i+' "]').first()));
  }
  for(const [i,name] of friendly.entries())await from(url,()=>stateClick(ref,red,expected(start,'row:'+i),name));
  for(const d of devices.slice(1))await from(url,()=>stateClick(ref,d,start,d.generation));
@@ -174,14 +186,14 @@ async function deviceSuite(ref,d){
  const root=stateURL(ref,d,start);
  for(const [i,name] of friendly.entries()){
   const list=expected(start,'row:'+i);
-  await from(root,()=>stateClick(ref,d,list,'illustrated screen '+name,article().locator('img[alt^="Dex control: Screen row:'+i+' "]').first()));
+  await from(root,()=>stateClick(ref,d,list,'artwork screen '+name,article().locator('img[alt^="Dex tile: Screen row:'+i+' "]').first()));
   for(const [j,item] of sections[i].items.entries()){
    if(scope==='smoke'&&j>0)break;
    const detail=expected(list,'row:'+j), facts=expected(detail,'right');
-   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'illustrated entry '+item.name,article().locator('img[alt^="Dex control: Screen row:'+j+' "]').first()));
-   await stateClick(ref,d,facts,'illustrated facts',article().locator('img[alt^="Dex control: Screen right "]').first());
-   await stateClick(ref,d,detail,'illustrated description',article().locator('img[alt^="Dex control: Screen right "]').first());
-   await stateClick(ref,d,expected(detail,'back'),'illustrated back',article().locator('img[alt^="Dex control: Screen back "]').first());
+   await from(stateURL(ref,d,list),()=>stateClick(ref,d,detail,'artwork entry '+item.name,article().locator('img[alt^="Dex tile: Screen row:'+j+' "]').first()));
+   await stateClick(ref,d,facts,'artwork facts',article().locator('img[alt^="Dex tile: Screen right "]').first());
+   await stateClick(ref,d,detail,'artwork description',article().locator('img[alt^="Dex tile: Screen right "]').first());
+   await stateClick(ref,d,expected(detail,'back'),'artwork back',article().locator('img[alt^="Dex tile: Screen back "]').first());
   }
  }
  for(const target of devices){
@@ -192,8 +204,8 @@ async function deviceSuite(ref,d){
  // Test every numbered hardware button from a rendered menu, not the tooltip.
  for(const [i,c] of d.controls.entries()){
   await from(root,async()=>{
-   const image=article().locator('img[alt="Dex control: '+c.label+'"]').first();
-   await stateClick(ref,d,expected(start,c.action),'illustrated hardware '+(i+2)+' '+c.label,image);
+   const image=article().locator('img[alt^="Dex tile: Hardware '+c.id+' "]').first();
+   await stateClick(ref,d,expected(start,c.action),'artwork hardware '+(i+2)+' '+c.label,image);
   });
  }
  const closed=expected(start,'toggle'),off=expected(start,'power');
@@ -208,32 +220,35 @@ async function deviceSuite(ref,d){
   return {returnSurface:'branch README',fragment:new URL(page.url()).hash};
  }));
 }
-async function strictHotspot(url,ref,d){
- const expectedURL=stateURL(ref,d,expected(start,'row:3'));
- const record={surface,engine:engineName,mobile,label:'STRICT: Ribbons on complete device artwork',startURL:url,expectedURL,status:'fail'};
+async function strictHotspot(url,ref,d,action='row:3'){
+ const target=expected(start,action),expectedURL=stateURL(ref,d,target);
+ const record={surface,engine:engineName,mobile,label:'STRICT: '+action+' on complete device artwork',startURL:url,expectedURL,status:'fail'};
  results.push(record);
  try{
-  await visit(url);
-  const image=article().locator('img[alt*="complete device view"]').first();
-  await image.scrollIntoViewIfNeeded();
-  const box=await image.boundingBox();
-  assert.ok(box);
-  const screen=d.screens.find(x=>x.role==='main');
-  const position={x:(screen.x+screen.w/2)*box.width/d.width,y:(screen.y+screen.h*4.5/7)*box.height/d.height};
-  record.position=position;
-  if(mobile)await image.tap({position});else await image.click({position});
+  await visit(url);record.geometry=await intact(d);
+  const specs=await getSpecs(d,start);
+  const main=d.screens.find(x=>x.role==='main'),hardware=d.controls.find(x=>x.action===action);
+  const point=hardware?{x:hardware.x+hardware.w/2,y:hardware.y+hardware.h/2}:{x:main.x+main.w/2,y:main.y+main.h*4.5/7};
+  const spec=specs.find(q=>q.action===action&&point.x>=q.box[0]&&point.x<q.box[0]+q.box[2]&&point.y>=q.box[1]&&point.y<q.box[1]+q.box[3]);
+  assert.ok(spec,'actual coordinate lacks expected hotspot');
+  const im=article().locator('img[alt^="Dex tile:"]').nth(spec.index);
+  await im.scrollIntoViewIfNeeded();const box=await im.boundingBox();assert.ok(box);
+  const x=box.x+(point.x-spec.box[0])/spec.box[2]*box.width,y=box.y+(point.y-spec.box[1])/spec.box[3]*box.height;
+  record.position={x,y,source:point};
+  await page.screenshot({path:out+'/strict-before-'+results.length+'.png'});
+  if(mobile)await page.touchscreen.tap(x,y);else await page.mouse.click(x,y);
   await page.waitForURL(u=>u.origin===origin&&normalize(u.href)===normalize(expectedURL),{timeout:15000});
-  record.renderedState=await verify(d,expected(start,'row:3'));
-  record.status='pass';
+  record.renderedState=await verify(d,target);record.status='pass';
  }catch(e){record.error=String(e);}
- finally{record.actualURL=page.url();record.screenshot='strict-artwork-'+results.length+'.png';await page.screenshot({path:out+'/'+record.screenshot}).catch(e=>{record.screenshotError=String(e)});await writeFile(out+'/results.json',JSON.stringify(results,null,2));}
+ finally{record.actualURL=page.url();record.screenshot='strict-artwork-'+results.length+'.png';await page.screenshot({path:out+'/'+record.screenshot}).catch(e=>{record.screenshotError=String(e)});await writeFile(out+'/strict-results.json',JSON.stringify(results,null,2));}
  return record;
 }
+
 try{
  if(process.env.DEX_STRICT_ARTWORK==='1'){
   const ref=surface==='public'?'main':branch;
   const urls=surface==='public'?[origin+'/'+owner,repo]:[repo+'/tree/'+ref,repo+'/blob/'+ref+'/README.md',stateURL(ref,devices[0],start)];
-  for(const url of urls)await strictHotspot(url,ref,devices[0]);
+  for(const url of urls)for(const action of ['row:3','section-3'])await strictHotspot(url,ref,devices[0],action);
   assert.ok(results.every(x=>x.status==='pass'),'Actual full-artwork Ribbons hotspot not certified');
  }else if(surface==='public'){
   await rootSuite(origin+'/'+owner,'main');
@@ -248,6 +263,5 @@ try{
  await writeFile(out+'/results.json',JSON.stringify(results,null,2));
 }
 assert.ok(results.length>0,'zero click coverage');
-// A separate strict coordinate test must remain red until the complete device is interactive.
-// Passing this suite certifies only the separate illustrated control alternative.
+// Both the rendered geometry and real destination are mandatory.
 console.log('PASS: '+results.length+' actual GitHub clicks; '+results.filter(r=>r.httpStatus===null).length+' without observable HTTP response; '+surface+' '+scope+' '+engineName);
