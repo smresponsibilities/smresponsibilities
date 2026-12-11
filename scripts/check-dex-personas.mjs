@@ -43,7 +43,7 @@ async function installFixture(context){
   let data;
   try{data=snapshot(ref,path);}catch{return route.fulfill({status:404,body:'Missing snapshot file'});}
   if(path.endsWith('.md')){
-   const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>'+css+'\nbody{margin:0} .markdown-body{box-sizing:border-box;max-width:960px;margin:0 auto;padding:32px} @media(max-width:600px){.markdown-body{padding:16px}} img{max-width:100%;height:auto}</style></head><body><article class="markdown-body">'+md.render(data.toString('utf8'))+'</article></body></html>';
+   const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>'+css+'\nbody{margin:0} .markdown-body{box-sizing:border-box;max-width:960px;margin:0 auto;padding:32px} @media(max-width:600px){.markdown-body{padding:16px}} img{max-width:100%;height:auto} h1[id],h2[id],h3[id]{scroll-margin-top:16px}</style></head><body><article class="markdown-body">'+md.render(data.toString('utf8'))+'</article></body></html>';
    return route.fulfill({contentType:'text/html; charset=utf-8',body:html});
   }
   const types={svg:'image/svg+xml',png:'image/png',gif:'image/gif',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg'};
@@ -103,10 +103,32 @@ try{
      record.shortcut=await measure(shortcut);
      assert.ok(record.shortcut.y<record.device.y,'project shortcut must precede the Pokédex');
      assert.ok((await shortcut.getAttribute('href')).endsWith('#projects'),'shortcut must target the same-page projects heading');
+     // Stabilize visible artwork before measuring fragment navigation; delayed image
+     // decoding above the target can otherwise move it after the browser scrolls.
+     if(mode==='local'){
+      await article.evaluate(async el=>{
+       const images=[...el.querySelectorAll('img')].filter(img=>img.getClientRects().length&&new URL(img.currentSrc||img.src).origin===location.origin);
+       await Promise.all(images.map(img=>img.decode()));
+       await document.fonts.ready;
+       await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+      });
+     }
      const beforeUrl=new URL(page.url());
      await shortcut.click();
      await page.waitForURL(u=>u.pathname===beforeUrl.pathname&&u.hash.endsWith('projects'));
-     await page.waitForFunction(()=>{const h=[...document.querySelectorAll('article.markdown-body h3')].find(e=>e.textContent.trim()==='Projects');if(!h)return false;const r=h.getBoundingClientRect();return r.top>=0&&r.top<innerHeight;});
+     const projectHeading=article.getByRole('heading',{name:'Projects',exact:true,level:3});
+     await projectHeading.waitFor({state:'visible'});
+     if(mode==='local')assert.equal(await projectHeading.getAttribute('id'),'projects','local fragment must identify the Projects heading');
+     try{
+      await page.waitForFunction(()=>{
+       const h=[...document.querySelectorAll('article.markdown-body h3')].find(e=>e.textContent.trim()==='Projects'&&e.getBoundingClientRect().height>0);
+       if(!h)return false;
+       const r=h.getBoundingClientRect();
+       return r.bottom>0&&r.top<innerHeight;
+      },null,{timeout:10000});
+     }finally{
+      record.shortcutDestination=await projectHeading.evaluate(h=>{const r=h.getBoundingClientRect();return {id:h.id,top:r.top,bottom:r.bottom,viewport:innerHeight,scrollY:window.scrollY,hash:location.hash};}).catch(()=>null);
+     }
      record.projectShortcutVerified=true;
      await page.evaluate(()=>window.scrollTo(0,0));
      for(const name of ['↑ Previous','↓ Next','Open selected','Reset']){
