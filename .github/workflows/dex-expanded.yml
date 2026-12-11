@@ -8,6 +8,8 @@ on:
       - 'scripts/prepare-dex-expanded-build.mjs'
       - 'scripts/check-dex-expanded-content.mjs'
       - '.github/workflows/dex-expanded.yml'
+      - 'scripts/verify-dex-portfolio-signal.mjs'
+      - '.github/dex-sync/portfolio.json'
 permissions:
   contents: write
 concurrency:
@@ -22,15 +24,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: feat/dex-optimized-review
       - uses: actions/checkout@v4
         with:
           repository: smresponsibilities/smresponsibilities.github.io
           ref: main
           path: .scratch/portfolio-approved
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify portfolio notification against approved source history
+        run: node scripts/verify-dex-portfolio-signal.mjs .scratch/portfolio-approved
       - name: Build expanded content in an isolated directory
         run: |
           set -euo pipefail
