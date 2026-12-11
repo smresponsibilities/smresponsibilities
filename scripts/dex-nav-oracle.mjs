@@ -50,7 +50,7 @@ async function viewbox(file){
 }
 const inside=(x,y,b)=>x>=b.x&&x<b.x+b.w&&y>=b.y&&y<b.y+b.h;
 export async function sliceSpecs(markdown,file,d,s){
- const table=markdown.match(/<div><sub><div align="center">([\s\S]*?)<\/div><\/sub><\/div>/)?.[1];
+ const table=markdown.match(/<div>(?:<sub><sub><sup>){6}<div align="center">([\s\S]*?)<\/div>(?:<\/sup><\/sub><\/sub>){6}<\/div>/)?.[1];
  if(!table){assert.ok(!s.open,'missing primary interactive artwork '+file);return [];}
  assert.ok(s.open,'closed device must use unlock artwork');
  const matches=[...table.matchAll(/<a href="([^"]+)"[^>]*><img src="([^"]+)"[^>]*>/g)];
