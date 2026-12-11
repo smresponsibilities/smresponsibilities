@@ -13,7 +13,7 @@ const page=await context.newPage(),out='.scratch/dex-nested',results=[];
 await mkdir(out,{recursive:true});
 const surface='img[alt^="Dex tile:"], img[alt*="complete device view"]';
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator(surface)}).first();
-const tile=spec=>article().locator('div > sub > div img[alt^="Dex tile:"]').nth(spec.index);
+const tile=spec=>article().locator('img[alt^="Dex tile:"]').nth(spec.index);
 const text=label=>article().getByRole('link',{name:label,exact:true}).first();
 const normalize=u=>decodeURI(new URL(u).pathname)+new URL(u).hash;
 const cache=new Map();
@@ -32,7 +32,7 @@ async function verify(dev,s){
  const result=await (await page.waitForFunction(async ({marker,open,device})=>{
   for(const a of document.querySelectorAll('article.markdown-body')){
    if(!a.innerText.includes(marker)||!a.innerText.includes(device))continue;
-   const images=open?[...a.querySelectorAll('div > sub > div img[alt^="Dex tile:"]')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
+   const images=open?[...a.querySelectorAll('img[alt^="Dex tile:"]')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
    if(!images.length||images.some(i=>!i.isConnected||!i.getBoundingClientRect().width))continue;
    const first=images.find(i=>i.title)||images[0];
    first.scrollIntoView({block:'center',inline:'nearest'});
