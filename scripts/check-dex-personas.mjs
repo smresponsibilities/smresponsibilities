@@ -72,7 +72,16 @@ const personas=[
 ];
 const evidence=[];
 const browser=await engine.launch();
-const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
+const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt^="Dex tile:"], img[alt*="complete device view"]')}).first();
+async function loadArtwork(article){
+ const tiles=article.locator('img[alt^="Dex tile:"]');
+ const sliced=await tiles.count()>0;
+ const images=sliced?tiles:article.locator('img[alt*="complete device view"]').first();
+ await images.first().waitFor({state:'visible',timeout:30000});
+ await images.evaluateAll(async ims=>{ims.forEach(i=>i.loading='eager');await Promise.all(ims.map(i=>i.decode()));if(ims.some(i=>!i.naturalWidth))throw Error('artwork image failed');});
+ const root=sliced?tiles.first().locator('xpath=ancestor::div[2]'):images;
+ return {root,images,sliced};
+}
 async function measure(el){return await el.evaluate(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth}});}
 try{
  for(const [version,ref] of [['before',baseline],['after',candidate]]){
@@ -88,11 +97,8 @@ try{
     assert.ok(response?.ok(),'HTTP '+response?.status());
     const article=readme(page);
     await article.waitFor({timeout:30000});
-    const image=article.locator('img[alt*="complete device view"]').first();
-    await image.waitFor({state:'visible',timeout:30000});
+    const artwork=await loadArtwork(article),image=artwork.root;
     await image.scrollIntoViewIfNeeded();
-    await image.evaluate(el=>el.decode());
-    assert.ok(await image.evaluate(el=>el.naturalWidth>0),'device art did not load');
     await page.evaluate(()=>window.scrollTo(0,0));
     record.readyMs=Date.now()-start;
     record.firstViewport=await page.locator('body').evaluate(()=>({height:innerHeight,width:innerWidth,scrollHeight:document.documentElement.scrollHeight}));
@@ -169,15 +175,14 @@ try{
         await probe.waitForURL(u=>u.pathname===expectedPath,{timeout:15000});
         const state=readme(probe);
         await state.waitFor({timeout:15000});
-        const art=state.locator('img[alt*="complete device view"]').first();
-        await art.scrollIntoViewIfNeeded();
-        await art.evaluate(el=>el.decode());
-        assert.ok(await art.evaluate(el=>el.naturalWidth>0));
+        const art=await loadArtwork(state);
+        await art.root.scrollIntoViewIfNeeded();
         assert.equal(new URL(probe.url()).pathname,expectedPath,'state redirected after loading');
         const expectedMd=snapshot(candidate,'dex-play/pages/'+dest).toString('utf8');
-        const expectedArt=expectedMd.match(/<p align="center">(?:<a [^>]+>)?<img src="([^"]+)"/)?.[1];
-        assert.ok(expectedArt,'missing destination artwork in committed state');
-        assert.equal(await art.getAttribute('src'),expectedArt,'wrong artwork after button click');
+        const expectedTiles=[...expectedMd.matchAll(/<img src="([^"]+)"[^>]*alt="Dex tile:/g)].map(m=>m[1]);
+        const expectedArt=expectedTiles.length?expectedTiles:[expectedMd.match(/<p align="center">(?:<a [^>]+>)?<img src="([^"]+)"/)?.[1]];
+        assert.ok(expectedArt.every(Boolean),'missing destination artwork in committed state');
+        assert.deepEqual(await art.images.evaluateAll(ims=>ims.map(i=>i.getAttribute('src'))),expectedArt,'wrong artwork after button click');
         record.rootClickProof.push({label,dest,finalUrl:probe.url(),art:expectedArt});
        }
       }finally{await probe.close();}
@@ -244,10 +249,8 @@ try{
     await next.waitFor({timeout:30000});
     assert.equal(new URL(page.url()).pathname,expected.pathname,'redirected away from intended state');
     if(goal!=='IX')assert.ok(await next.getByText(goal+' — choose an entry',{exact:true}).isVisible(),'wrong destination section '+goal);
-    const nextImage=next.locator('img[alt*="complete device view"]').first();
-    await nextImage.scrollIntoViewIfNeeded();
-    await nextImage.evaluate(el=>el.decode());
-    assert.ok(await nextImage.evaluate(el=>el.naturalWidth>0),'destination artwork did not load');
+    const nextArtwork=await loadArtwork(next);
+    await nextArtwork.root.scrollIntoViewIfNeeded();
     record.firstStateMs=Date.now()-start;
     record.finalUrl=page.url();
     await page.screenshot({path:out+'/'+version+'-'+id+'-result.png'});
