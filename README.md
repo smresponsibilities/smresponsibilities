@@ -12,7 +12,7 @@ I make everything from desktop tools and browser extensions to mobile apps, webs
 
 <a name="sms-dex"></a>
 
-### SM'S DEX
+### SM'S DEX (Interactive)
 
 <!-- DEX-GALLERY:START -->
 **Switch device:**  
