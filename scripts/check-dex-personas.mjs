@@ -51,7 +51,22 @@ try{
     record.guideInitiallyOpen=await guide.evaluate(e=>e.closest('details')?.open);
     assert.equal(record.guideInitiallyOpen,false);
     if(version==='after'){
-     assert.ok(record.professionalProjects.y<record.device.y,'professional projects below artwork');
+     assert.ok(record.professionalProjects.y>record.device.y,'Pokédex must precede the full projects section');
+     const shortcut=article.getByRole('link',{name:'See my projects',exact:true});
+     record.shortcut=await measure(shortcut);
+     assert.ok(record.shortcut.y<record.device.y,'project shortcut must precede the Pokédex');
+     assert.ok((await shortcut.getAttribute('href')).endsWith('#projects'),'shortcut must target the same-page projects heading');
+     const beforeUrl=new URL(page.url());
+     await shortcut.click();
+     await page.waitForURL(u=>u.pathname===beforeUrl.pathname&&u.hash.endsWith('projects'));
+     await page.waitForFunction(()=>{const h=[...document.querySelectorAll('article.markdown-body h3')].find(e=>e.textContent.trim()==='Projects');if(!h)return false;const r=h.getBoundingClientRect();return r.top>=0&&r.top<innerHeight;});
+     record.projectShortcutVerified=true;
+     await page.evaluate(()=>window.scrollTo(0,0));
+     for(const name of ['↑ Previous','↓ Next','Open selected','Reset']){
+      const button=article.getByRole('link',{name,exact:true}).first();
+      assert.ok(await button.isVisible(),'missing visible quick action '+name);
+      assert.ok(await button.getAttribute('title'),'missing action hint '+name);
+     }
      assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
      const motion=article.getByText('See all ten original devices in motion (animated preview)',{exact:true});
      assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion should be opt-in');

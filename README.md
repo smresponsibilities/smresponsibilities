@@ -6,25 +6,24 @@ Former Morgan Stanley Technology Apprentice · CIAM warehouse processing 5M+ eve
 
 Python · Java · Kotlin · JavaScript
 
-### Projects
-
-- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Android call reminders · 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
-- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT · HackIndia Regional 3rd place.
-- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Multiplayer quiz backend · Socket.IO. [Source](https://github.com/smresponsibilities/QuizDeck)
-- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · CSV import/export · ClickHouse. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
+**[See my projects](#projects)**
 
 ### SM'S DEX
 
-Explore my work through an original Pokédex design. Start with **Projects** in the device menu; no Pokémon knowledge needed. The controls navigate between GitHub pages.
+An interactive portfolio inspired by the original Pokédex devices.
 
 <!-- DEX-GALLERY:START -->
 **Kanto · Red / Blue** · Main menu
 
-**Start here: [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.")** · [About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
+Tap the device to open the highlighted entry, or choose a section:
 
-<p align="center"><a href="dex-play/pages/red/l-1-0-0-on-open.md" title="Explore projects: Open this portfolio section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
+[About me](dex-play/pages/red/l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](dex-play/pages/red/l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](dex-play/pages/red/l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](dex-play/pages/red/l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](dex-play/pages/red/l-4-0-0-on-open.md "Open this portfolio section.")
 
-[Close / lock](dex-play/pages/red/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+<p align="center"><a href="dex-play/pages/red/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
+
+**Try the controls:** [↑ Previous](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+For individual hardware buttons, expand the button guide below.
 
 <details>
 <summary>Switch device — all ten original designs</summary>
@@ -35,6 +34,10 @@ Explore my work through an original Pokédex design. Start with **Projects** in 
 
 <details>
 <summary><strong>How to use this device — annotated controls</strong></summary>
+
+**Device buttons:** [Close / lock](dex-play/pages/red/m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](dex-play/pages/red/m-0-0-0-off-open.md "Turn the screen off; keep the current selection.")
+
+Match the numbered buttons to the named links below. Hover over links for hints; no hover needed on mobile. Each action opens a GitHub state page.
 
 <img src="dex-play/art/c12e6e6ab16b62336f3c72c9.svg" width="100%" alt="Numbered diagram of Kanto Pokédex: 1 is the screen; 2 is Back one level; 3 is Main menu; 4 is Open selected entry; 5 is Change detail page; 6 is Previous item; 7 is Previous page; 8 is Next page; 9 is Next item; 10 is Profile; 11 is Moves; 12 is Encounters; 13 is Ribbons; 14 is Dex; 15 is Main menu; 16 is Previous item; 17 is Next item; 18 is Open selected entry; 19 is Back one level; 20 is Previous page, white key; 21 is Next page, white key; 22 is Previous item, black key; 23 is Next item, black key; 24 is Power on or off">
 
@@ -100,6 +103,13 @@ Explore the portfolio with the named links above, or expand the annotated contro
 ![Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=6)
 
 Also working with PySpark, Snowflake, SQL, Jetpack Compose, and Jenkins.
+
+### Projects
+
+- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Android call reminders · 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
+- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT · HackIndia Regional 3rd place.
+- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Multiplayer quiz backend · Socket.IO. [Source](https://github.com/smresponsibilities/QuizDeck)
+- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · CSV import/export · ClickHouse. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
 
 ### Open source & beyond
 

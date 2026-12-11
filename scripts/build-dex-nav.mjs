@@ -162,8 +162,8 @@ function devicePage(d,s,root,rows,original,guide){
   const main=d.screens.find(v=>v.role==='main');
   const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
-  const primaryAction=root?'row:1':!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
-  const primaryLabel=root?'Explore projects':!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
+  const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
+  const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
   const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s))+'">'+wholeImage+'</a>';
   for(const row of rows){
     const images=[];
@@ -193,16 +193,16 @@ function devicePage(d,s,root,rows,original,guide){
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
-    ...(root&&screenLinks?['**Start here: '+link('Projects','row:1')+'** · '+[0,2,3,4].map(i=>link(friendly[i],'row:'+i)).join(' · '),'']:[]),
+    ...(root&&screenLinks?['Tap the device to open the highlighted entry, or choose a section:','',screenLinks,'']:[]),
     '<p align="center">'+primaryImage+'</p>','',
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
-    [link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),link('Reset','reset')].join(' · '),'',
+    ...(root?['**Try the controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'','For individual hardware buttons, expand the button guide below.','']:[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),link('Reset','reset')].join(' · '),'']),
     ...(root?['<details>','<summary>Switch device — all ten original designs</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
-    '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',guideImage,'',...guideRows,'',
+    '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Match the numbered buttons to the named links below. Hover over links for hints; no hover needed on mobile. Each action opens a GitHub state page.','']:[]),guideImage,'',...guideRows,'',
     '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
     'Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.','',
     ...(s.open&&s.power?['**Directional controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑ Previous item',down:'↓ Next item',left:'← Previous section / page',right:'→ Next section / page',confirm:'Open selected',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
