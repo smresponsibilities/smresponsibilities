@@ -228,7 +228,7 @@ async function devicePage(d,s,root,rows,original,guide){
     for(const box of row){
       const z=box.z;let action=null,label='';
       if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);action=v.action;label=v.label;}
-      else if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}
+      else if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=controlName(d,z);}
       const path=raster.tiles.get(boxKey(box));assert.ok(path,'missing master crop '+d.id+' '+boxKey(box));
       const tip=action?label+': '+explain(action,s):'';
       const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*97).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
@@ -250,7 +250,7 @@ async function devicePage(d,s,root,rows,original,guide){
     ...(s.mode==='list'?[link('Back to menu','back')]:[]),
     ...(s.mode!=='menu'?[link('Main menu','menu')]:[])
   ].join(' · '):'';
-  const position=!s.open?'Closed':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
+  const position=!s.open?'Locked':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region+' · '+d.games)+' Pokédex, open reference view: 1 is the interactive main display'+d.controls.map((c,i)=>'; '+(i+2)+' is '+esc(controlName(d,c))).join('')+'">';
   const guideRows=['| # | Physical location | What it does in this state |','| --- | --- | --- |','| 1 | Main display (outlined) | '+screenDescription(s)+' |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')];
@@ -267,9 +267,9 @@ async function devicePage(d,s,root,rows,original,guide){
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
     ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
     ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
-    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Text controls:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). Numbers identify physical locations, not a sequence of presses.', '',guideImage,'',guideNote+secondaryNote,'',...guideRows,'',
-    '**Lock / unlock:** Use the text link or tap the locked artwork. On designs without a hinged or sliding shell, this is a portfolio view lock, not a physical lid. **Power:** '+(d.controls.some(c=>c.action==='power')?'Use the mapped hardware switch or text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
-    'Each press opens a new GitHub page.','',
+    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Text controls:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the guide below to locate mapped hardware.','']:[]),'Open reference diagram (not a live view). Numbers identify physical locations, not a sequence of presses.', '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
+    '**Lock / unlock:** Use the text link or tap the locked artwork. This is a portfolio view lock on designs without a hinged or sliding shell. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
+    'Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.','',
     ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
   ].join('\n');

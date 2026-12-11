@@ -24,6 +24,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node scripts/check-dex-state-graph.mjs
       - run: node scripts/check-dex-button-guide.mjs
+      - run: node scripts/capture-dex-button-guides.mjs
       - run: node scripts/build-dex-nav.mjs --check
       - uses: actions/upload-artifact@v4
         if: always()
@@ -31,5 +32,5 @@ jobs:
           name: original-dex-state-graph
           path: |
             .scratch/dex-graph/results.json
-            .scratch/dex-guide/report.json
+            .scratch/dex-guide
           include-hidden-files: true

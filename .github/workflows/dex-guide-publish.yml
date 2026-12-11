@@ -6,6 +6,7 @@ on:
       - 'scripts/dex-button-guide.mjs'
       - 'scripts/build-dex-nav.mjs'
       - 'scripts/check-dex-button-guide.mjs'
+      - 'scripts/capture-dex-button-guides.mjs'
       - '.github/workflows/dex-guide-publish.yml'
   workflow_dispatch:
 permissions:
@@ -32,6 +33,7 @@ jobs:
           node scripts/build-dex-nav.mjs
           node scripts/check-dex-state-graph.mjs
           node scripts/check-dex-button-guide.mjs
+          node scripts/capture-dex-button-guides.mjs
       - name: Assert primary artwork and slicing geometry are unchanged
         run: |
           git diff --exit-code -- dex-assets dex-motion.gif dex-preview.png dex-preview.svg profile-assets tech-assets dex-play/raster dex-play/tiles
