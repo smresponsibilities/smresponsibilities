@@ -39,7 +39,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md dex-play
           if ! git diff --cached --quiet; then
-            git commit -m "Regenerate every Dex state with GitHub-only illustrated controls"
+            git commit -m "Regenerate every Dex state with seamless native slice markup"
             git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
           fi
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -48,7 +48,7 @@ jobs:
     needs: regenerate
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 6
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
@@ -63,7 +63,8 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright
       - run: npx playwright install --with-deps ${{ matrix.engine }}
-      - run: node scripts/check-dex-public-profile.mjs
+      - name: Verify generated candidate navigation
+        run: node scripts/check-dex-public-profile.mjs
         env:
           DEX_BRANCH: fix/profile-spacing-project-logos
           DEX_ENGINE: ${{ matrix.engine }}
