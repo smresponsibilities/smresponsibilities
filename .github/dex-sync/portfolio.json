@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "repository": "smresponsibilities/smresponsibilities.github.io",
+  "ref": "refs/heads/main",
+  "sourceCommit": "248b0b9de564a66d7ed6fa3e69f4da30ede0e80f",
+  "rosterCount": 11,
+  "hashes": {
+    "src/data/roster.json": "760fd66df9528ad7260a11ee9ebb3780299c5e7ac8702d5c072e266e01f2248c",
+    "src/data/me.json": "2d328f6c0c3406be1f155cf1e21531970bbea54c3b3553f29b0e3987d09d02f3",
+    "src/data/dsa-stats.json": "1c253f2af43f485b2db6d7fd4fce1f635418bd3e5b384e15c249054bbbedab1a",
+    "src/pages/projects/index.astro": "1645f7e9572dedd458c8a53cd4f39ddd28f76261c8b464718be9cbf1134ed821"
+  },
+  "fingerprint": "c2e71f1b6d890407019bece473ed5ec1e613ef566b9732f9ce2de94beaa6a93e",
+  "roster": [
+    {
+      "dexNo": 1,
+      "github": "riyasainii448",
+      "name": "riyasainii448",
+      "species": "Amazing Pokemon",
+      "types": [
+        "fairy",
+        "water"
+      ],
+      "status": "UNCAUGHT",
+      "company": null,
+      "entry": "i code and i try to add whimsy to it, trying to turn my ideas into things that work.",
+      "fact": "i love cheese, chocolates and the color pink.",
+      "shiny": false,
+      "issue": 4
+    },
+    {
+      "dexNo": 2,
+      "github": "nitishmehan",
+      "name": "nitishmehan",
+      "species": "Dev Pokemon 😀",
+      "types": [
+        "steel",
+        "dragon"
+      ],
+      "status": "CAUGHT",
+      "company": "Playsimple",
+      "entry": "Builds weird tools. Keeps every system under stress on edge.",
+      "fact": "—",
+      "shiny": false,
+      "issue": 18
+    },
+    {
+      "dexNo": 3,
+      "github": "shivambajpai04",
+      "name": "shivambajpai04",
+      "species": "The GOD pokemon",
+      "types": [
+        "dragon",
+        "psychic"
+      ],
+      "status": "CAUGHT",
+      "company": "ClickPost",
+      "entry": "Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.",
+      "fact": "???????????????",
+      "shiny": false,
+      "issue": 20
+    },
+    {
+      "dexNo": 4,
+      "github": "anmol0127",
+      "name": "anmol0127",
+      "species": "Pessimist Pokemon",
+      "types": [
+        "psychic",
+        "dark"
+      ],
+      "status": "Caught",
+      "company": "WWT",
+      "entry": "It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.",
+      "fact": "It doesn't need an enemy to hurt itself. Its mind has memorized exactly where every old wound is.",
+      "shiny": true,
+      "issue": 26
+    },
+    {
+      "dexNo": 5,
+      "github": "sanya0312",
+      "name": "sanya0312",
+      "species": "Entertainer Pokemon",
+      "types": [
+        "psychic",
+        "water"
+      ],
+      "status": "CAUGHT",
+      "company": "Google",
+      "entry": "Entertains everyone keeping the energy high. Can be dangerous when hungry.",
+      "fact": "Mitochondria is the powerhouse of the cell.",
+      "shiny": false,
+      "issue": 28
+    },
+    {
+      "dexNo": 6,
+      "github": "AbhinavGupta-012",
+      "name": "AbhinavGupta-012",
+      "species": "Inventor Pokemon",
+      "types": [
+        "flying",
+        "psychic"
+      ],
+      "status": "CAUGHT",
+      "company": "Morgan Stanley",
+      "entry": "Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days",
+      "fact": "Mitochondria is the powerhouse of the cell.",
+      "shiny": false,
+      "issue": 32
+    },
+    {
+      "dexNo": 7,
+      "github": "pulkitgxrg",
+      "name": "pulkitgxrg",
+      "species": "Stackrunner Pokemon",
+      "types": [
+        "steel",
+        "fire"
+      ],
+      "status": "CAUGHT",
+      "company": "Bajaj Finserv Health",
+      "entry": "Stackrunner is a software developer who loves building products end to end.",
+      "fact": "Likes weekends!",
+      "shiny": false,
+      "issue": 36
+    },
+    {
+      "dexNo": 8,
+      "github": "mrjd-byte",
+      "name": "mrjd-byte",
+      "species": "Chill Pokemon",
+      "types": [
+        "psychic"
+      ],
+      "status": "UNCAUGHT",
+      "company": null,
+      "entry": "Whatever catches the imagination eventually becomes the next project.",
+      "fact": "I Look normal but I like Black Tea more than Black Coffeee.",
+      "shiny": false,
+      "issue": 34
+    },
+    {
+      "dexNo": 9,
+      "github": "Tharukesh288",
+      "name": "Tharukesh288",
+      "species": "Backend pokèmon",
+      "types": [
+        "electric",
+        "bug"
+      ],
+      "status": "RELEASED",
+      "company": null,
+      "entry": "Build break learn repeat",
+      "fact": null,
+      "shiny": false,
+      "issue": 42
+    },
+    {
+      "dexNo": 10,
+      "github": "Mohit-jpg-dot",
+      "name": "Mohit-jpg-dot",
+      "species": "Human",
+      "types": [
+        "psychic",
+        "water"
+      ],
+      "status": "UNCAUGHT",
+      "company": null,
+      "entry": "\"I don't need Stress ,it needs me!!!\" \"I love making weird sites\"",
+      "fact": "Always with u for eating icecream",
+      "shiny": true,
+      "issue": 46
+    },
+    {
+      "dexNo": 11,
+      "github": "sanshayp",
+      "name": "sanshayp",
+      "species": "Rare",
+      "types": [
+        "ice",
+        "fire"
+      ],
+      "status": "UNCAUGHT",
+      "company": null,
+      "entry": "Do weird stuff, try to build, learning, coding, smart atleast hope to be",
+      "fact": "Nerd and watch unhealthy amount of way to much movies",
+      "shiny": false,
+      "issue": 124
+    }
+  ]
+}
