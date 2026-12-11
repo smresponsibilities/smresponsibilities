@@ -54,11 +54,34 @@ const results=[];
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
 const link=label=>article().getByRole('link',{name:label,exact:true}).first();
 const guide=async()=>{const summary=article().getByText('Button guide',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
-const slices=async()=>{await guide();const summary=article().getByText('Direct artwork buttons (experimental)',{exact:true}).first();if(!await summary.evaluate(e=>e.closest('details').open))await summary.click();};
 async function visit(url){
  const r=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});
  assert.ok(r&&(r.ok()||r.status()===304),'start HTTP '+r?.status()+' '+url);
  await article().waitFor({timeout:30000});
+}
+async function intact(d,open=true){
+ const result=await (await page.waitForFunction(async ({region,games,width,height,open})=>{
+  for(const a of document.querySelectorAll('article.markdown-body')){
+   const imgs=[...a.querySelectorAll('img[alt*="complete device view"]')].filter(i=>i.isConnected&&i.getBoundingClientRect().width>0);
+   const img=imgs.find(i=>i.alt.includes(region+' '+games));
+   if(!img)continue;
+   img.scrollIntoView({block:'center',inline:'nearest'});
+   try{await img.decode()}catch{continue}
+   if(!img.isConnected||!img.naturalWidth)continue;
+   const r=img.getBoundingClientRect(),parent=img.closest('p'),pr=parent?.getBoundingClientRect(),outer=a.getBoundingClientRect();
+   return {images:imgs.length,slices:a.querySelectorAll('table img[title][alt]').length,table:!!img.closest('table'),width:r.width,height:r.height,naturalWidth:img.naturalWidth,naturalHeight:img.naturalHeight,parentWidth:pr?.width??0,articleWidth:outer.width,viewport:innerWidth,left:r.left,right:r.right,src:img.getAttribute('src')};
+  }
+  return false;
+ },{region:d.region,games:d.games,width:d.width,height:d.height,open},{timeout:30000})).jsonValue();
+ assert.equal(result.images,1,'exactly one primary device image required');
+ assert.equal(result.slices,0,'sliced device regression');
+ assert.equal(result.table,false,'device artwork inside bordered table');
+ assert.ok(result.width>0&&result.height>0,'empty artwork');
+ assert.ok(Math.abs(result.width/result.height-result.naturalWidth/result.naturalHeight)<.025,'distorted artwork');
+ assert.ok(Math.abs(result.naturalWidth/result.naturalHeight-d.width/d.height)<.025,'incorrect artwork aspect ratio');
+ assert.ok(result.left>=-2&&result.right<=result.viewport+2,'artwork exceeds viewport');
+ assert.ok(result.width>=Math.min(result.parentWidth,result.articleWidth)*.85,'artwork unexpectedly narrow');
+ return result;
 }
 async function verify(d,s){
  const a=article();
@@ -83,7 +106,8 @@ async function verify(d,s){
   }
   return false;
  },{region:d.region,games:d.games},{timeout:30000})).jsonValue();
- return {key:stateKey(s),device:d.id,art:art.src,excerpt:art.excerpt};
+ const geometry=await intact(d,s.open);
+ return {key:stateKey(s),device:d.id,art:art.src,excerpt:art.excerpt,geometry};
 }
 async function click(label,locator,target,check){
  const record={surface,engine:engineName,mobile,label,startURL:page.url(),expectedURL:target,status:'fail'};
@@ -127,7 +151,13 @@ async function rootSuite(url,ref){
   await from(url,()=>stateClick(ref,red,expected(start,a),label));
  for(const [label,a] of [['Close / lock','toggle'],['Power off','power']])
   await from(url,async()=>{await guide();await stateClick(ref,red,expected(start,a),label);});
- await from(url,async()=>{const image=article().locator('img[alt*="complete device view"]').first();await image.evaluate(e=>e.decode());assert.equal(await article().locator('table img[title][alt]').count(),0,'sliced art regression');const box=await image.boundingBox();assert.ok(box.width>0&&box.height>0);});
+ await from(url,async()=>{
+  const record={surface,engine:engineName,mobile,label:'README intact artwork geometry',startURL:url,status:'fail'};
+  results.push(record);
+  try{record.geometry=await intact(red);record.status='pass';}
+  catch(e){record.error=String(e);throw e;}
+  finally{record.actualURL=page.url();record.screenshot='root-geometry-'+results.length+'.png';await page.screenshot({path:out+'/'+record.screenshot});await writeFile(out+'/results.json',JSON.stringify(results,null,2));}
+ });
  await from(url,async()=>click('See my projects',link('See my projects'),url+'#projects',async()=>{
   const h=article().getByRole('heading',{name:'Projects',exact:true,level:3});
   await h.waitFor();

@@ -31,3 +31,7 @@ Nested browser jobs cover each of the 25 entries in each generation via the actu
 
 ## Mobile visual regression — user screenshot
 The sliced primary image has unacceptable white horizontal gaps on iPhone GitHub rendering. Restore one intact image in each open state, remove sliced markup, and remove the misleading whole-image confirm action. Section, entry and hardware control links remain branch-relative. GitHub Markdown cannot reliably support CSS-positioned hotspots. The existing interactive portfolio is linked above the gallery. No claim of direct art hotspot support in GitHub Markdown. Pending live visual confirmation.
+
+## Mobile sliced artwork regression
+
+The iPhone screenshot showed horizontal white gaps and a table border. GitHub Markdown sanitizes inline styles and does not offer control over line-box spacing; SVG-as-image disables embedded link activation. References: https://github.com/github/markup and https://developer.mozilla.org/en-US/docs/Web/SVG/Guides/Linking. The candidate now displays one intact SVG per state, with native GitHub links for navigation and a clearly identified link to the existing interactive portfolio. The exact-art standalone hotspot player is built/tested in a separate workflow artifact; it is not claimed to be deployed at the portfolio URL. Live GitHub browser checks now enforce a single visible primary image, no sliced-image table, preserved aspect ratio, and viewport bounds, with root and nested screenshots. Native in-image hotspots are deliberately not claimed on GitHub; physical iOS Safari remains unverified.

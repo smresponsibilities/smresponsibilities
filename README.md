@@ -12,6 +12,8 @@ I make everything from desktop tools and browser extensions to mobile apps, webs
 
 [Play the interactive Pokédex on my portfolio](https://shivammahajan.com/)
 
+On GitHub, the device is an intact preview. Use the linked sections and buttons below; the portfolio version supports direct taps on the artwork.
+
 <!-- DEX-GALLERY:START -->
 **Switch device:**  
 **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
