@@ -1,0 +1,84 @@
+import { chromium, firefox, webkit } from 'playwright';
+import { mkdir, writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const engineName=process.env.DEX_ENGINE||'chromium';
+const engine={chromium,firefox,webkit}[engineName];
+assert.ok(engine,'unknown browser');
+const baseline='720130b94560d07c4b6acc3963aca2d02ce1e552';
+const candidate=process.env.DEX_REF;
+assert.ok(candidate,'immutable candidate ref required');
+const repo='https://github.com/smresponsibilities/smresponsibilities/blob/';
+const out='.scratch/dex-personas/'+engineName;
+await mkdir(out,{recursive:true});
+const personas=[
+ ['technical-recruiter','Projects',1024,15],
+ ['hiring-manager','Work experience',1280,60],
+ ['nontechnical-hr','About me',1024,15],
+ ['senior-engineer','Projects',1280,60],
+ ['pokemon-fan','IX',1024,60],
+ ['casual-visitor','Projects',1024,30],
+ ['impatient-mobile','Projects',390,10],
+ ['accessibility','Projects',1024,60],
+ ['new-github-user','About me',1024,30],
+ ['collaborator','Developer Dex',1024,60]
+];
+const evidence=[];
+const browser=await engine.launch();
+const readme=page=>page.locator('article.markdown-body:visible').filter({has:page.locator('img[alt*="complete device view"]')}).first();
+async function measure(el){return await el.evaluate(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height,inViewport:r.top>=0&&r.bottom<=innerHeight&&r.left>=0&&r.right<=innerWidth}});}
+try{
+ for(const [version,ref] of [['before',baseline],['after',candidate]]){
+  for(const [id,goal,width,budget] of personas){
+   const context=await browser.newContext({viewport:{width,height:width<500?844:900},hasTouch:width<500,reducedMotion:id==='accessibility'?'reduce':'no-preference'});
+   const page=await context.newPage();
+   const record={version,ref,id,goal,width,budgetSeconds:budget,clicks:0};
+   const start=Date.now();
+   try{
+    const response=await page.goto(repo+ref+'/README.md',{waitUntil:'domcontentloaded',timeout:60000});
+    assert.ok(response?.ok(),'HTTP '+response?.status());
+    const article=readme(page);
+    await article.waitFor({timeout:30000});
+    const image=article.locator('img[alt*="complete device view"]').first();
+    await image.waitFor({state:'visible',timeout:30000});
+    record.readyMs=Date.now()-start;
+    record.firstViewport=await page.locator('body').evaluate(()=>({height:innerHeight,width:innerWidth,scrollHeight:document.documentElement.scrollHeight}));
+    record.device=await measure(image);
+    const projectHeading=article.getByRole('heading',{name:'Projects',exact:true}).first();
+    record.professionalProjects=await measure(projectHeading);
+    const generation=article.getByRole('link',{name:'IX',exact:true}).first();
+    const guide=article.getByText('How to use this device — annotated controls',{exact:true}).first();
+    record.generationInitiallyVisible=await generation.isVisible();
+    record.guideInitiallyOpen=await guide.evaluate(e=>e.closest('details')?.open);
+    assert.equal(record.guideInitiallyOpen,false);
+    if(version==='after'){
+     assert.ok(record.professionalProjects.y<record.device.y,'professional projects below artwork');
+     assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
+     const motion=article.getByText('See all ten original devices in motion (animated preview)',{exact:true});
+     assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion should be opt-in');
+    }
+    await page.screenshot({path:out+'/'+version+'-'+id+'-initial.png'});
+    const target=article.getByRole('link',{name:goal,exact:true}).first();
+    if(goal==='IX'&&!(await target.isVisible())){
+     await article.getByText('Switch device — all ten original designs',{exact:true}).click();record.clicks++;
+    }
+    record.target=await measure(target);
+    const href=await target.getAttribute('href');assert.ok(href);
+    const expected=new URL(href,page.url());
+    assert.ok(expected.href.startsWith(repo+ref+'/dex-play/pages/'),'non-GitHub state target '+expected.href);
+    if(id==='accessibility'){await target.focus();await page.keyboard.press('Enter');}
+    else await target.click();
+    record.clicks++;
+    await page.waitForURL(u=>u.pathname===expected.pathname,{timeout:30000});
+    const next=readme(page);
+    await next.waitFor({timeout:30000});
+    record.firstStateMs=Date.now()-start;
+    record.finalUrl=page.url();
+    await page.screenshot({path:out+'/'+version+'-'+id+'-result.png'});
+    record.status='pass';
+   }catch(error){record.status='fail';record.error=String(error);record.finalUrl=page.url();await page.screenshot({path:out+'/'+version+'-'+id+'-failure.png',fullPage:true}).catch(()=>{});}
+   finally{evidence.push(record);await writeFile(out+'/results.json',JSON.stringify(evidence,null,2));await context.close();}
+  }
+ }
+}finally{await browser.close();}
+assert.equal(evidence.filter(x=>x.status!=='pass').length,0,JSON.stringify(evidence.filter(x=>x.status!=='pass')));
+console.log('PASS: 20 fresh browser contexts; machine timings are not human usability timings');
