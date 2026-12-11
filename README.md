@@ -94,9 +94,9 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 
 ### Tech stack
 
-![Rust, Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=rust,python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=7)
+![Python, Java, Kotlin, Rust, C, C++, JavaScript, TypeScript, React, Next.js, Node.js, Spring, Flask, Django, Kafka, PostgreSQL, MySQL, MongoDB, Firebase, AWS, Azure, GCP, Docker, Git, GitHub Actions, Jenkins, Linux, Android Studio, Gradle, HTML, CSS, Tailwind CSS, Solidity, scikit-learn, TensorFlow](https://skillicons.dev/icons?i=py,java,kotlin,rust,c,cpp,js,ts,react,nextjs,nodejs,spring,flask,django,kafka,postgres,mysql,mongodb,firebase,aws,azure,gcp,docker,git,githubactions,jenkins,linux,androidstudio,gradle,html,css,tailwind,solidity,sklearn,tensorflow&perline=7)
 
-Also: PySpark, Snowflake, SQL, Jetpack Compose and Jenkins.
+<img src="tech-assets/snowflake.svg" width="40" height="40" align="middle" alt="Snowflake"> **Snowflake** · PySpark / Apache Spark · SQL · Jetpack Compose · Pandas · NumPy
 
 ### Open source
 
