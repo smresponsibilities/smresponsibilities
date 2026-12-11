@@ -2,7 +2,7 @@ name: Regenerate interactive Dex pages
 on:
   push:
     branches: [fix/profile-spacing-project-logos]
-    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', 'scripts/check-dex-nested-clicks.mjs', '.github/workflows/dex-interactive-regenerate.yml']
+    paths: ['scripts/build-dex-nav.mjs', 'scripts/dex-nav-oracle.mjs', 'scripts/check-dex-state-graph.mjs', 'scripts/check-dex-nested-clicks.mjs', 'scripts/check-dex-public-profile.mjs', 'scripts/check-dex-native-pixels.mjs', 'scripts/check-dex-personas.mjs', 'dex-assets/**', '.github/workflows/dex-interactive-regenerate.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -46,11 +46,43 @@ jobs:
           fi
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
-  live-after-regeneration:
+  native-root:
     needs: regenerate
     strategy:
       fail-fast: false
-      max-parallel: 6
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.regenerate.outputs.head }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Actual GitHub screenshot parity and all Kanto hit targets
+        run: node scripts/check-dex-native-pixels.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_NATIVE_SCOPE: root
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-root-pixels-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-native-pixels
+          include-hidden-files: true
+
+  native-full:
+    needs: [regenerate, native-root]
+    strategy:
+      fail-fast: false
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
@@ -65,39 +97,7 @@ jobs:
           node-version: '22'
       - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
       - run: npx playwright install --with-deps ${{ matrix.engine }}
-      - name: Actual GitHub pixel and all-hit-target root acceptance
-        run: node scripts/check-dex-native-pixels.mjs
-        env:
-          DEX_BRANCH: fix/profile-spacing-project-logos
-          DEX_ENGINE: ${{ matrix.engine }}
-          DEX_VIEWPORT: ${{ matrix.viewport }}
-          DEX_SURFACE: candidate
-          DEX_NATIVE_SCOPE: root
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: native-root-pixels-${{ matrix.engine }}-${{ matrix.viewport }}
-          path: .scratch/dex-native-pixels
-          include-hidden-files: true
-      - name: Verify generated candidate navigation
-        run: node scripts/check-dex-public-profile.mjs
-        env:
-          DEX_BRANCH: fix/profile-spacing-project-logos
-          DEX_ENGINE: ${{ matrix.engine }}
-          DEX_VIEWPORT: ${{ matrix.viewport }}
-          DEX_SURFACE: candidate
-          DEX_LIVE_SCOPE: full
-      - name: Strict full-device hotspot certification
-        if: always()
-        run: node scripts/check-dex-public-profile.mjs
-        env:
-          DEX_BRANCH: fix/profile-spacing-project-logos
-          DEX_ENGINE: ${{ matrix.engine }}
-          DEX_VIEWPORT: ${{ matrix.viewport }}
-          DEX_SURFACE: candidate
-          DEX_STRICT_ARTWORK: '1'
-      - name: Full native artwork and physical-control matrix
-        if: success()
+      - name: All ten devices, dark and light, every physical control and responsive size
         run: node scripts/check-dex-native-pixels.mjs
         env:
           DEX_BRANCH: fix/profile-spacing-project-logos
@@ -111,9 +111,81 @@ jobs:
           name: native-full-pixels-${{ matrix.engine }}-${{ matrix.viewport }}
           path: .scratch/dex-native-pixels
           include-hidden-files: true
+
+  live-after-regeneration:
+    needs: regenerate
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+        viewport: [desktop, mobile]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.regenerate.outputs.head }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - name: Full-device Ribbons actual physical-coordinate regression
+        run: node scripts/check-dex-public-profile.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_STRICT_ARTWORK: '1'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dex-native-${{ matrix.engine }}-${{ matrix.viewport }}
+          name: native-strict-${{ matrix.engine }}-${{ matrix.viewport }}
           path: .scratch/dex-profile-live
+          include-hidden-files: true
+      - name: Every section and entry on every device
+        if: always()
+        run: node scripts/check-dex-public-profile.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_LIVE_SCOPE: full
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-navigation-${{ matrix.engine }}-${{ matrix.viewport }}
+          path: .scratch/dex-profile-live
+          include-hidden-files: true
+
+  profile-personas:
+    needs: regenerate
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.regenerate.outputs.head }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright markdown-it@15.0.3 github-markdown-css@5.8.1
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-personas.mjs
+        env:
+          DEX_REF: ${{ needs.regenerate.outputs.head }}
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_PERSONA_MODE: local
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-persona-${{ matrix.engine }}
+          path: .scratch/dex-personas
           include-hidden-files: true
