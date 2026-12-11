@@ -24,24 +24,24 @@ This device is closed. Tap the artwork or [Open / unlock](../../pages/red/l-0-1-
 | 3 | Main menu | Return to the five-section main menu. |
 | 4 | Open selected entry | Open the selected section or entry. |
 | 5 | Change detail page | Switch between the description and facts pages; otherwise select the next section. |
-| 6 | Previous item | Select the previous item, wrapping to the last at the top. |
+| 6 | Previous item | Select the previous item; wrap from the first to the last. |
 | 7 | Previous page | Previous section in menus; switch detail pages inside an entry. |
 | 8 | Next page | Next section in menus; switch detail pages inside an entry. |
-| 9 | Next item | Select the next item, wrapping to the first at the bottom. |
+| 9 | Next item | Select the next item; wrap from the last to the first. |
 | 10 | Profile | Open Profile: biography and numbers. |
 | 11 | Moves | Open Moves: software projects. |
 | 12 | Encounters | Open Encounters: work experience. |
 | 13 | Ribbons | Open Ribbons: achievements. |
 | 14 | Dex | Open Dex: developer entries. |
 | 15 | Main menu | Return to the five-section main menu. |
-| 16 | Previous item | Select the previous item, wrapping to the last at the top. |
-| 17 | Next item | Select the next item, wrapping to the first at the bottom. |
+| 16 | Previous item | Select the previous item; wrap from the first to the last. |
+| 17 | Next item | Select the next item; wrap from the last to the first. |
 | 18 | Open selected entry | Open the selected section or entry. |
 | 19 | Back one level | Return from an entry to its list, or from a list to the main menu. |
 | 20 | Previous page, white key | Previous section in menus; switch detail pages inside an entry. |
 | 21 | Next page, white key | Next section in menus; switch detail pages inside an entry. |
-| 22 | Previous item, black key | Select the previous item, wrapping to the last at the top. |
-| 23 | Next item, black key | Select the next item, wrapping to the first at the bottom. |
+| 22 | Previous item, black key | Select the previous item; wrap from the first to the last. |
+| 23 | Next item, black key | Select the next item; wrap from the last to the first. |
 | 24 | Power on or off | Turn the screen on or off without losing the selected entry. |
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.

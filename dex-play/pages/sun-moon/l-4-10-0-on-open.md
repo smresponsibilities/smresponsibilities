@@ -25,7 +25,7 @@
 
 [Back to menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the five-section main menu.")
 
-**Controls:** [↑ Previous](../../pages/sun-moon/l-4-9-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](../../pages/sun-moon/l-4-11-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](../../pages/sun-moon/d-4-10-0-on-open.md "Open the selected entry.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+**Controls:** [↑ Previous](../../pages/sun-moon/l-4-9-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next](../../pages/sun-moon/l-4-11-0-on-open.md "Select the next item; wrap from the last to the first.") · [Open selected](../../pages/sun-moon/d-4-10-0-on-open.md "Open the selected entry.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
 [Close / lock](../../pages/sun-moon/l-4-10-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/sun-moon/l-4-10-0-off-open.md "Turn the screen off; keep the current selection.")
 
@@ -44,6 +44,6 @@
 
 Each press opens a new GitHub page.
 
-**Directional controls:** [↑ Previous item](../../pages/sun-moon/l-4-9-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](../../pages/sun-moon/l-4-11-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](../../pages/sun-moon/l-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/sun-moon/l-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/sun-moon/d-4-10-0-on-open.md "Open the selected entry.") · [Back](../../pages/sun-moon/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the five-section main menu.")
+**Directional controls:** [↑ Previous item](../../pages/sun-moon/l-4-9-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next item](../../pages/sun-moon/l-4-11-0-on-open.md "Select the next item; wrap from the last to the first.") · [← Previous section / page](../../pages/sun-moon/l-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/sun-moon/l-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/sun-moon/d-4-10-0-on-open.md "Open the selected entry.") · [Back](../../pages/sun-moon/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the five-section main menu.")
 
 </details>
