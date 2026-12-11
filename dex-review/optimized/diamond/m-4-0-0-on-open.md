@@ -18,7 +18,7 @@ Experimental candidate; 46 → 41 pieces. Browser acceptance remains pending.
 
 [Close / lock](m-4-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](m-4-0-0-off-open.md "Turn the screen off; keep the current selection.")
 
-[Return to GitHub profile](../../README.md#sms-dex)
+[Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>

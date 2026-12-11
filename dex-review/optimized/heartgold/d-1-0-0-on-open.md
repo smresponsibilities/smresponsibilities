@@ -20,7 +20,7 @@ An Android reminder app that calls you when a task is due. Quick add uses 80+ pa
 
 [Close / lock](d-1-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](d-1-0-0-off-open.md "Turn the screen off; keep the current selection.") · [Reset](m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-[Return to GitHub profile](../../README.md#sms-dex)
+[Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>

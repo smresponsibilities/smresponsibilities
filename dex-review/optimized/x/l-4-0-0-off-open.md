@@ -16,7 +16,7 @@ The screen is off. [Power on](l-4-0-0-on-open.md "Turn the screen back on; resto
 
 [Close / lock](l-4-0-0-off-closed.md "Close or lock the device; keep the selection.") · [Power on](l-4-0-0-on-open.md "Turn the screen back on; restore the current selection.") · [Reset](m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-[Return to GitHub profile](../../README.md#sms-dex)
+[Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>

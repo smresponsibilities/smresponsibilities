@@ -14,7 +14,7 @@ This device is closed. Tap the artwork or [Open / unlock](d-2-0-0-on-open.md "Op
 
 [Open / unlock](d-2-0-0-on-open.md "Open or unlock the device; restore the selection.") · [Reset](m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-[Return to GitHub profile](../../README.md#sms-dex)
+[Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>
