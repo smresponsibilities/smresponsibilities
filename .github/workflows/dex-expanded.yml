@@ -1,0 +1,93 @@
+name: Expanded Dex source sync and review
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/dex-optimized-review]
+    paths:
+      - 'scripts/sync-dex-expanded-content.mjs'
+      - 'scripts/prepare-dex-expanded-build.mjs'
+      - 'scripts/check-dex-expanded-content.mjs'
+      - '.github/workflows/dex-expanded.yml'
+      - 'scripts/verify-dex-portfolio-signal.mjs'
+      - '.github/dex-sync/portfolio.json'
+permissions:
+  contents: write
+concurrency:
+  group: dex-expanded-review
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/feat/dex-optimized-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: feat/dex-optimized-review
+      - uses: actions/checkout@v4
+        with:
+          repository: smresponsibilities/smresponsibilities.github.io
+          ref: main
+          path: .scratch/portfolio-approved
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify portfolio notification against approved source history
+        run: node scripts/verify-dex-portfolio-signal.mjs .scratch/portfolio-approved
+      - name: Build expanded content in an isolated directory
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/dex-expanded"
+          mkdir -p "$stage"
+          cp -a scripts dex-assets README.md "$stage/"
+          source="$GITHUB_WORKSPACE/.scratch/portfolio-approved"
+          sha=$(git -C "$source" rev-parse HEAD)
+          cd "$stage"
+          node scripts/sync-dex-expanded-content.mjs "$source" "$sha"
+          node scripts/prepare-dex-expanded-build.mjs
+          node scripts/check-dex-expanded-content.mjs "$source"
+          npm install --no-save --no-package-lock playwright pngjs@7.0.0
+          npx playwright install --with-deps chromium
+          node scripts/build-dex-nav.mjs
+          node scripts/check-dex-state-graph.mjs
+          node scripts/build-dex-review.mjs
+          node scripts/check-dex-review-graph.mjs
+      - name: Publish both variants without touching production
+        run: |
+          set -euo pipefail
+          stage="$RUNNER_TEMP/dex-expanded"
+          dest=dex-review/expanded
+          git diff --exit-code -- README.md dex-play dex-assets profile-assets tech-assets scripts/build-dex-nav.mjs
+          rm -rf "$dest"
+          mkdir -p "$dest"
+          cp -a "$stage/dex-play" "$stage/dex-review" "$dest/"
+          cp "$stage/.scratch/dex-expanded/crosswalk.json" "$dest/content-crosswalk.json"
+          cp "$stage/.scratch/dex-graph/results.json" "$dest/original-graph.json"
+          cp "$stage/.scratch/dex-review-graph/report.json" "$dest/optimized-graph.json"
+          python - <<'PY'
+          from pathlib import Path
+          import os
+          s=(Path(os.environ['RUNNER_TEMP'])/'dex-expanded'/'README.md').read_text()
+          gallery=s.split('<!-- DEX-GALLERY:START -->',1)[1].split('<!-- DEX-GALLERY:END -->',1)[0]
+          Path('dex-review/expanded/README.md').write_text("# SM'S DEX\n\nExpanded candidate — [compare original and optimized](dex-review/README.md) · [source crosswalk](content-crosswalk.json) · [production profile](../../README.md#sms-dex)\n\n"+gallery)
+          PY
+          git add "$dest"
+          git diff --cached --name-only | awk '!/^dex-review\/expanded\// {bad=1} END {exit bad}'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish expanded native Dex review with approved roster and projects [skip ci]'
+          git push origin HEAD:refs/heads/feat/dex-optimized-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: expanded-dex-evidence
+          path: |
+            ${{ runner.temp }}/dex-expanded/.scratch/dex-expanded
+            ${{ runner.temp }}/dex-expanded/.scratch/dex-graph
+            ${{ runner.temp }}/dex-expanded/.scratch/dex-review-graph
+            ${{ runner.temp }}/dex-expanded/dex-review/report.json
+          include-hidden-files: true

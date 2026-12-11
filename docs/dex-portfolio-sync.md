@@ -1,0 +1,7 @@
+# Portfolio → native Dex synchronization
+
+The portfolio is the authority for approved community entries, identity, DSA statistics and project cards. A portfolio main-branch CI push sends a versioned roster snapshot and source-file SHA-256 hashes to `.github/dex-sync/portfolio.json` on this review branch. The receiver verifies the snapshot against the historical approved commit and builds from the latest approved main, not from untrusted notification text. Both original and optimized expanded state graphs must pass before publication.
+
+During PR #4 review, the only permitted destination is `feat/dex-optimized-review`. A cross-repository credential is required in the portfolio repository: `DEX_SYNC_TOKEN` (fine-grained PAT restricted to this repository, Contents read/write; no workflow or admin permission required). GitHub's ordinary workflow token is scoped to its own repository. No token is stored in files.
+
+After the portfolio bridge PR merges, its main push starts the first sync. If a notification arrives during an existing publication, the non-fast-forward push is rejected; the queued run checks out the newest review branch and rebuilds. No force push. An explicit portfolio workflow dispatch can retry a failed delivery. After PR #4 approval, migrate the receiving workflow and sender destination together before deleting the review branch. Do not enable main publication before approval.

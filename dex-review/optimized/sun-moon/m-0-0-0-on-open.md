@@ -1,0 +1,38 @@
+# SM’S DEX — optimized review
+
+[Compare versions](../../README.md) · [Same state in original](../../../dex-play/pages/sun-moon/m-0-0-0-on-open.md)
+
+Experimental candidate; 24 → 24 pieces. Browser acceptance remains pending.
+
+**Choose a generation:** [I](../red/m-0-0-0-on-open.md) · [II](../gold/m-0-0-0-on-open.md) · [III](../ruby/m-0-0-0-on-open.md) · [IV](../diamond/m-0-0-0-on-open.md) · [IV-r](../heartgold/m-0-0-0-on-open.md) · [V](../black/m-0-0-0-on-open.md) · [VI](../x/m-0-0-0-on-open.md) · **VII** · [VIII](../sword-shield/m-0-0-0-on-open.md) · [IX](../scarlet-violet/m-0-0-0-on-open.md)
+
+**Alola · Sun / Moon** · Main menu
+
+<!-- DEX-REFERENCE: dex-play/art/29238c4ac995e0db16317655.svg -->
+<!-- DEX-RASTER-REFERENCE: dex-play/raster/f36bb8179e0c6edf472e3681.png -->
+<div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/aa68146f01249fcf9def0068-0-0-940-318.png" width="97.0000000%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/40fe3b81ab4897c66d9e88ed-0-318-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/3ca11488abbf928b2f6318c1-264-318-412-39.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen menu MAIN MENU"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/2d97182f3ba5dbdf6b677a74-676-318-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/eb68ff8fcca1f72137a475b1-0-357-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-0-0-0-on-open.md"><img src="../../../dex-play/tiles/744adb02ff5968147c92767e-264-357-412-38.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen row:0 › PROFILE"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/a858a9caff6d3180729a191f-676-357-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/0c1980f343c6c7b5daafb30d-0-395-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-1-0-0-on-open.md"><img src="../../../dex-play/tiles/e0502d3e8177d9f82cf971b8-264-395-412-39.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen row:1 MOVES"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/317c3f1bf998277e290b55e5-676-395-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/c0097c4b340526ce5ec347ed-0-434-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-2-0-0-on-open.md"><img src="../../../dex-play/tiles/f3df820ea678c4be10a257ed-264-434-412-38.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen row:2 ENCOUNTERS"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/83fec4c64710945bf57870ab-676-434-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/bec15b21717571e42b12cd7f-0-472-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-3-0-0-on-open.md"><img src="../../../dex-play/tiles/380a12bf773e1be068187318-264-472-412-39.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen row:3 RIBBONS"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/b728081b699f572e65502efe-676-472-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/1f44a8f254e15704a3d807d8-0-511-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-4-0-0-on-open.md"><img src="../../../dex-play/tiles/6510ddfdbfd6ba42bb7a8dc6-264-511-412-38.png" width="42.5148936%" align="bottom" alt="Dex tile: Screen row:4 DEX"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/353555f71608d811226f70a4-676-511-264-38.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/25460e254c8f5f82559b1f57-0-549-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/17ac18a6060bfd3a83850280-264-549-206-39.png" width="21.2574468%" align="bottom" alt="Dex tile: Screen back ‹ BACK"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/c3504d40dec673d35f4a10c7-470-549-206-39.png" width="21.2574468%" align="bottom" alt="Dex tile: Screen menu MAIN MENU"></a><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/484d24021b8e76a648fbc99a-676-549-264-39.png" width="27.2425532%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="m-0-0-0-on-open.md"><img src="../../../dex-play/tiles/0101a0f684232cc783d2787d-0-588-940-172.png" width="97.0000000%" align="bottom" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
+
+[About me](l-0-0-0-on-open.md "Open this portfolio section.") · [Projects](l-1-0-0-on-open.md "Open this portfolio section.") · [Work experience](l-2-0-0-on-open.md "Open this portfolio section.") · [Achievements](l-3-0-0-on-open.md "Open this portfolio section.") · [Developer Dex](l-4-0-0-on-open.md "Open this portfolio section.")
+
+**Controls:** [↑ Previous](m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](l-0-0-0-on-open.md "Open the selected section.") · [Reset](m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](m-0-0-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](m-0-0-0-off-open.md "Turn the screen off; keep the current selection.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../../dex-play/art/8b111d8385d934dfc092832c.svg" width="100%" alt="Numbered diagram of Alola Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+**Directional controls:** [↑ Previous item](m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](m-4-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](m-1-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](l-0-0-0-on-open.md "Open the selected section.") · [Back](m-0-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](m-0-0-0-on-open.md "Return to the five-section main menu.")
+
+</details>

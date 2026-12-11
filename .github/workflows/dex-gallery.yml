@@ -14,10 +14,37 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node scripts/check-dex-assets.mjs
-      - name: Verify generated state graph
+      - run: npm install --no-save --no-package-lock pngjs@7.0.0
+      - name: Verify committed production state graph and exact crop pixels
+        run: node scripts/check-dex-state-graph.mjs
+      - name: Determine whether production generation inputs changed
+        id: production
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
         run: |
-          if test -d dex-play; then node scripts/build-dex-nav.mjs --check; else node scripts/build-dex-nav.mjs && node scripts/build-dex-nav.mjs --check; fi
+          git diff --name-only "$BASE" HEAD > /tmp/dex-changed
+          if grep -Eq '^(README\.md$|dex-assets/|dex-play/|scripts/(build-dex-nav|dex-content)\.mjs$)' /tmp/dex-changed; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install regeneration dependencies
+        if: steps.production.outputs.changed == 'true'
+        run: |
+          npm install --no-save --no-package-lock playwright pngjs@7.0.0
+          npx playwright install --with-deps chromium
+      - name: Reproduce production generation when production inputs change
+        if: steps.production.outputs.changed == 'true'
+        run: node scripts/build-dex-nav.mjs --check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gallery-state-graph
+          path: .scratch/dex-graph
+          include-hidden-files: true

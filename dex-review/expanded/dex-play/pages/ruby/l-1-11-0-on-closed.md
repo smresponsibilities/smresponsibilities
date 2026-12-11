@@ -1,0 +1,35 @@
+# SM’S DEX
+
+**Choose a generation:** [I](../../pages/red/l-1-11-0-on-closed.md) · [II](../../pages/gold/l-1-11-0-on-closed.md) · **III** · [IV](../../pages/diamond/l-1-11-0-on-closed.md) · [IV-r](../../pages/heartgold/l-1-11-0-on-closed.md) · [V](../../pages/black/l-1-11-0-on-closed.md) · [VI](../../pages/x/l-1-11-0-on-closed.md) · [VII](../../pages/sun-moon/l-1-11-0-on-closed.md) · [VIII](../../pages/sword-shield/l-1-11-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-1-11-0-on-closed.md)
+
+**Hoenn · Ruby / Sapphire** · Closed
+
+<p align="center"><a href="../../pages/ruby/l-1-11-0-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/18752df39123faa818bfbaa8.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
+
+This device is closed. Tap the artwork or [Open / unlock](../../pages/ruby/l-1-11-0-on-open.md "Open or unlock the device; restore the selection.") to resume.
+
+[Open / unlock](../../pages/ruby/l-1-11-0-on-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../art/1760d7cd15dd6c47b922e556.svg" width="100%" alt="Numbered diagram of Hoenn Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Open entry; 7 is Back; 8 is Main menu">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+| 2 | Previous item | Select the previous item; wrap from the first to the last. |
+| 3 | Next page | Next section in menus; switch detail pages inside an entry. |
+| 4 | Next item | Select the next item; wrap from the last to the first. |
+| 5 | Previous page | Previous section in menus; switch detail pages inside an entry. |
+| 6 | Open entry | Open the selected section or entry. |
+| 7 | Back | Return from an entry to its list, or from a list to the main menu. |
+| 8 | Main menu | Return to the five-section main menu. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+</details>

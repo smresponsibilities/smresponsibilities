@@ -1,0 +1,96 @@
+{
+  "expectedStates": 5000,
+  "attempted": 5000,
+  "masterCropPairs": 47124,
+  "uniqueMasters": 1260,
+  "totals": [
+    {
+      "device": "red",
+      "states": 500,
+      "links": 32506,
+      "slices": 20750,
+      "active": 5963,
+      "failed": 0
+    },
+    {
+      "device": "gold",
+      "states": 500,
+      "links": 21756,
+      "slices": 12000,
+      "active": 2338,
+      "failed": 0
+    },
+    {
+      "device": "ruby",
+      "states": 500,
+      "links": 20631,
+      "slices": 11000,
+      "active": 2463,
+      "failed": 0
+    },
+    {
+      "device": "diamond",
+      "states": 500,
+      "links": 21131,
+      "slices": 11500,
+      "active": 1838,
+      "failed": 0
+    },
+    {
+      "device": "heartgold",
+      "states": 500,
+      "links": 14756,
+      "slices": 6000,
+      "active": 588,
+      "failed": 0
+    },
+    {
+      "device": "black",
+      "states": 500,
+      "links": 17381,
+      "slices": 8250,
+      "active": 1088,
+      "failed": 0
+    },
+    {
+      "device": "x",
+      "states": 500,
+      "links": 14756,
+      "slices": 6000,
+      "active": 588,
+      "failed": 0
+    },
+    {
+      "device": "sun-moon",
+      "states": 500,
+      "links": 14756,
+      "slices": 6000,
+      "active": 588,
+      "failed": 0
+    },
+    {
+      "device": "sword-shield",
+      "states": 500,
+      "links": 14756,
+      "slices": 6000,
+      "active": 588,
+      "failed": 0
+    },
+    {
+      "device": "scarlet-violet",
+      "states": 500,
+      "links": 14756,
+      "slices": 6000,
+      "active": 588,
+      "failed": 0
+    },
+    {
+      "device": "root",
+      "states": 1,
+      "links": 133,
+      "slices": 83,
+      "active": 49
+    }
+  ],
+  "failures": []
+}

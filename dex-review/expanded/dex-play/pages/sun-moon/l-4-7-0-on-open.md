@@ -1,0 +1,52 @@
+# SM’S DEX
+
+**Choose a generation:** [I](../../pages/red/l-4-7-0-on-open.md) · [II](../../pages/gold/l-4-7-0-on-open.md) · [III](../../pages/ruby/l-4-7-0-on-open.md) · [IV](../../pages/diamond/l-4-7-0-on-open.md) · [IV-r](../../pages/heartgold/l-4-7-0-on-open.md) · [V](../../pages/black/l-4-7-0-on-open.md) · [VI](../../pages/x/l-4-7-0-on-open.md) · **VII** · [VIII](../../pages/sword-shield/l-4-7-0-on-open.md) · [IX](../../pages/scarlet-violet/l-4-7-0-on-open.md)
+
+**Alola · Sun / Moon** · Developer Dex
+
+<!-- DEX-REFERENCE: dex-play/art/3c9821f9e7317c2bca8a6f62.svg -->
+<!-- DEX-RASTER-REFERENCE: dex-play/raster/5cbfea07fb5a076e0bbb9dab.png -->
+<div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/aa68146f01249fcf9def0068-0-0-940-318.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/40fe3b81ab4897c66d9e88ed-0-318-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/m-4-0-0-on-open.md" title="DEX 8/13: Return to the five-section main menu."><img src="../../tiles/1edf41fec41c1895479b4cba-264-318-412-39.png" width="42.5148936%" align="top" alt="Dex tile: Screen menu DEX 8/13" title="DEX 8/13: Return to the five-section main menu."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/2d97182f3ba5dbdf6b677a74-676-318-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/eb68ff8fcca1f72137a475b1-0-357-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/d-4-5-0-on-open.md" title="006 · SANYA0312: Open this entry and read its description."><img src="../../tiles/fb60722d2238e9a1b3b38cf5-264-357-412-38.png" width="42.5148936%" align="top" alt="Dex tile: Screen row:5 006 · SANYA0312" title="006 · SANYA0312: Open this entry and read its description."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/a858a9caff6d3180729a191f-676-357-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/0c1980f343c6c7b5daafb30d-0-395-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/d-4-6-0-on-open.md" title="007 · ABHINAVGUPTA-012: Open this entry and read its description."><img src="../../tiles/5aec59020a37b864b0f3a651-264-395-412-39.png" width="42.5148936%" align="top" alt="Dex tile: Screen row:6 007 · ABHINAVGUPTA-012" title="007 · ABHINAVGUPTA-012: Open this entry and read its description."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/317c3f1bf998277e290b55e5-676-395-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/c0097c4b340526ce5ec347ed-0-434-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/d-4-7-0-on-open.md" title="› 008 · PULKITGXRG: Open this entry and read its description."><img src="../../tiles/cb8f8a315f08ba5411086708-264-434-412-38.png" width="42.5148936%" align="top" alt="Dex tile: Screen row:7 › 008 · PULKITGXRG" title="› 008 · PULKITGXRG: Open this entry and read its description."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/83fec4c64710945bf57870ab-676-434-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/bec15b21717571e42b12cd7f-0-472-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/d-4-8-0-on-open.md" title="009 · MRJD-BYTE: Open this entry and read its description."><img src="../../tiles/ee5552c8446da544ed4e92c4-264-472-412-39.png" width="42.5148936%" align="top" alt="Dex tile: Screen row:8 009 · MRJD-BYTE" title="009 · MRJD-BYTE: Open this entry and read its description."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/b728081b699f572e65502efe-676-472-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/1f44a8f254e15704a3d807d8-0-511-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/d-4-9-0-on-open.md" title="010 · THARUKESH288: Open this entry and read its description."><img src="../../tiles/262c1ac1346af968a06d7845-264-511-412-38.png" width="42.5148936%" align="top" alt="Dex tile: Screen row:9 010 · THARUKESH288" title="010 · THARUKESH288: Open this entry and read its description."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/353555f71608d811226f70a4-676-511-264-38.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/25460e254c8f5f82559b1f57-0-549-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/sun-moon/m-4-0-0-on-open.md" title="‹ BACK: Return from an entry to its list, or from a list to the main menu."><img src="../../tiles/17ac18a6060bfd3a83850280-264-549-206-39.png" width="21.2574468%" align="top" alt="Dex tile: Screen back ‹ BACK" title="‹ BACK: Return from an entry to its list, or from a list to the main menu."></a><a href="../../pages/sun-moon/m-4-0-0-on-open.md" title="MENU: Return to the five-section main menu."><img src="../../tiles/c3504d40dec673d35f4a10c7-470-549-206-39.png" width="21.2574468%" align="top" alt="Dex tile: Screen menu MENU" title="MENU: Return to the five-section main menu."></a><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/484d24021b8e76a648fbc99a-676-549-264-39.png" width="27.2425532%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/sun-moon/l-4-7-0-on-open.md"><img src="../../tiles/0101a0f684232cc783d2787d-0-588-940-172.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
+
+**Developer Dex — choose an entry**
+
+Selected 8 of 13. Previous / Next moves the five-row viewport; every entry is linked below.
+
+- [001 · SHIVAM](../../pages/sun-moon/d-4-0-0-on-open.md "Open this entry and read its description.")
+- [002 · RIYASAINII448](../../pages/sun-moon/d-4-1-0-on-open.md "Open this entry and read its description.")
+- [003 · NITISHMEHAN](../../pages/sun-moon/d-4-2-0-on-open.md "Open this entry and read its description.")
+- [004 · SHIVAMBAJPAI04](../../pages/sun-moon/d-4-3-0-on-open.md "Open this entry and read its description.")
+- [005 · ANMOL0127](../../pages/sun-moon/d-4-4-0-on-open.md "Open this entry and read its description.")
+- [006 · SANYA0312](../../pages/sun-moon/d-4-5-0-on-open.md "Open this entry and read its description.")
+- [007 · ABHINAVGUPTA-012](../../pages/sun-moon/d-4-6-0-on-open.md "Open this entry and read its description.")
+- **Selected:** [008 · PULKITGXRG](../../pages/sun-moon/d-4-7-0-on-open.md "Open this entry and read its description.")
+- [009 · MRJD-BYTE](../../pages/sun-moon/d-4-8-0-on-open.md "Open this entry and read its description.")
+- [010 · THARUKESH288](../../pages/sun-moon/d-4-9-0-on-open.md "Open this entry and read its description.")
+- [011 · MOHIT-JPG-DOT](../../pages/sun-moon/d-4-10-0-on-open.md "Open this entry and read its description.")
+- [012 · SANSHAYP](../../pages/sun-moon/d-4-11-0-on-open.md "Open this entry and read its description.")
+- [PUBLIC ROSTER](../../pages/sun-moon/d-4-12-0-on-open.md "Open this entry and read its description.")
+
+[Back to menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the five-section main menu.")
+
+**Controls:** [↑ Previous](../../pages/sun-moon/l-4-6-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next](../../pages/sun-moon/l-4-8-0-on-open.md "Select the next item; wrap from the last to the first.") · [Open selected](../../pages/sun-moon/d-4-7-0-on-open.md "Open the selected entry.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](../../pages/sun-moon/l-4-7-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/sun-moon/l-4-7-0-off-open.md "Turn the screen off; keep the current selection.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../art/8b111d8385d934dfc092832c.svg" width="100%" alt="Numbered diagram of Alola Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+**Directional controls:** [↑ Previous item](../../pages/sun-moon/l-4-6-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next item](../../pages/sun-moon/l-4-8-0-on-open.md "Select the next item; wrap from the last to the first.") · [← Previous section / page](../../pages/sun-moon/l-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/sun-moon/l-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/sun-moon/d-4-7-0-on-open.md "Open the selected entry.") · [Back](../../pages/sun-moon/m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the five-section main menu.")
+
+</details>

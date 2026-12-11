@@ -1,0 +1,70 @@
+{
+  "states": 5000,
+  "openStates": 2500,
+  "before": 93500,
+  "after": 35136,
+  "newTiles": 1153,
+  "reusedTiles": 27508,
+  "devices": [
+    {
+      "id": "red",
+      "before": 20750,
+      "after": 9053,
+      "states": 500
+    },
+    {
+      "id": "gold",
+      "before": 12000,
+      "after": 4348,
+      "states": 500
+    },
+    {
+      "id": "ruby",
+      "before": 11000,
+      "after": 4549,
+      "states": 500
+    },
+    {
+      "id": "diamond",
+      "before": 11500,
+      "after": 4098,
+      "states": 500
+    },
+    {
+      "id": "heartgold",
+      "before": 6000,
+      "after": 1973,
+      "states": 500
+    },
+    {
+      "id": "black",
+      "before": 8250,
+      "after": 3223,
+      "states": 500
+    },
+    {
+      "id": "x",
+      "before": 6000,
+      "after": 1973,
+      "states": 500
+    },
+    {
+      "id": "sun-moon",
+      "before": 6000,
+      "after": 1973,
+      "states": 500
+    },
+    {
+      "id": "sword-shield",
+      "before": 6000,
+      "after": 1973,
+      "states": 500
+    },
+    {
+      "id": "scarlet-violet",
+      "before": 6000,
+      "after": 1973,
+      "states": 500
+    }
+  ]
+}
