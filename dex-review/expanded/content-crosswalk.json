@@ -1,0 +1,602 @@
+{
+  "entryCount": 40,
+  "sectionCounts": [
+    {
+      "section": "PROFILE",
+      "count": 2
+    },
+    {
+      "section": "MOVES",
+      "count": 18
+    },
+    {
+      "section": "ENCOUNTERS",
+      "count": 2
+    },
+    {
+      "section": "RIBBONS",
+      "count": 5
+    },
+    {
+      "section": "DEX",
+      "count": 13
+    }
+  ],
+  "statesPerDevice": 500,
+  "communityCount": 11,
+  "roster": [
+    {
+      "source": {
+        "dexNo": 1,
+        "github": "riyasainii448",
+        "name": "riyasainii448",
+        "species": "Amazing Pokemon",
+        "types": [
+          "fairy",
+          "water"
+        ],
+        "status": "UNCAUGHT",
+        "company": null,
+        "entry": "i code and i try to add whimsy to it, trying to turn my ideas into things that work.",
+        "fact": "i love cheese, chocolates and the color pink.",
+        "shiny": false,
+        "issue": 4
+      },
+      "generated": {
+        "name": "002 · RIYASAINII448",
+        "tag": "FAIRY / WATER",
+        "copy": "i code and i try to add whimsy to it, trying to turn my ideas into things that work.",
+        "facts": [
+          "GitHub: @riyasainii448",
+          "Name: riyasainii448",
+          "Species: Amazing Pokemon",
+          "Types: fairy / water",
+          "Status: UNCAUGHT",
+          "Company: Not provided",
+          "Trivia: i love cheese, chocolates and the color pink.",
+          "Shiny: No",
+          "Approved issue: #4",
+          "Portfolio roster number: 1"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 2,
+        "github": "nitishmehan",
+        "name": "nitishmehan",
+        "species": "Dev Pokemon 😀",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "status": "CAUGHT",
+        "company": "Playsimple",
+        "entry": "Builds weird tools. Keeps every system under stress on edge.",
+        "fact": "—",
+        "shiny": false,
+        "issue": 18
+      },
+      "generated": {
+        "name": "003 · NITISHMEHAN",
+        "tag": "STEEL / DRAGON",
+        "copy": "Builds weird tools. Keeps every system under stress on edge.",
+        "facts": [
+          "GitHub: @nitishmehan",
+          "Name: nitishmehan",
+          "Species: Dev Pokemon 😀",
+          "Types: steel / dragon",
+          "Status: CAUGHT",
+          "Company: Playsimple",
+          "Trivia: —",
+          "Shiny: No",
+          "Approved issue: #18",
+          "Portfolio roster number: 2"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 3,
+        "github": "shivambajpai04",
+        "name": "shivambajpai04",
+        "species": "The GOD pokemon",
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "status": "CAUGHT",
+        "company": "ClickPost",
+        "entry": "Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.",
+        "fact": "???????????????",
+        "shiny": false,
+        "issue": 20
+      },
+      "generated": {
+        "name": "004 · SHIVAMBAJPAI04",
+        "tag": "DRAGON / PSYCHIC",
+        "copy": "Converts caffeine to scalable code. Eats jira tickets. Builds cheat tools for obscure and niche games when left alone.",
+        "facts": [
+          "GitHub: @shivambajpai04",
+          "Name: shivambajpai04",
+          "Species: The GOD pokemon",
+          "Types: dragon / psychic",
+          "Status: CAUGHT",
+          "Company: ClickPost",
+          "Trivia: ???????????????",
+          "Shiny: No",
+          "Approved issue: #20",
+          "Portfolio roster number: 3"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 4,
+        "github": "anmol0127",
+        "name": "anmol0127",
+        "species": "Pessimist Pokemon",
+        "types": [
+          "psychic",
+          "dark"
+        ],
+        "status": "Caught",
+        "company": "WWT",
+        "entry": "It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.",
+        "fact": "It doesn't need an enemy to hurt itself. Its mind has memorized exactly where every old wound is.",
+        "shiny": true,
+        "issue": 26
+      },
+      "generated": {
+        "name": "005 · ANMOL0127",
+        "tag": "PSYCHIC / DARK",
+        "copy": "It appears calm but quite vulnerable to abandonment, criticism, and its own thoughts. Its own mind is the place it fears most.",
+        "facts": [
+          "GitHub: @anmol0127",
+          "Name: anmol0127",
+          "Species: Pessimist Pokemon",
+          "Types: psychic / dark",
+          "Status: Caught",
+          "Company: WWT",
+          "Trivia: It doesn't need an enemy to hurt itself. Its mind has memorized exactly where every old wound is.",
+          "Shiny: Yes",
+          "Approved issue: #26",
+          "Portfolio roster number: 4"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 5,
+        "github": "sanya0312",
+        "name": "sanya0312",
+        "species": "Entertainer Pokemon",
+        "types": [
+          "psychic",
+          "water"
+        ],
+        "status": "CAUGHT",
+        "company": "Google",
+        "entry": "Entertains everyone keeping the energy high. Can be dangerous when hungry.",
+        "fact": "Mitochondria is the powerhouse of the cell.",
+        "shiny": false,
+        "issue": 28
+      },
+      "generated": {
+        "name": "006 · SANYA0312",
+        "tag": "PSYCHIC / WATER",
+        "copy": "Entertains everyone keeping the energy high. Can be dangerous when hungry.",
+        "facts": [
+          "GitHub: @sanya0312",
+          "Name: sanya0312",
+          "Species: Entertainer Pokemon",
+          "Types: psychic / water",
+          "Status: CAUGHT",
+          "Company: Google",
+          "Trivia: Mitochondria is the powerhouse of the cell.",
+          "Shiny: No",
+          "Approved issue: #28",
+          "Portfolio roster number: 5"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 6,
+        "github": "AbhinavGupta-012",
+        "name": "AbhinavGupta-012",
+        "species": "Inventor Pokemon",
+        "types": [
+          "flying",
+          "psychic"
+        ],
+        "status": "CAUGHT",
+        "company": "Morgan Stanley",
+        "entry": "Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days",
+        "fact": "Mitochondria is the powerhouse of the cell.",
+        "shiny": false,
+        "issue": 32
+      },
+      "generated": {
+        "name": "007 · ABHINAVGUPTA-012",
+        "tag": "FLYING / PSYCHIC",
+        "copy": "Figuring Things Out... Master Form will be unlocked in 2-3 years. Has Headaches every few days",
+        "facts": [
+          "GitHub: @AbhinavGupta-012",
+          "Name: AbhinavGupta-012",
+          "Species: Inventor Pokemon",
+          "Types: flying / psychic",
+          "Status: CAUGHT",
+          "Company: Morgan Stanley",
+          "Trivia: Mitochondria is the powerhouse of the cell.",
+          "Shiny: No",
+          "Approved issue: #32",
+          "Portfolio roster number: 6"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 7,
+        "github": "pulkitgxrg",
+        "name": "pulkitgxrg",
+        "species": "Stackrunner Pokemon",
+        "types": [
+          "steel",
+          "fire"
+        ],
+        "status": "CAUGHT",
+        "company": "Bajaj Finserv Health",
+        "entry": "Stackrunner is a software developer who loves building products end to end.",
+        "fact": "Likes weekends!",
+        "shiny": false,
+        "issue": 36
+      },
+      "generated": {
+        "name": "008 · PULKITGXRG",
+        "tag": "STEEL / FIRE",
+        "copy": "Stackrunner is a software developer who loves building products end to end.",
+        "facts": [
+          "GitHub: @pulkitgxrg",
+          "Name: pulkitgxrg",
+          "Species: Stackrunner Pokemon",
+          "Types: steel / fire",
+          "Status: CAUGHT",
+          "Company: Bajaj Finserv Health",
+          "Trivia: Likes weekends!",
+          "Shiny: No",
+          "Approved issue: #36",
+          "Portfolio roster number: 7"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 8,
+        "github": "mrjd-byte",
+        "name": "mrjd-byte",
+        "species": "Chill Pokemon",
+        "types": [
+          "psychic"
+        ],
+        "status": "UNCAUGHT",
+        "company": null,
+        "entry": "Whatever catches the imagination eventually becomes the next project.",
+        "fact": "I Look normal but I like Black Tea more than Black Coffeee.",
+        "shiny": false,
+        "issue": 34
+      },
+      "generated": {
+        "name": "009 · MRJD-BYTE",
+        "tag": "PSYCHIC",
+        "copy": "Whatever catches the imagination eventually becomes the next project.",
+        "facts": [
+          "GitHub: @mrjd-byte",
+          "Name: mrjd-byte",
+          "Species: Chill Pokemon",
+          "Types: psychic",
+          "Status: UNCAUGHT",
+          "Company: Not provided",
+          "Trivia: I Look normal but I like Black Tea more than Black Coffeee.",
+          "Shiny: No",
+          "Approved issue: #34",
+          "Portfolio roster number: 8"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 9,
+        "github": "Tharukesh288",
+        "name": "Tharukesh288",
+        "species": "Backend pokèmon",
+        "types": [
+          "electric",
+          "bug"
+        ],
+        "status": "RELEASED",
+        "company": null,
+        "entry": "Build break learn repeat",
+        "fact": null,
+        "shiny": false,
+        "issue": 42
+      },
+      "generated": {
+        "name": "010 · THARUKESH288",
+        "tag": "ELECTRIC / BUG",
+        "copy": "Build break learn repeat",
+        "facts": [
+          "GitHub: @Tharukesh288",
+          "Name: Tharukesh288",
+          "Species: Backend pokèmon",
+          "Types: electric / bug",
+          "Status: RELEASED",
+          "Company: Not provided",
+          "Trivia: Not provided",
+          "Shiny: No",
+          "Approved issue: #42",
+          "Portfolio roster number: 9"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 10,
+        "github": "Mohit-jpg-dot",
+        "name": "Mohit-jpg-dot",
+        "species": "Human",
+        "types": [
+          "psychic",
+          "water"
+        ],
+        "status": "UNCAUGHT",
+        "company": null,
+        "entry": "\"I don't need Stress ,it needs me!!!\" \"I love making weird sites\"",
+        "fact": "Always with u for eating icecream",
+        "shiny": true,
+        "issue": 46
+      },
+      "generated": {
+        "name": "011 · MOHIT-JPG-DOT",
+        "tag": "PSYCHIC / WATER",
+        "copy": "\"I don't need Stress ,it needs me!!!\" \"I love making weird sites\"",
+        "facts": [
+          "GitHub: @Mohit-jpg-dot",
+          "Name: Mohit-jpg-dot",
+          "Species: Human",
+          "Types: psychic / water",
+          "Status: UNCAUGHT",
+          "Company: Not provided",
+          "Trivia: Always with u for eating icecream",
+          "Shiny: Yes",
+          "Approved issue: #46",
+          "Portfolio roster number: 10"
+        ]
+      },
+      "change": "existing; full approved fields restored"
+    },
+    {
+      "source": {
+        "dexNo": 11,
+        "github": "sanshayp",
+        "name": "sanshayp",
+        "species": "Rare",
+        "types": [
+          "ice",
+          "fire"
+        ],
+        "status": "UNCAUGHT",
+        "company": null,
+        "entry": "Do weird stuff, try to build, learning, coding, smart atleast hope to be",
+        "fact": "Nerd and watch unhealthy amount of way to much movies",
+        "shiny": false,
+        "issue": 124
+      },
+      "generated": {
+        "name": "012 · SANSHAYP",
+        "tag": "ICE / FIRE",
+        "copy": "Do weird stuff, try to build, learning, coding, smart atleast hope to be",
+        "facts": [
+          "GitHub: @sanshayp",
+          "Name: sanshayp",
+          "Species: Rare",
+          "Types: ice / fire",
+          "Status: UNCAUGHT",
+          "Company: Not provided",
+          "Trivia: Nerd and watch unhealthy amount of way to much movies",
+          "Shiny: No",
+          "Approved issue: #124",
+          "Portfolio roster number: 11"
+        ]
+      },
+      "change": "added"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Productivity Caller",
+      "change": "existing; source description and stack added",
+      "stack": "Kotlin / Jetpack Compose",
+      "number": 1,
+      "summary": "Android reminders delivered as scheduled phone calls. The Kotlin app also parses dates and times from typed tasks.",
+      "repository": null
+    },
+    {
+      "name": "SM'S DEX",
+      "change": "added",
+      "stack": "Astro / Web Audio / CI",
+      "number": 2,
+      "summary": "An open-source Pokédex developer portfolio built with Astro and zero-library Web Audio chiptune synthesis. Features 9 game-inspired device themes and a public community roster automated via GitHub Actions.",
+      "repository": "smresponsibilities.github.io"
+    },
+    {
+      "name": "Chaincode",
+      "change": "existing; source description and stack added",
+      "stack": "Solidity / MERN / Gemini AI",
+      "number": 3,
+      "summary": "HackIndia project that combines a Gemini-assisted code review with Solidity token minting. The team placed third at the regional event.",
+      "repository": "Chain-Code"
+    },
+    {
+      "name": "QuizDeck",
+      "change": "existing; source description and stack added",
+      "stack": "React / WebSockets",
+      "number": 4,
+      "summary": "A multiplayer quiz app with a React frontend and a Node.js backend. Socket.IO rooms carry questions and answers during a game.",
+      "repository": "QuizDeck"
+    },
+    {
+      "name": "Shopify Insights",
+      "change": "added",
+      "stack": "Next.js 15 / Supabase / Recharts",
+      "number": 5,
+      "summary": "E-commerce analytics & customer segmentation dashboard built with Next.js 15, React 19, Supabase PostgreSQL, and Recharts tracking customer lifetime value (LTV) and cohort retention.",
+      "repository": "Xeno2"
+    },
+    {
+      "name": "ClickHouse Data Ingestion Tool",
+      "change": "added",
+      "stack": "TypeScript / ClickHouse / SQL",
+      "number": 6,
+      "summary": "Imports CSV files into ClickHouse and exports selected table columns as CSV.",
+      "repository": "Ingestion-Tool"
+    },
+    {
+      "name": "Fertilizer Recommendation API",
+      "change": "added",
+      "stack": "Python / XGBoost / Flask / ML",
+      "number": 7,
+      "summary": "Production machine learning microservice deployed on Render predicting optimal agricultural fertilizer formulations from soil chemistry (NPK), moisture, and climate metrics via an XGBoost pipeline.",
+      "repository": "fertilizertypeapi"
+    },
+    {
+      "name": "JobScraper Hourly",
+      "change": "added",
+      "stack": "TypeScript / Node.js / ATS Scraping",
+      "number": 8,
+      "summary": "Automated crawler delivering hourly email alerts for entry-level and remote software engineering roles pulled directly from company ATS boards without paid proxies or database overhead.",
+      "repository": "jobscraper_hourly"
+    },
+    {
+      "name": "Flight Sun Tracker",
+      "change": "added",
+      "stack": "TypeScript / Canvas / Aviation Math",
+      "number": 9,
+      "summary": "A specialized interactive web tool visualizing aircraft flight paths and computing solar elevation relative to passenger seating, enabling travelers to pick shade or direct sunlight.",
+      "repository": "flight-sun-tracker"
+    },
+    {
+      "name": "Postie",
+      "change": "added",
+      "stack": "JavaScript / Fetch API / LocalStorage",
+      "number": 10,
+      "summary": "A zero-install browser-based API testing client and Postman alternative with multi-method HTTP dispatch, dynamic query/header editors, and persistent local history.",
+      "repository": "Postie"
+    },
+    {
+      "name": "TaskFlow & Daily Quotes",
+      "change": "added",
+      "stack": "JavaScript / HTML5 / LocalStorage",
+      "number": 11,
+      "summary": "A zero-framework client-side productivity dashboard and task manager with instant task categorization, completion tracking, daily motivational quotes, and persistent browser storage.",
+      "repository": "FEETODOWEBSITE"
+    },
+    {
+      "name": "Python Game Arcade",
+      "change": "added",
+      "stack": "Python / Terminal ASCII / Arcade",
+      "number": 12,
+      "summary": "Interactive command-line gaming arcade with five classic mini-games: Hangman with procedural ASCII gallows, Stone Paper Scissors, Number Guesser, Coinflip, and Diceroll with virtual coin economies.",
+      "repository": "Gamehub"
+    },
+    {
+      "name": "Clickless",
+      "change": "added",
+      "stack": "Rust / Low-Level OS Hooks",
+      "number": 13,
+      "summary": "Keyboard-driven pointer navigation tool written in Rust. Utilizes an on-screen target grid and keyboard modifier taps for mouseless cursor movement, clicking, and scrolling.",
+      "repository": "clickless"
+    },
+    {
+      "name": "Terminal Wordle",
+      "change": "added",
+      "stack": "C / Terminal ANSI",
+      "number": 14,
+      "summary": "Low-level C recreation of Wordle designed for terminal execution with dictionary parsing, color-coded ANSI character feedback, and algorithmic guess evaluation.",
+      "repository": "Wordle"
+    },
+    {
+      "name": "2002 Days of Code Challenge",
+      "change": "added",
+      "stack": "Python / DSA / LeetCode",
+      "number": 15,
+      "summary": "Daily algorithm notes and project updates from my ongoing 2,002 Days of Code challenge.",
+      "repository": "1001daysofcode"
+    },
+    {
+      "name": "DIYPets",
+      "stack": "Rust / Desktop / MCP",
+      "summary": "Open-source animated desktop pets. Choose built-in animals, create custom sprites, or connect an optional MCP-compatible agent.",
+      "repository": "smresponsibilities/diypets",
+      "facts": [
+        "Cross-platform desktop mascot engine",
+        "Custom sprites and multi-pet mode",
+        "Optional Claude Code / Cursor integration; no AI agent required"
+      ],
+      "readmeBlob": "6fd02d9ec3fedbdc8a425e0f1410ef95871e5861",
+      "change": "added from repository"
+    },
+    {
+      "name": "OmniScrobbler",
+      "stack": "Browser extension / Local-first",
+      "summary": "Tracks opted-in video playback and reading progress locally and optionally syncs completed items to connected tracking services.",
+      "repository": "smresponsibilities/omniscrobbler",
+      "facts": [
+        "Local history, search, correction, export and import",
+        "Optional tracker synchronization",
+        "No product telemetry; optional connected features use network operations"
+      ],
+      "readmeBlob": "e4badf018c5293850fed79447fed8fbc730ee552",
+      "change": "added from repository"
+    }
+  ],
+  "owner": {
+    "name": "Shivam Mahajan",
+    "species": "Humanoid Pokémon",
+    "types": [
+      "dragon",
+      "steel"
+    ],
+    "github": "smresponsibilities",
+    "dexNo": 1,
+    "status": "RELEASED",
+    "height": "6'00\"",
+    "weight": "169.8 lbs"
+  },
+  "stats": {
+    "totalSolved": 2728,
+    "streakDay": 1308,
+    "leetcode": {
+      "username": "smresponsibilities",
+      "solved": 2077,
+      "easy": 833,
+      "medium": 1080,
+      "hard": 164
+    },
+    "codeforces": {
+      "handle": "smduty",
+      "solved": 651
+    },
+    "updatedAt": "2026-12-10T18:28:39.735Z"
+  },
+  "sourceCommit": "f4ee1174e25cf7aa0d53aaf27c1596a1836b9462"
+}

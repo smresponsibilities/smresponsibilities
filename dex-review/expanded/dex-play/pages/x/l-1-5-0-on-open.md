@@ -1,0 +1,57 @@
+# SM’S DEX
+
+**Choose a generation:** [I](../../pages/red/l-1-5-0-on-open.md) · [II](../../pages/gold/l-1-5-0-on-open.md) · [III](../../pages/ruby/l-1-5-0-on-open.md) · [IV](../../pages/diamond/l-1-5-0-on-open.md) · [IV-r](../../pages/heartgold/l-1-5-0-on-open.md) · [V](../../pages/black/l-1-5-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/l-1-5-0-on-open.md) · [VIII](../../pages/sword-shield/l-1-5-0-on-open.md) · [IX](../../pages/scarlet-violet/l-1-5-0-on-open.md)
+
+**Kalos · X / Y** · Projects
+
+<!-- DEX-REFERENCE: dex-play/art/b5851a371b3233a4b8eed38b.svg -->
+<!-- DEX-RASTER-REFERENCE: dex-play/raster/c271d685531869bced300903.png -->
+<div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/2a7252684660135d2b0fc282-0-0-940-246.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-246-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/m-1-0-0-on-open.md" title="MOVES 6/18: Return to the five-section main menu."><img src="../../tiles/61cc4a02b1d5016067f3c99d-274-246-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen menu MOVES 6/18" title="MOVES 6/18: Return to the five-section main menu."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-246-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/6f6b27593584e7eef0f1c1c1-0-284-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-3-0-on-open.md" title="CIAM WAREHOUSE: Open this entry and read its description."><img src="../../tiles/3a2b00e0e5ad66bc4185cff4-274-284-392-39.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:3 CIAM WAREHOUSE" title="CIAM WAREHOUSE: Open this entry and read its description."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/81360c61641f489a7d3d7ed8-666-284-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-323-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-4-0-on-open.md" title="SM'S DEX: Open this entry and read its description."><img src="../../tiles/bb9671e9e72ea89ec082848b-274-323-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:4 SM'S DEX" title="SM'S DEX: Open this entry and read its description."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-323-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-361-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-5-0-on-open.md" title="› SHOPIFY INSIGHTS: Open this entry and read its description."><img src="../../tiles/724a2668418557c11d950766-274-361-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:5 › SHOPIFY INSIGHTS" title="› SHOPIFY INSIGHTS: Open this entry and read its description."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-361-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-399-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-6-0-on-open.md" title="CLICKHOUSE DATA INGESTION T…: Open this entry and read its description."><img src="../../tiles/546bcf9cd530c7e13aa2b0ae-274-399-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:6 CLICKHOUSE DATA INGESTION T…" title="CLICKHOUSE DATA INGESTION T…: Open this entry and read its description."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-399-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/6f6b27593584e7eef0f1c1c1-0-437-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-7-0-on-open.md" title="FERTILIZER RECOMMENDATION A…: Open this entry and read its description."><img src="../../tiles/e2ea94434aa051b5919db211-274-437-392-39.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:7 FERTILIZER RECOMMENDATION A…" title="FERTILIZER RECOMMENDATION A…: Open this entry and read its description."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/81360c61641f489a7d3d7ed8-666-437-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-476-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/m-1-0-0-on-open.md" title="‹ BACK: Return from an entry to its list, or from a list to the main menu."><img src="../../tiles/5b03ef6203e72dcd1d14a76d-274-476-196-38.png" width="20.2255319%" align="top" alt="Dex tile: Screen back ‹ BACK" title="‹ BACK: Return from an entry to its list, or from a list to the main menu."></a><a href="../../pages/x/m-1-0-0-on-open.md" title="MENU: Return to the five-section main menu."><img src="../../tiles/a9f6f87a20478ca0b85fe022-470-476-196-38.png" width="20.2255319%" align="top" alt="Dex tile: Screen menu MENU" title="MENU: Return to the five-section main menu."></a><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-476-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-5-0-on-open.md"><img src="../../tiles/6673d2a18cf8dd4c03617bb8-0-514-940-246.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
+
+**Projects — choose an entry**
+
+Selected 6 of 18. Previous / Next moves the five-row viewport; every entry is linked below.
+
+- [PRODUCTIVITY CALLER](../../pages/x/d-1-0-0-on-open.md "Open this entry and read its description.")
+- [CHAINCODE](../../pages/x/d-1-1-0-on-open.md "Open this entry and read its description.")
+- [QUIZDECK](../../pages/x/d-1-2-0-on-open.md "Open this entry and read its description.")
+- [CIAM WAREHOUSE](../../pages/x/d-1-3-0-on-open.md "Open this entry and read its description.")
+- [SM'S DEX](../../pages/x/d-1-4-0-on-open.md "Open this entry and read its description.")
+- **Selected:** [SHOPIFY INSIGHTS](../../pages/x/d-1-5-0-on-open.md "Open this entry and read its description.")
+- [CLICKHOUSE DATA INGESTION TOOL](../../pages/x/d-1-6-0-on-open.md "Open this entry and read its description.")
+- [FERTILIZER RECOMMENDATION API](../../pages/x/d-1-7-0-on-open.md "Open this entry and read its description.")
+- [JOBSCRAPER HOURLY](../../pages/x/d-1-8-0-on-open.md "Open this entry and read its description.")
+- [FLIGHT SUN TRACKER](../../pages/x/d-1-9-0-on-open.md "Open this entry and read its description.")
+- [POSTIE](../../pages/x/d-1-10-0-on-open.md "Open this entry and read its description.")
+- [TASKFLOW & DAILY QUOTES](../../pages/x/d-1-11-0-on-open.md "Open this entry and read its description.")
+- [PYTHON GAME ARCADE](../../pages/x/d-1-12-0-on-open.md "Open this entry and read its description.")
+- [CLICKLESS](../../pages/x/d-1-13-0-on-open.md "Open this entry and read its description.")
+- [TERMINAL WORDLE](../../pages/x/d-1-14-0-on-open.md "Open this entry and read its description.")
+- [2002 DAYS OF CODE CHALLENGE](../../pages/x/d-1-15-0-on-open.md "Open this entry and read its description.")
+- [DIYPETS](../../pages/x/d-1-16-0-on-open.md "Open this entry and read its description.")
+- [OMNISCROBBLER](../../pages/x/d-1-17-0-on-open.md "Open this entry and read its description.")
+
+[Back to menu](../../pages/x/m-1-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/x/m-1-0-0-on-open.md "Return to the five-section main menu.")
+
+**Controls:** [↑ Previous](../../pages/x/l-1-4-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next](../../pages/x/l-1-6-0-on-open.md "Select the next item; wrap from the last to the first.") · [Open selected](../../pages/x/d-1-5-0-on-open.md "Open the selected entry.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](../../pages/x/l-1-5-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](../../pages/x/l-1-5-0-off-open.md "Turn the screen off; keep the current selection.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../art/db6f0bbb8ca37f0e06eed196.svg" width="100%" alt="Numbered diagram of Kalos Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+**Directional controls:** [↑ Previous item](../../pages/x/l-1-4-0-on-open.md "Select the previous item; wrap from the first to the last.") · [↓ Next item](../../pages/x/l-1-6-0-on-open.md "Select the next item; wrap from the last to the first.") · [← Previous section / page](../../pages/x/l-0-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](../../pages/x/l-2-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](../../pages/x/d-1-5-0-on-open.md "Open the selected entry.") · [Back](../../pages/x/m-1-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/x/m-1-0-0-on-open.md "Return to the five-section main menu.")
+
+</details>

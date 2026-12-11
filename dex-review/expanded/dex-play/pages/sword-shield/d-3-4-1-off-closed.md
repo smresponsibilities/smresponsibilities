@@ -1,0 +1,28 @@
+# SM’S DEX
+
+**Choose a generation:** [I](../../pages/red/d-3-4-1-off-closed.md) · [II](../../pages/gold/d-3-4-1-off-closed.md) · [III](../../pages/ruby/d-3-4-1-off-closed.md) · [IV](../../pages/diamond/d-3-4-1-off-closed.md) · [IV-r](../../pages/heartgold/d-3-4-1-off-closed.md) · [V](../../pages/black/d-3-4-1-off-closed.md) · [VI](../../pages/x/d-3-4-1-off-closed.md) · [VII](../../pages/sun-moon/d-3-4-1-off-closed.md) · **VIII** · [IX](../../pages/scarlet-violet/d-3-4-1-off-closed.md)
+
+**Galar · Sword / Shield** · Closed
+
+<p align="center"><a href="../../pages/sword-shield/d-3-4-1-off-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
+
+This device is closed. Tap the artwork or [Open / unlock](../../pages/sword-shield/d-3-4-1-off-open.md "Open or unlock the device; restore the selection.") to resume.
+
+[Open / unlock](../../pages/sword-shield/d-3-4-1-off-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../art/adcee7a053d79bcb677679bc.svg" width="100%" alt="Numbered diagram of Galar Pokédex: 1 is the screen; ">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+</details>
