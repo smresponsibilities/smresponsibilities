@@ -2,7 +2,7 @@ name: Dex exhaustive native click audit
 on:
   push:
     branches: [fix/profile-spacing-project-logos, main]
-    paths: ['scripts/check-dex-all-clicks.mjs', '.github/workflows/dex-all-clicks.yml', 'README.md', 'dex-play/**']
+    paths: ['README.md', 'dex-play/**']
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,6 +37,7 @@ jobs:
     timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
@@ -61,11 +62,12 @@ jobs:
           path: .scratch/dex-all-clicks
           include-hidden-files: true
   devices:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 180
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 1
       matrix:
         engine: [chromium, firefox, webkit]
         viewport: [desktop, mobile]
