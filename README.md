@@ -6,9 +6,16 @@ I work mostly on backend systems, data pipelines, and Android apps using Python,
 
 Previously a Technology Apprentice at Morgan Stanley, where I worked on a CIAM warehouse processing 5M+ events. Currently building Productivity Caller, an Android app that calls you when a task is due.
 
+### Projects
+
+- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Native Android reminder app with automated incoming calls, 80+ regex NLP parser, 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
+- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT platform. 3rd of 200+ teams at HackIndia Regionals.
+- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Socket.IO rooms, question broadcasts and scoring. [Source](https://github.com/smresponsibilities/QuizDeck)
+- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · Import and export paths. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
+
 ### SM'S DEX
 
-My portfolio in nine generations of Pokédex devices, including the HeartGold / SoulSilver edition. Choose a generation or start with Projects below.
+Explore my work through an original Pokédex design. Start with **Projects** in the device menu; no Pokémon knowledge needed. The controls navigate between GitHub pages.
 
 <!-- DEX-GALLERY:START -->
 **Choose a generation:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
@@ -76,9 +83,11 @@ Explore the portfolio with the named links above, or expand the annotated contro
 <!-- DEX-GALLERY:END -->
 
 <!-- DEX-MOTION:START -->
-**See the original devices in motion**
+<details>
+<summary>See all ten original devices in motion (animated preview)</summary>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-motion.gif" width="100%" alt="Original Pokédex opening and generation animation"></picture></p>
+</details>
 <!-- DEX-MOTION:END -->
 
 [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
@@ -88,13 +97,6 @@ Explore the portfolio with the named links above, or expand the annotated contro
 ![Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=6)
 
 Also working with PySpark, Snowflake, SQL, Jetpack Compose, and Jenkins.
-
-### Projects
-
-- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Native Android reminder app with automated incoming calls, 80+ regex NLP parser, 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
-- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT platform. 3rd of 200+ teams at HackIndia Regionals.
-- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Socket.IO rooms, question broadcasts and scoring. [Source](https://github.com/smresponsibilities/QuizDeck)
-- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · Import and export paths. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
 
 ### Open source & beyond
 
