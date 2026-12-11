@@ -1,0 +1,35 @@
+name: Pokédex persona acceptance
+on:
+  push:
+    branches: [feat/github-dex-controls-20261211]
+    paths:
+      - 'README.md'
+      - 'scripts/check-dex-personas.mjs'
+      - '.github/workflows/dex-personas.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  personas:
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright
+      - run: npx playwright install --with-deps ${{ matrix.engine }}
+      - run: node scripts/check-dex-personas.mjs
+        env:
+          DEX_REF: ${{ github.sha }}
+          DEX_ENGINE: ${{ matrix.engine }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: persona-proof-${{ matrix.engine }}
+          path: .scratch/dex-personas
