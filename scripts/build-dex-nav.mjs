@@ -192,15 +192,16 @@ function devicePage(d,s,root,rows,original,guide){
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
-  return ['**Choose a generation:** '+gen,'',menu+' · '+position,'',
+  return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
+    ...(root&&screenLinks?['**Start here:** '+screenLinks,'']:[]),
     '<p align="center">'+primaryImage+'</p>','',
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
-    ...(screenLinks?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
+    ...(screenLinks&&!root?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
     [link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),link('Reset','reset')].join(' · '),'',
-    ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
+    ...(root?['<details>','<summary>Switch device — all ten original designs</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
     '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',guideImage,'',...guideRows,'',
     '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
     'Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.','',
