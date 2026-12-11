@@ -42,7 +42,7 @@ All device controls stay on GitHub. Tap the complete device to advance the selec
 <!-- DEX-MOTION:START -->
 **See the original devices in motion**
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="100%" alt="Original Pokédex opening and generation animation"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-motion.gif" width="100%" alt="Original Pokédex opening and generation animation"></picture></p>
 <!-- DEX-MOTION:END -->
 
 [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
