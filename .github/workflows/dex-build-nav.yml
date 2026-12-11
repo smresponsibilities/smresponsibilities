@@ -28,13 +28,16 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright
       - run: npx playwright install --with-deps chromium webkit
       - name: Exercise original renderer and capture motion
+        if: ${{ hashFiles('dex-motion.gif') == '' || hashFiles('dex-assets/closed/*.png') == '' }}
         run: |
           python3 -m http.server 4173 --directory .scratch/portfolio-source/public > /tmp/dex-motion-server.log 2>&1 &
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:4173/generation-device/ >/dev/null && break; sleep 1; done
           node scripts/capture-dex-motion.mjs
       - name: Install GIF encoder
+        if: ${{ hashFiles('dex-motion.gif') == '' }}
         run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
       - name: Encode original renderer GIF
+        if: ${{ hashFiles('dex-motion.gif') == '' }}
         run: |
           ffmpeg -v error -y -framerate 8 -i .scratch/dex-motion/frames/%04d.png -vf 'scale=640:-2:flags=lanczos,palettegen=stats_mode=diff' /tmp/dex-palette.png
           ffmpeg -v error -y -framerate 8 -i .scratch/dex-motion/frames/%04d.png -i /tmp/dex-palette.png -lavfi 'scale=640:-2:flags=lanczos[x];[x][1:v]paletteuse=dither=bayer:bayer_scale=3' -loop 0 dex-motion.gif
@@ -68,3 +71,11 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'build(dex): publish deterministic clickable device state graph'
           git push origin HEAD:feat/github-dex-controls-20261211
+
+      - name: Verify published GitHub UX
+        run: DEX_REF=$(git rev-parse HEAD) node scripts/check-dex-live-github.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-first-visit-proof
+          path: .scratch/dex-live-github

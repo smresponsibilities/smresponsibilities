@@ -58,7 +58,14 @@ for(const [name,engine] of [['chromium',chromium],['webkit',webkit]]){
         const g=await geometry.jsonValue();
         assert.ok(g.x>=g.parentX-1&&g.x+g.width<=g.parentX+g.parentWidth+1,'complete view overflow '+JSON.stringify(g));
         await page.screenshot({path:out+'/'+name+'-'+width+'-root.png'});
-        article=await clickState(page,article.getByRole('link',{name:'MOVES',exact:true}).first(),'/red/l-1-0-0-on-open.md');
+        for(const name of ['About me','Projects','Work experience','Achievements','Developer Dex'])assert.ok(await article.getByRole('link',{name,exact:true}).first().isVisible(),'missing visible entry '+name);
+        assert.ok(await article.getByText('How to use this device — annotated controls',{exact:true}).first().isVisible());
+        const guide=article.locator('details').filter({has:article.getByText('How to use this device — annotated controls',{exact:true})}).first();
+        assert.equal(await guide.evaluate(el=>el.open),false,'advanced controls should be collapsed initially');
+        await guide.locator('summary').first().click();
+        await guide.locator('img[alt^="Numbered diagram"]').first().waitFor({state:'visible'});
+        await guide.locator('summary').first().click();
+        article=await clickState(page,article.getByRole('link',{name:'Projects',exact:true}).first(),'/red/l-1-0-0-on-open.md');
         await article.waitFor();
         article=await clickState(page,article.getByRole('link',{name:'PRODUCTIVITY CALLER',exact:true}).first(),'/red/d-1-0-0-on-open.md');
         await article.waitFor();

@@ -180,22 +180,34 @@ function devicePage(d,s,root,rows,original,guide){
   }
   const menu='**'+d.region+' · '+d.games+'**';
   const info=screen(s,d);
-  const screenLinks=s.open&&s.power?info.rowActions.map((a,i)=>link(info.rowLabels[i].replace(/^[›\s]+/,''),a)).join(' · '):'';
-  const hardware=s.open?d.controls.filter(c=>s.power||c.action==='power').map(c=>link(c.label,c.action)).join(' · '):'';
+  const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
+  const screenLinks=s.open&&s.power&&s.mode==='menu'?friendly.map((label,i)=>link(label,'row:'+i)).join(' · '):'';
+  const entries=s.open&&s.power&&s.mode==='list'?sections[s.section].items.map((item,i)=>'- '+link(item.name,'row:'+i)).join('\n'):'';
+  const navigation=s.open&&s.power?[
+    ...(s.mode==='detail'?[link(s.page?'Description':'Facts','right'),link('Back to entries','back')]:[]),
+    ...(s.mode==='list'?[link('Back to menu','back')]:[]),
+    ...(s.mode!=='menu'?[link('Main menu','menu')]:[])
+  ].join(' · '):'';
+  const position=!s.open?'Closed':!s.power?'Powered off':s.mode==='menu'?'Main menu':friendly[s.section]+(s.mode==='detail'?' / '+sections[s.section].items[s.item].name:'');
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
-  const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+esc(c.label)+' | '+descriptions[c.action]+' |')];
-  return [gen,'',menu,'','<p align="center">'+primaryImage+'</p>','',
-    'Tap the device to '+primaryLabel.toLowerCase()+'.','',
-    ...(screenLinks?['**Screen:** '+screenLinks,'']:[]),
-    ...(hardware?['**Hardware:** '+hardware,'']:[]),
-    ...(s.open?['<details>','<summary>Tap individual buttons on the device (experimental layout)</summary>','',
-    '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','']:[]),
-    link(s.open?'Close / lock':'Open / unlock','toggle')+' · '+link(s.power?'Power off':'Power on','power')+' · '+link('Reset','reset'),'',
-    s.open&&s.power?['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑',down:'↓',left:'←',right:'→',confirm:'A',back:'B',menu:'Menu'})[a],a)).join(' · '):'',
-    ...(reader?['','**'+reader.name+'**',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy]:[]),
-    '', '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',guideImage,'',...guideRows,'', '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','', 'Desktop: hover over linked controls for a description. Mobile: use the named controls and this numbered guide. GitHub uses state-page navigation; the diagram is a reference, not a draggable surface.','', '</details>',
-    '',root?'':'[Return to profile](../../../README.md#sms-dex)'
+  const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
+  return ['**Choose a generation:** '+gen,'',menu+' · '+position,'',
+    '<p align="center">'+primaryImage+'</p>','',
+    ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
+    ...(screenLinks?['**Explore my portfolio:** '+screenLinks,'','Choose a section above. All controls stay on GitHub; no sign-in required.','']:[]),
+    ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
+    ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
+    ...(navigation?[navigation,'']:[]),
+    [link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),link('Reset','reset')].join(' · '),'',
+    ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
+    '<details>','<summary><strong>How to use this device — annotated controls</strong></summary>','',guideImage,'',...guideRows,'',
+    '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
+    'Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.','',
+    ...(s.open&&s.power?['**Directional controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:'↑ Previous item',down:'↓ Next item',left:'← Previous section / page',right:'→ Next section / page',confirm:'Open selected',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
+    ...(s.open?['<details>','<summary>Direct artwork buttons (experimental)</summary>','','This optional layout can have gaps on narrow screens. For reliable navigation use the links above.','',
+      '<table width="100%"><tbody><tr><td align="center">'+lines.join('<br>')+'</td></tr></tbody></table>','','</details>','']:[]),
+    '</details>'
   ].join('\n');
 }
 const sources=new Map();
@@ -222,7 +234,7 @@ for(const d of manifest.devices){
   }
 }
 const rootD=manifest.devices[0],rootSource=sources.get(rootD.id);
-const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n\nAll device controls stay on GitHub. Tap the complete device to advance the selected action, or use the screen and hardware controls. No external website or issue submission.\n<!-- DEX-GALLERY:END -->';
+const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n\nExplore the portfolio with the named links above, or expand the annotated controls for the original hardware.\n<!-- DEX-GALLERY:END -->';
 const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
