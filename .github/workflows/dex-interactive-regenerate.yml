@@ -70,6 +70,15 @@ jobs:
           DEX_VIEWPORT: ${{ matrix.viewport }}
           DEX_SURFACE: candidate
           DEX_LIVE_SCOPE: smoke
+      - name: Strict full-device hotspot certification (separate from alternative)
+        if: always()
+        run: node scripts/check-dex-public-profile.mjs
+        env:
+          DEX_BRANCH: fix/profile-spacing-project-logos
+          DEX_ENGINE: ${{ matrix.engine }}
+          DEX_VIEWPORT: ${{ matrix.viewport }}
+          DEX_SURFACE: candidate
+          DEX_STRICT_ARTWORK: '1'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
