@@ -146,6 +146,7 @@ if(process.env.DEX_PLAN_ONLY==='1')process.exit(0);
 const browser=await engine.launch();
 const context=await browser.newContext({viewport:{width,height:mobile?844:900},hasTouch:mobile,colorScheme:'dark',...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage(),receipts=[],seenScreens=new Set();
+let blocked=null;
 let clickEvents=[];
 await page.exposeBinding('__dexClickReceipt',(_,event)=>{clickEvents.push(event);});
 await page.addInitScript(()=>{
@@ -176,7 +177,9 @@ async function waitArtwork(d,s,file=pathFor(d,s)){
 }
 async function visit(c,d,s){
  const response=await page.goto(c.source,{waitUntil:'domcontentloaded',timeout:45000});
- assert.ok(response&&(response.ok()||response.status()===304),'source HTTP '+response?.status());
+ const status=response?.status();
+ if(status===403||status===429){const headers=await response.allHeaders();blocked={status,url:c.source,retryAfter:headers['retry-after']||null};throw Error('GitHub access blocked HTTP '+status);}
+ assert.ok(response&&(response.ok()||status===304),'source HTTP '+status);
  await waitArtwork(d,s,c.file);
 }
 async function ensureGuide(){
@@ -205,15 +208,20 @@ async function coordinate(c){
  await loc.waitFor({state:'visible',timeout:15000});
  for(let n=0;n<4;n++){
   try{
-   const p=await loc.evaluate(async (el,{fx,fy})=>{
+   const p=await loc.evaluate(async (el,{fx,fy,isText})=>{
     el.scrollIntoView({block:'center',inline:'center',behavior:'instant'});
     await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
     if(!el.isConnected)return null;
-    const b=el.getBoundingClientRect(),x=b.left+b.width*fx,y=b.top+b.height*fy;
+    // A multiline link's union bounding box can contain blank, non-clickable space.
+    // Use an actual rendered line fragment for text only; never move artwork test points.
+    const fragments=[...el.getClientRects()].filter(r=>r.width>0&&r.height>0);
+    const b=isText?fragments.sort((a,b)=>b.width*b.height-a.width*a.height)[0]:el.getBoundingClientRect();
+    if(!b)return null;
+    const x=b.left+b.width*fx,y=b.top+b.height*fy;
     if(b.width<=0||b.height<=0||x<0||y<0||x>=innerWidth||y>=innerHeight)return null;
     const hit=document.elementFromPoint(x,y),a=hit?.closest('a');
     return {x,y,hit:a?.href||null,tag:hit?.tagName||null,insideArticle:!!a?.closest('article.markdown-body'),own:el.closest('a')?.href||null,viewport:{w:innerWidth,h:innerHeight},box:b.toJSON()};
-   },{fx,fy},{timeout:10000});
+   },{fx,fy,isText:c.selector.type==='text'},{timeout:10000});
    if(p)return p;
   }catch(e){if(n===3)throw e;}
  }
@@ -229,7 +237,7 @@ async function capture(c,stage,force=false){
 async function execute(c){
  const d=devices.find(x=>x.id===c.device),s=parseState(c.state),target=devices.find(x=>x.id===c.targetDevice);
  const r={id:c.id,device:c.device,state:c.state,label:c.label,kind:c.kind,source:c.source,expected:c.expected,status:'fail',pressed:false};
- const events=[],listen=resp=>{const u=resp.url();if(u.startsWith(repo+'/')&&!u.includes('/raw/'))events.push({url:u,status:resp.status()});};
+ const events=[],listen=resp=>{const u=resp.url(),req=resp.request();if(u.startsWith(repo+'/')&&req.isNavigationRequest()&&req.frame()===page.mainFrame())events.push({url:u,status:resp.status()});};
  const started=Date.now();
  try{
   await visit(c,d,s);r.phase='source-ready';
@@ -261,21 +269,27 @@ async function execute(c){
   assert.ok(same(page.url(),c.expected),'redirected after rendering');
   r.after=await capture(c,'after');r.status='pass';r.classification='verified';
  }catch(e){
-  r.error=String(e);r.classification??='source-or-render-or-navigation';
+  r.error=String(e);r.classification??=blocked?'github-access-blocked':'source-or-render-or-navigation';
   r.failureScreenshot=await capture(c,'failure',true);
  }finally{
   page.off('response',listen);r.actual=page.url();r.responses=events.filter(e=>e.status>=400||same(e.url,c.expected));r.elapsedMs=Date.now()-started;
-  if(r.responses.some(e=>e.status>=400)){r.status='fail';r.classification='http-error';}
+  const denied=r.responses.find(e=>e.status===403||e.status===429);
+  if(denied)blocked={status:denied.status,url:denied.url,retryAfter:null};
+  if(r.responses.some(e=>same(e.url,c.expected)&&e.status>=400)){r.status='fail';r.httpFailure=true;if(!r.classification||r.classification==='verified'||r.classification==='source-or-render-or-navigation')r.classification=denied?'github-access-blocked':'destination-http-error';}
   receipts.push(r);
   await appendFile(out+'/receipts.jsonl',JSON.stringify(r)+'\n');
   console.log('CASE '+JSON.stringify({id:r.id,device:r.device,state:r.state,label:r.label,kind:r.kind,status:r.status,pressed:r.pressed,classification:r.classification,expected:r.expected,actual:r.actual,error:r.error?.slice(0,500)}));
  }
 }
 try{
- for(const c of plan)await execute(c);
+ for(const c of plan){
+  if(blocked){console.error('ACCESS BLOCKED: '+JSON.stringify(blocked)+'; remaining cases stay unattempted.');break;}
+  await execute(c);
+  await new Promise(resolve=>setTimeout(resolve,750));
+ }
 }finally{
  await browser.close();
- const summary={sha,branch,engine:engineName,width,shard,planned:plan.length,attempted:receipts.length,actualPresses:receipts.filter(r=>r.pressed).length,passed:receipts.filter(r=>r.status==='pass').length,failed:receipts.filter(r=>r.status!=='pass').length,unattempted:plan.length-receipts.length,failures:receipts.filter(r=>r.status!=='pass').map(({id,device,state,label,classification,actual,expected,error})=>({id,device,state,label,classification,actual,expected,error}))};
+ const summary={sha,branch,engine:engineName,width,shard,planned:plan.length,attempted:receipts.length,actualPresses:receipts.filter(r=>r.pressed).length,passed:receipts.filter(r=>r.status==='pass').length,failed:receipts.filter(r=>r.status!=='pass').length,unattempted:plan.length-receipts.length,blocked,failures:receipts.filter(r=>r.status!=='pass').map(({id,device,state,label,classification,actual,expected,error})=>({id,device,state,label,classification,actual,expected,error}))};
  await writeFile(out+'/summary.json',JSON.stringify(summary,null,2));console.log('SUMMARY '+JSON.stringify({...summary,failures:summary.failures.slice(0,5)}));
 }
 assert.equal(receipts.length,plan.length,'unattempted cases');
