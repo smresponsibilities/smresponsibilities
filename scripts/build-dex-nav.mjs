@@ -106,7 +106,7 @@ function screenRegion(d,s,z){
 }
 function pagePath(d,s){return 'dex-play/pages/'+d.id+'/'+key(s)+'.md';}
 function relative(path,root){return root?path:path.replace(/^dex-play\//,'../../');}
-function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return relative(pagePath(d,s),root);}
+function makeLink(d,s,root){assert.ok(stateKeys.has(key(s)),'missing state '+key(s));return root?'/smresponsibilities/smresponsibilities/blob/main/'+pagePath(d,s):relative(pagePath(d,s),false);}
 const descriptions={
   up:'Select the previous item, wrapping to the last at the top.',
   down:'Select the next item, wrapping to the first at the bottom.',
@@ -246,7 +246,7 @@ const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
   assert.ok(!/(?:https?:\/\/|\/issues\/new|href="\/\/)/i.test(body),'external navigation '+path);
-  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
+  for(const m of body.matchAll(/href="([^"]+)"/g))assert.ok(/^(?:\/smresponsibilities\/smresponsibilities\/blob\/main\/dex-play\/pages\/|\.\.\/\.\.\/pages\/)[a-z0-9-]+\/[a-z0-9-]+\.md$/.test(m[1]),'invalid artwork link '+m[1]);
 };
 verifyInternal(gallery,'README gallery');
 for(const [path,body] of files){

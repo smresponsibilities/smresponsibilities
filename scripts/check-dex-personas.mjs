@@ -36,8 +36,12 @@ async function installFixture(context){
   // No third-party requests, including profile-hit counters, in local tests.
   if(u.origin!=='https://dex.test')return route.abort('blockedbyclient');
   const match=u.pathname.match(/^\/blob\/([a-f0-9]{40})\/(.+)$/);
-  if(!match||!allowedRefs.has(match[1]))return route.fulfill({status:404,body:'Invalid snapshot'});
-  const [,ref,encoded]=match;
+  const canonical=u.pathname.match(/^\/smresponsibilities\/smresponsibilities\/blob\/main\/(.+)$/);
+  const rootAssets=u.pathname.match(/^\/(dex-[\w./-]+|(?:profile-assets|tech-assets)\/[\w.-]+)$/);
+  const profile=u.pathname==='/smresponsibilities';
+  if(!profile&&!canonical&&!rootAssets&&(!match||!allowedRefs.has(match[1])))return route.fulfill({status:404,body:'Invalid snapshot'});
+  const ref=profile||canonical||rootAssets?candidate:match[1];
+  const encoded=profile?'README.md':canonical?canonical[1]:rootAssets?rootAssets[1]:match[2];
   const path=decodeURIComponent(encoded);
   if(path.split('/').some(x=>x==='..'||x==='.')||! /^(README\.md|dex-[\w./-]+|(?:profile-assets|tech-assets)\/[\w.-]+)$/.test(path))return route.fulfill({status:404,body:'Invalid path'});
   let data;
@@ -78,7 +82,8 @@ try{
    const record={version,ref,id,goal,width,budgetSeconds:budget,clicks:0,rendering:mode};
    const start=Date.now();
    try{
-    const response=await page.goto(repo+ref+'/README.md',{waitUntil:'domcontentloaded',timeout:60000});
+    const root=mode==='local'&&version==='after'?'https://dex.test/smresponsibilities':repo+ref+'/README.md';
+    const response=await page.goto(root,{waitUntil:'domcontentloaded',timeout:60000});
     assert.ok(response?.ok(),'HTTP '+response?.status());
     const article=readme(page);
     await article.waitFor({timeout:30000});
@@ -137,6 +142,12 @@ try{
       assert.ok(await button.getAttribute('title'),'missing action hint '+name);
      }
      assert.equal(record.generationInitiallyVisible,true,'generation menu must be visible initially');
+     const rootTargets={'About me':'red/l-0-0-0-on-open.md','Projects':'red/l-1-0-0-on-open.md','Work experience':'red/l-2-0-0-on-open.md','Achievements':'red/l-3-0-0-on-open.md','Developer Dex':'red/l-4-0-0-on-open.md','↑ Previous':'red/m-4-0-0-on-open.md','↓ Next':'red/m-1-0-0-on-open.md','Open selected':'red/l-0-0-0-on-open.md','Reset':'red/m-0-0-0-on-open.md','II':'gold/m-0-0-0-on-open.md','III':'ruby/m-0-0-0-on-open.md','IV':'diamond/m-0-0-0-on-open.md','IV-r':'heartgold/m-0-0-0-on-open.md','V':'black/m-0-0-0-on-open.md','VI':'x/m-0-0-0-on-open.md','VII':'sun-moon/m-0-0-0-on-open.md','VIII':'sword-shield/m-0-0-0-on-open.md','IX':'scarlet-violet/m-0-0-0-on-open.md','Close / lock':'red/m-0-0-0-on-closed.md','Power off':'red/m-0-0-0-off-open.md','Dex':'red/l-4-0-0-on-open.md'};
+     for(const [label,dest] of Object.entries(rootTargets)){
+      const target=article.getByRole('link',{name:label,exact:true}).first();
+      assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest,'incorrect button target '+label);
+     }
+     assert.equal(new URL(await image.locator('..').getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/red/l-0-0-0-on-open.md','incorrect primary artwork destination');
      const dexHeading=article.getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true});
      const headingBox=await measure(dexHeading);
      const switchBox=await measure(generation);
@@ -186,13 +197,18 @@ try{
     record.target=await measure(target);
     const href=await target.getAttribute('href');assert.ok(href);
     const expected=new URL(href,page.url());
-    assert.ok(expected.href.startsWith(repo+ref+'/dex-play/pages/'),'non-GitHub state target '+expected.href);
+    const expectedPrefix=version==='after'?new URL('/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/',page.url()).href:repo+ref+'/dex-play/pages/';
+    assert.ok(expected.href.startsWith(expectedPrefix),'non-GitHub state target '+expected.href);
+    const stateByGoal={'About me':'red/l-0-0-0-on-open.md','Projects':'red/l-1-0-0-on-open.md','Work experience':'red/l-2-0-0-on-open.md','Achievements':'red/l-3-0-0-on-open.md','Developer Dex':'red/l-4-0-0-on-open.md','IX':'scarlet-violet/m-0-0-0-on-open.md'};
+    assert.equal(expected.href,expectedPrefix+stateByGoal[goal],'incorrect semantic destination for '+goal);
     if(id==='accessibility'){await target.focus();await page.keyboard.press('Enter');}
     else await target.click();
     record.clicks++;
     await page.waitForURL(u=>u.pathname===expected.pathname,{timeout:30000});
     const next=readme(page);
     await next.waitFor({timeout:30000});
+    assert.equal(new URL(page.url()).pathname,expected.pathname,'redirected away from intended state');
+    if(goal!=='IX')assert.ok(await next.getByText(goal+' — choose an entry',{exact:true}).isVisible(),'wrong destination section '+goal);
     const nextImage=next.locator('img[alt*="complete device view"]').first();
     await nextImage.scrollIntoViewIfNeeded();
     await nextImage.evaluate(el=>el.decode());
