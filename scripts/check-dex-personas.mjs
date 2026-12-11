@@ -1,5 +1,7 @@
 import { chromium, firefox, webkit } from 'playwright';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import MarkdownIt from 'markdown-it';
 import assert from 'node:assert/strict';
 const engineName=process.env.DEX_ENGINE||'chromium';
 const engine={chromium,firefox,webkit}[engineName];
@@ -7,8 +9,48 @@ assert.ok(engine,'unknown browser');
 const baseline='720130b94560d07c4b6acc3963aca2d02ce1e552';
 const candidate=process.env.DEX_REF;
 assert.ok(candidate,'immutable candidate ref required');
-const repo='https://github.com/smresponsibilities/smresponsibilities/blob/';
-const out='.scratch/dex-personas/'+engineName;
+// Run deterministic browser regression against exact Git snapshots by default.
+ // Live mode is separate: GitHub can reject concurrent anonymous requests.
+const mode=process.env.DEX_PERSONA_MODE||'local';
+assert.ok(['local','live'].includes(mode),'invalid persona rendering mode');
+assert.match(candidate,/^[a-f0-9]{40}$/,'candidate must be a commit SHA');
+const repo=mode==='live'?'https://github.com/smresponsibilities/smresponsibilities/blob/':'https://dex.test/blob/';
+const md=new MarkdownIt({html:true,linkify:true});
+md.renderer.rules.heading_open=(tokens,i,options,env,self)=>{
+ const slug=tokens[i+1].content.toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu,'').replace(/\s/g,'-');
+ tokens[i].attrSet('id',slug);
+ return self.renderToken(tokens,i,options);
+};
+const css=mode==='local'?await readFile('node_modules/github-markdown-css/github-markdown.css','utf8'):'';
+const cache=new Map();
+const allowedRefs=new Set([baseline,candidate]);
+function snapshot(ref,path){
+ const key=ref+':'+path;
+ if(!cache.has(key))cache.set(key,execFileSync('git',['show',key],{maxBuffer:32*1024*1024}));
+ return cache.get(key);
+}
+if(mode==='local')for(const ref of allowedRefs)snapshot(ref,'README.md');
+async function installFixture(context){
+ await context.route('**/*',async route=>{
+  const u=new URL(route.request().url());
+  // No third-party requests, including profile-hit counters, in local tests.
+  if(u.origin!=='https://dex.test')return route.abort('blockedbyclient');
+  const match=u.pathname.match(/^\/blob\/([a-f0-9]{40})\/(.+)$/);
+  if(!match||!allowedRefs.has(match[1]))return route.fulfill({status:404,body:'Invalid snapshot'});
+  const [,ref,encoded]=match;
+  const path=decodeURIComponent(encoded);
+  if(path.split('/').some(x=>x==='..'||x==='.')||! /^(README\.md|dex-[\w./-]+)$/.test(path))return route.fulfill({status:404,body:'Invalid path'});
+  let data;
+  try{data=snapshot(ref,path);}catch{return route.fulfill({status:404,body:'Missing snapshot file'});}
+  if(path.endsWith('.md')){
+   const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>'+css+'\nbody{margin:0} .markdown-body{box-sizing:border-box;max-width:960px;margin:0 auto;padding:32px} @media(max-width:600px){.markdown-body{padding:16px}} img{max-width:100%;height:auto}</style></head><body><article class="markdown-body">'+md.render(data.toString('utf8'))+'</article></body></html>';
+   return route.fulfill({contentType:'text/html; charset=utf-8',body:html});
+  }
+  const types={svg:'image/svg+xml',png:'image/png',gif:'image/gif',webp:'image/webp',jpg:'image/jpeg',jpeg:'image/jpeg'};
+  return route.fulfill({contentType:types[path.split('.').at(-1)]||'application/octet-stream',body:data});
+ });
+}
+const out='.scratch/dex-personas/'+mode+'/'+engineName;
 await mkdir(out,{recursive:true});
 const personas=[
  ['technical-recruiter','Projects',1024,15],
@@ -31,8 +73,9 @@ try{
  for(const [version,ref] of [['before',baseline],['after',candidate]]){
   for(const [id,goal,width,budget] of personas){
    const context=await browser.newContext({viewport:{width,height:width<500?844:900},hasTouch:width<500,reducedMotion:id==='accessibility'?'reduce':'no-preference'});
+   if(mode==='local')await installFixture(context);
    const page=await context.newPage();
-   const record={version,ref,id,goal,width,budgetSeconds:budget,clicks:0};
+   const record={version,ref,id,goal,width,budgetSeconds:budget,clicks:0,rendering:mode};
    const start=Date.now();
    try{
     const response=await page.goto(repo+ref+'/README.md',{waitUntil:'domcontentloaded',timeout:60000});
@@ -41,6 +84,10 @@ try{
     await article.waitFor({timeout:30000});
     const image=article.locator('img[alt*="complete device view"]').first();
     await image.waitFor({state:'visible',timeout:30000});
+    await image.scrollIntoViewIfNeeded();
+    await image.evaluate(el=>el.decode());
+    assert.ok(await image.evaluate(el=>el.naturalWidth>0),'device art did not load');
+    await page.evaluate(()=>window.scrollTo(0,0));
     record.readyMs=Date.now()-start;
     record.firstViewport=await page.locator('body').evaluate(()=>({height:innerHeight,width:innerWidth,scrollHeight:document.documentElement.scrollHeight}));
     record.device=await measure(image);
@@ -80,7 +127,13 @@ try{
      if(id==='ai-skeptical-developer'){
       const body=await article.innerText();
       assert.ok(body.includes('Each action opens another GitHub page.'),'navigation limitation missing');
-      assert.ok(!/passionate about|cutting-edge|innovative solutions|seamlessly|tech enthusiast|skillicons/i.test(body),'generic marketing copy');
+      assert.ok(!/passionate about|cutting-edge|innovative solutions|seamlessly|tech enthusiast/i.test(body),'generic marketing copy');
+      if(mode==='local'){
+       assert.ok(await article.locator('img[alt^="Rust, Python, Java, Kotlin"]').count(),'requested tech stack icons missing');
+       const hit=article.locator('img[alt="Profile hits"]');
+       assert.equal(await hit.count(),1,'one accurately labeled hit counter required');
+       assert.ok(!(await hit.getAttribute('src')).includes('extraCount'),'manual count offset must not return');
+      }
       for(const [name,slug] of [['Clickless','clickless'],['DIYPets','diypets'],['OmniScrobbler','omniscrobbler']]){
        const link=article.getByRole('link',{name,exact:true});
        assert.ok(await link.isVisible(),'missing source '+name);
@@ -105,6 +158,10 @@ try{
     await page.waitForURL(u=>u.pathname===expected.pathname,{timeout:30000});
     const next=readme(page);
     await next.waitFor({timeout:30000});
+    const nextImage=next.locator('img[alt*="complete device view"]').first();
+    await nextImage.scrollIntoViewIfNeeded();
+    await nextImage.evaluate(el=>el.decode());
+    assert.ok(await nextImage.evaluate(el=>el.naturalWidth>0),'destination artwork did not load');
     record.firstStateMs=Date.now()-start;
     record.finalUrl=page.url();
     await page.screenshot({path:out+'/'+version+'-'+id+'-result.png'});
@@ -115,4 +172,4 @@ try{
  }
 }finally{await browser.close();}
 assert.equal(evidence.filter(x=>x.status!=='pass').length,0,JSON.stringify(evidence.filter(x=>x.status!=='pass')));
-console.log('PASS: 22 fresh browser contexts; machine timings are not human usability timings');
+console.log('PASS: 22 fresh browser contexts in '+mode+' rendering mode; machine timings are not human usability timings');
