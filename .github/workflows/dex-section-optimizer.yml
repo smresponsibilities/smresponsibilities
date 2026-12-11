@@ -4,6 +4,11 @@ on:
     branches: [fix/profile-spacing-project-logos]
     paths: ['scripts/dex-section-optimizer.mjs','scripts/check-dex-section-optimizer.mjs','scripts/check-dex-optimized-parts.mjs','.github/workflows/dex-section-optimizer.yml']
   workflow_dispatch:
+    inputs:
+      certify_candidate:
+        description: 'Require one common optimized alignment to pass all local browser configurations before candidate promotion'
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -56,3 +61,43 @@ jobs:
           name: optimized-parts-${{ matrix.engine }}
           path: .scratch/dex-optimized-parts
           include-hidden-files: true
+
+  candidate-verdict:
+    needs: [candidate, parts]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: optimized-parts-*
+          path: evidence
+      - name: Report common viable alignments and enforce explicit promotion gate
+        env:
+          CERTIFY: ${{ github.event_name == 'workflow_dispatch' && inputs.certify_candidate }}
+          OPTIMIZER: ${{ needs.candidate.result }}
+          PARTS: ${{ needs.parts.result }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          verdicts = [json.loads(p.read_text()) for p in pathlib.Path('evidence').rglob('verdict.json')]
+          engines = {v['engine']: set(v['viable']) for v in verdicts}
+          assert os.environ['OPTIMIZER'] == 'success', 'deterministic optimization did not pass'
+          assert os.environ['PARTS'] == 'success', 'component test execution failed'
+          assert len(verdicts) == 3 and set(engines) == {'chromium', 'firefox', 'webkit'}, 'missing browser verdict'
+          common = sorted(set.intersection(*engines.values()))
+          result = {'engines': {k:sorted(v) for k,v in engines.items()}, 'common': common, 'eligibleForLocalCandidatePromotion': bool(common), 'liveGitHubCertification': False}
+          pathlib.Path('candidate-verdict.json').write_text(json.dumps(result, indent=2))
+          print(json.dumps(result, indent=2))
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write('## Candidate eligibility\n\n')
+              f.write(('Common locally viable alignments: ' + ', '.join(common) if common else '**NOT ELIGIBLE FOR PROMOTION: no common passing alignment.**') + '\n\n')
+              f.write('This job reports experimental results; it does not certify actual GitHub navigation. The production native-root gate is independent and unchanged.\n')
+          if os.environ['CERTIFY'].lower() == 'true':
+              assert common, 'candidate promotion blocked'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: optimized-candidate-verdict
+          path: candidate-verdict.json
