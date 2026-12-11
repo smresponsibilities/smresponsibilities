@@ -39,7 +39,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md dex-play
           if ! git diff --cached --quiet; then
-            git commit -m "Regenerate every Dex state with explicit artwork launch"
+            git commit -m "Regenerate every Dex state with GitHub-only illustrated controls"
             git push origin HEAD:refs/heads/fix/profile-spacing-project-logos
           fi
           echo "head=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -73,6 +73,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dex-launch-${{ matrix.engine }}-${{ matrix.viewport }}
+          name: dex-native-${{ matrix.engine }}-${{ matrix.viewport }}
           path: .scratch/dex-profile-live
           include-hidden-files: true
