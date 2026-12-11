@@ -173,26 +173,15 @@ function devicePage(d,s,root,rows,original,guide){
       else{body=original;if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}}
       const path=art(svg(box,body));
       const tip=action?label+': '+explain(action,s):'';
-      const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*94).toFixed(5)+'%" align="top" alt="'+esc(tip)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
+      const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*99.99).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
       images.push('<a href="'+makeLink(d,action?next(s,action):s,root)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>'+image+'</a>');
     }
     lines.push(images.join(''));
   }
-  // Provisional native alternative: keep the full art intact; independently linked
-  // original screen/control crops are explicit controls, not simulated hotspots.
-  // The actual-device coordinate acceptance gate is separate and must not be waived.
-  const illustrated=(box,body,label,action,width)=>'<a href="'+makeLink(d,next(s,action),root)+'" title="'+esc(explain(action,s))+'"><img src="'+relative(art(svg(box,body)),root)+'" width="'+width+'" align="middle" alt="Dex control: '+esc(label)+'"></a>';
-  const panel=[];
-  if(s.open){
-    for(const z of screenRegions(d)){
-      const v=screenRegion(d,s,z);
-      if(v.action)panel.push(illustrated(z,v.body,'Screen '+v.action+' '+v.label,v.action,z.kind==='row'?'260':'125'));
-    }
-    for(const c of d.controls){
-      if(s.power||c.action==='power')panel.push(illustrated(c,original,c.label,c.action,'56'));
-    }
-  }
-  const illustratedPanel=panel.length?['**Illustrated controls (separate from the preview):**','',...panel.map(a=>'<p>'+a+'</p>'),'']:[];
+  // GitHub preserves sub and div; the inner block inherits zero line-height.
+  // This removes the browser's minimum 24px line strut without custom CSS.
+  // Adjacent images share the same source-space scale; 0.01% slack prevents wrapping.
+  const assembly='<div><sub><div align="center">'+lines.join('<br>')+'</div></sub></div>';
   const menu='**'+d.region+' · '+d.games+'**';
   const info=screen(s,d);
   const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
@@ -209,9 +198,7 @@ function devicePage(d,s,root,rows,original,guide){
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
-    '<p align="center">'+(s.open&&s.power?'<a href="'+makeLink(d,s,root)+'" title="Device preview — separate illustrated controls below">'+wholeImage+'</a>':primaryImage)+'</p>','',
-    ...(s.open&&s.power?['The intact artwork is a preview, not a multi-hotspot control. Use the individually linked illustrated controls below; all stay on GitHub.','']:[]),
-    ...illustratedPanel,
+    ...(s.open?[assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
