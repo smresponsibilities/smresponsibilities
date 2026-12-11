@@ -1,0 +1,55 @@
+# SM’S DEX — optimized review
+
+[Compare versions](../../README.md) · [Same state in original](../../../dex-play/pages/black/l-4-1-0-on-open.md)
+
+Experimental candidate; 33 → 30 pieces. Browser acceptance remains pending.
+
+**Choose a generation:** [I](../red/l-4-1-0-on-open.md) · [II](../gold/l-4-1-0-on-open.md) · [III](../ruby/l-4-1-0-on-open.md) · [IV](../diamond/l-4-1-0-on-open.md) · [IV-r](../heartgold/l-4-1-0-on-open.md) · **V** · [VI](../x/l-4-1-0-on-open.md) · [VII](../sun-moon/l-4-1-0-on-open.md) · [VIII](../sword-shield/l-4-1-0-on-open.md) · [IX](../scarlet-violet/l-4-1-0-on-open.md)
+
+**Unova · Black / White** · Developer Dex
+
+<!-- DEX-REFERENCE: dex-play/art/ede514b898735f991f310424.svg -->
+<!-- DEX-RASTER-REFERENCE: dex-play/raster/67b16e8e6c5c6d8c1554a232.png -->
+<div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/fbef50609dc69e7d42402ea1-0-0-940-102.png" width="97.0000000%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/1858b4d7d02854c5fcc1dc8f-0-102-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="m-4-0-0-on-open.md"><img src="../../../dex-play/tiles/bb12935a57c303f5e277db82-310-102-320-26.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen menu DEX"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/ad0de575f9f6ec7493db8030-630-102-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/04267d972088b598214e042b-0-128-310-25.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-0-0-on-open.md"><img src="../../../dex-play/tiles/53cd623913aebb39d8b80546-310-128-320-25.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen row:0 001 · SHIVAM"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/1d06e02d4e3b79f9be130df9-630-128-310-25.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/44d87c5e30c7313536e24802-0-153-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-1-0-on-open.md"><img src="../../../dex-play/tiles/7986aa23874722a28d415cd7-310-153-320-26.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen row:1 › 002 · RIYASAINII448"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/0444b2215a99456cc88457d7-630-153-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/572276e9d2b16dd24384c102-0-179-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-2-0-on-open.md"><img src="../../../dex-play/tiles/d05bbf4126b51ffcf15239f4-310-179-320-26.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen row:2 003 · NITISHMEHAN"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/84e50854c685fad222f2d5f9-630-179-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/323b7db98302efa433d91231-0-205-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-3-0-on-open.md"><img src="../../../dex-play/tiles/255ced4a168924c0f04a4b31-310-205-320-26.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen row:3 004 · SHIVAMBAJPAI04"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/dadc2592ba97b9d32e724f7a-630-205-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/563e9850dd30d9a50c6aadef-0-231-310-25.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-4-0-on-open.md"><img src="../../../dex-play/tiles/28552212f192542d81b7a4a4-310-231-320-25.png" width="33.0212766%" align="bottom" alt="Dex tile: Screen row:4 005 · ANMOL0127"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/dded51dcd24c3cd597e14039-630-231-310-25.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/068c1f627fe8b6a46295187a-0-256-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a><a href="m-4-0-0-on-open.md"><img src="../../../dex-play/tiles/b326c9f0af50821bd7b9abe5-310-256-160-26.png" width="16.5106383%" align="bottom" alt="Dex tile: Screen back ‹ BACK"></a><a href="m-4-0-0-on-open.md"><img src="../../../dex-play/tiles/17ca9fcd1f82578ea4d33ce4-470-256-160-26.png" width="16.5106383%" align="bottom" alt="Dex tile: Screen menu DEX"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/025922abe36476f9e6acc9c3-630-256-310-26.png" width="31.9893617%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/7edabd1af773336bb3390ac7-0-282-940-96.png" width="97.0000000%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/81e0205d155ca86f10effde6-0-378-667-136.png" width="68.8287234%" align="bottom" alt="Dex tile: Decorative"></a><a href="l-4-1-0-off-open.md"><img src="../../../dex-play/tiles/d7c77b02e4ecce67238e2629-667-378-24-136.png" width="2.4765957%" align="bottom" alt="Dex tile: Hardware green-side Toggle power"></a><a href="l-4-1-0-on-open.md"><img src="../../../dex-play/tiles/c63b87768b882db9bc1f07bf-691-378-249-136.png" width="25.6946809%" align="bottom" alt="Dex tile: Decorative"></a></div><div align="center"><a href="l-4-1-0-on-open.md"><img src="../../tiles/c92c7a36f5f2903ecade19ab-0-514-429-246.png" width="44.2691489%" align="bottom" alt="Dex tile: Decorative"></a><a href="d-4-1-0-on-open.md"><img src="../../tiles/afe541b98df04c04a793e4e1-429-514-83-246.png" width="8.5648936%" align="bottom" alt="Dex tile: Hardware centre-round Open entry"></a><a href="l-4-1-0-on-open.md"><img src="../../tiles/24858be605c713ccc23dd8d9-512-514-428-246.png" width="44.1659574%" align="bottom" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
+
+**Developer Dex — choose an entry**
+
+- [001 · SHIVAM](d-4-0-0-on-open.md "Open this entry and read its description.")
+- [002 · RIYASAINII448](d-4-1-0-on-open.md "Open this entry and read its description.")
+- [003 · NITISHMEHAN](d-4-2-0-on-open.md "Open this entry and read its description.")
+- [004 · SHIVAMBAJPAI04](d-4-3-0-on-open.md "Open this entry and read its description.")
+- [005 · ANMOL0127](d-4-4-0-on-open.md "Open this entry and read its description.")
+- [006 · SANYA0312](d-4-5-0-on-open.md "Open this entry and read its description.")
+- [007 · ABHINAVGUPTA-012](d-4-6-0-on-open.md "Open this entry and read its description.")
+- [008 · PULKITGXRG](d-4-7-0-on-open.md "Open this entry and read its description.")
+- [009 · MRJD-BYTE](d-4-8-0-on-open.md "Open this entry and read its description.")
+- [010 · THARUKESH288](d-4-9-0-on-open.md "Open this entry and read its description.")
+- [011 · MOHIT-JPG-DOT](d-4-10-0-on-open.md "Open this entry and read its description.")
+- [PUBLIC ROSTER](d-4-11-0-on-open.md "Open this entry and read its description.")
+
+[Back to menu](m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](m-4-0-0-on-open.md "Return to the five-section main menu.")
+
+**Controls:** [↑ Previous](l-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](l-4-2-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](d-4-1-0-on-open.md "Open the selected entry.") · [Reset](m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+
+[Close / lock](l-4-1-0-on-closed.md "Close or lock the device; keep the selection.") · [Power off](l-4-1-0-off-open.md "Turn the screen off; keep the current selection.")
+
+[Return to GitHub profile](../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+<img src="../../../dex-play/art/6da412fd31b41a0f32306b6c.svg" width="100%" alt="Numbered diagram of Unova Pokédex: 1 is the screen; 2 is Open entry; 3 is Toggle power">
+
+| # | Control | What it does |
+| --- | --- | --- |
+| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
+| 2 | [Open entry](d-4-1-0-on-open.md "Open the selected entry.") | Open the selected section or entry. |
+| 3 | [Toggle power](l-4-1-0-off-open.md "Turn the screen off; keep the current selection.") | Turn the screen on or off without losing the selected entry. |
+
+**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+
+Each press opens a new GitHub page.
+
+**Directional controls:** [↑ Previous item](l-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next item](l-4-2-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [← Previous section / page](l-3-0-0-on-open.md "Previous section in menus; switch detail pages inside an entry.") · [→ Next section / page](l-0-0-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Open selected](d-4-1-0-on-open.md "Open the selected entry.") · [Back](m-4-0-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](m-4-0-0-on-open.md "Return to the five-section main menu.")
+
+</details>
