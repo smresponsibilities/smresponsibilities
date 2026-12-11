@@ -11,9 +11,9 @@ const engine={chromium,firefox,webkit}[engineName];
 const browser=await engine.launch(),context=await browser.newContext({viewport:{width:mobile?390:1280,height:mobile?844:900},hasTouch:mobile,...(mobile&&engineName!=='firefox'?{isMobile:true,deviceScaleFactor:2}:{})});
 const page=await context.newPage(),out='.scratch/dex-nested',results=[];
 await mkdir(out,{recursive:true});
-const surface='table:has(img), img[alt*="complete device view"]';
+const surface='img[alt^="Dex tile:"], img[alt*="complete device view"]';
 const article=()=>page.locator('article.markdown-body:visible').filter({has:page.locator(surface)}).first();
-const tile=spec=>article().locator('table:has(img) img').nth(spec.index);
+const tile=spec=>article().locator('div > sub > div img[alt^="Dex tile:"]').nth(spec.index);
 const text=label=>article().getByRole('link',{name:label,exact:true}).first();
 const normalize=u=>decodeURI(new URL(u).pathname)+new URL(u).hash;
 const cache=new Map();
@@ -32,7 +32,7 @@ async function verify(dev,s){
  const result=await (await page.waitForFunction(async ({marker,open,device})=>{
   for(const a of document.querySelectorAll('article.markdown-body')){
    if(!a.innerText.includes(marker)||!a.innerText.includes(device))continue;
-   const images=open?[...a.querySelectorAll('table:has(img) img')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
+   const images=open?[...a.querySelectorAll('div > sub > div img[alt^="Dex tile:"]')]:[...a.querySelectorAll('img[alt*="complete device view"]')];
    if(!images.length||images.some(i=>!i.isConnected||!i.getBoundingClientRect().width))continue;
    const first=images.find(i=>i.title)||images[0];
    first.scrollIntoView({block:'center',inline:'nearest'});
@@ -57,7 +57,7 @@ async function execute(start,label,locator,expected,check){
   // Click the actual image center, and ensure a different link/overlay does not receive the pointer.
   record.targetBox=await loc.boundingBox();
   assert.ok(record.targetBox?.width>0&&record.targetBox?.height>0,'zero-size control');
-  await loc.click({timeout:15000});
+  if(mobile)await loc.tap({timeout:15000});else await loc.click({timeout:15000});
   await page.waitForURL(u=>normalize(u.href)===normalize(expected),{timeout:30000});
   record.renderedState=await check();
   assert.equal(normalize(page.url()),normalize(expected));
@@ -142,7 +142,7 @@ try{
   await go(url(d,s),'Switch '+d.generation+' → '+target.generation+' '+key(s),()=>text(target.generation),target,s);
  // Return link tested from a nested detail.
  await execute(url(d,{...initial,mode:'d',section:3}),'Return to GitHub profile',()=>text('Return to GitHub profile'),repo+'/blob/'+branch+'/README.md#sms-dex',async()=>{
-  await article().getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true}).waitFor();
+  await article().getByRole('heading',{name:"SM'S DEX",exact:true}).waitFor();
   return {heading:'SM’S DEX',hash:new URL(page.url()).hash};
  });
 }finally{await browser.close();await writeFile(out+'/results.json',JSON.stringify(results,null,2));}
