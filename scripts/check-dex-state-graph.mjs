@@ -13,7 +13,7 @@ const local=(file,link)=>{
  const [p,hash]=link.split('#');
  return relative(process.cwd(),resolve(dirname(file),p))+(hash?'#'+hash:'');
 };
-const checkedCrops=new Set(),pngCache=new Map();
+const checkedCrops=new Set(),checkedMasters=new Set(),pngCache=new Map();
 async function loadPng(path){
  if(!pngCache.has(path)){
   if(pngCache.size>=80)pngCache.delete(pngCache.keys().next().value);
@@ -26,6 +26,11 @@ async function auditMaster(file,body,d,s,slices){
  assert.ok(reference&&masterPath,'missing master references '+file);
  await access(reference);
  assert.ok(/^dex-play\/raster\/[a-f0-9]{24}\.png$/.test(masterPath),'invalid master path '+file);
+ if(!checkedMasters.has(masterPath)){
+  const bytes=await readFile(masterPath);
+  assert.equal(createHash('sha256').update(bytes).digest('hex').slice(0,24),masterPath.split('/').at(-1).slice(0,24),'master content hash mismatch '+file);
+  checkedMasters.add(masterPath);
+ }
  const master=await loadPng(masterPath);
  assert.equal(master.width,d.width*2);assert.equal(master.height,d.height*2);
  for(const sp of slices){
@@ -82,7 +87,7 @@ try{
  const body=md.match(/<!-- DEX-GALLERY:START -->([\s\S]*?)<!-- DEX-GALLERY:END -->/)[1];
  totals.push({device:'root',states:1,...await audit(file,body,devices[0],initial,true)});
 }catch(e){failures.push({file:'README.md',error:String(e)});}
-const report={expectedStates:known.size,attempted:checked.size,masterCropPairs:checkedCrops.size,totals,failures};
+const report={expectedStates:known.size,attempted:checked.size,masterCropPairs:checkedCrops.size,uniqueMasters:checkedMasters.size,totals,failures};
 await writeFile(out+'/results.json',JSON.stringify(report,null,2));
 console.log(JSON.stringify({...report,failures:failures.slice(0,20)},null,2));
 assert.equal(failures.length,0,'nested state/anchor failures');
