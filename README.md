@@ -1,4 +1,8 @@
-# Shivam Mahajan [![Profile hits](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20hits&color=dc4056)](https://github.com/smresponsibilities)
+# Shivam Mahajan
+
+<!-- Optional profile hit counter (disabled: requests are not unique human visitors).
+[![Profile hits](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20hits&color=dc4056)](https://github.com/smresponsibilities)
+-->
 
 I make everything from desktop tools and browser extensions to mobile apps, websites and data pipelines. My last role was a Technology Apprentice at Morgan Stanley, working on a CIAM data warehouse with Kafka, PySpark and Snowflake.
 
