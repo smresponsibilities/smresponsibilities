@@ -2,6 +2,8 @@ import {readFile,writeFile,mkdir,rm,readdir} from 'node:fs/promises';
 import {dirname} from 'node:path';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import {PNG} from 'pngjs';
 import {sections,initial,reduce} from './dex-content.mjs';
 
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -34,9 +36,57 @@ function next(s,action){
   return canonical({...reduce(s,action),open:s.open});
 }
 const files=new Map();
-const output=(path,content)=>{const prior=files.get(path);if(prior!==undefined&&prior!==content)throw Error('hash collision '+path);files.set(path,content);return path;};
+const output=(path,content)=>{const prior=files.get(path);if(prior!==undefined){assert.ok(Buffer.isBuffer(prior)&&Buffer.isBuffer(content)?prior.equals(content):prior===content,'hash collision '+path);return path;}files.set(path,content);return path;};
 const art=(svg)=>output('dex-play/art/'+hash(svg)+'.svg',svg);
 const svg=(box,body)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+box.w+'" height="'+box.h+'" viewBox="'+[box.x,box.y,box.w,box.h].join(' ')+'">'+body+'</svg>';
+// Paint the complete canonical SVG once in a real browser, at 2x density.
+ // Never render independent SVG viewports: Safari can shift/clamp their painted content
+ // even when the surrounding DOM rectangles match perfectly.
+const rasterScale=2,rasterCache=new Map(),rawCropCache=new Map();
+let rasterBrowser,rasterPage;
+const boxKey=b=>[b.x,b.y,b.w,b.h].join('-');
+async function rasterMaster(d,whole,rows){
+  if(rasterCache.has(whole))return rasterCache.get(whole);
+  if(!rasterPage){
+    rasterBrowser=await chromium.launch({headless:true,...(process.env.DEX_CHROMIUM_EXECUTABLE?{executablePath:process.env.DEX_CHROMIUM_EXECUTABLE}:{})});
+    rasterPage=await rasterBrowser.newPage();
+  }
+  const canonicalSvg=files.get(whole);
+  assert.equal(typeof canonicalSvg,'string');
+  const width=d.width*rasterScale,height=d.height*rasterScale;
+  const hiDpi=canonicalSvg.replace(/^<svg\b[^>]*>/,tag=>tag.replace(/\bwidth="[^"]+"/,'width="'+width+'"').replace(/\bheight="[^"]+"/,'height="'+height+'"'));
+  const encoded=await rasterPage.evaluate(async ({svg,width,height})=>{
+    const image=new Image();
+    image.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+    await image.decode();
+    if(image.naturalWidth!==width||image.naturalHeight!==height)throw Error('incorrect canonical render size '+image.naturalWidth+'×'+image.naturalHeight);
+    const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;
+    const ctx=canvas.getContext('2d');ctx.drawImage(image,0,0,width,height);
+    return canvas.toDataURL('image/png').split(',')[1];
+  },{svg:hiDpi,width,height});
+  const bytes=Buffer.from(encoded,'base64'),master=PNG.sync.read(bytes);
+  assert.equal(master.width,width);assert.equal(master.height,height);
+  const masterPath=output('dex-play/raster/'+hash(bytes)+'.png',bytes),tiles=new Map();
+  for(const b of rows.flat()){
+    const x=b.x*rasterScale,y=b.y*rasterScale,w=b.w*rasterScale,h=b.h*rasterScale;
+    const crop=new PNG({width:w,height:h});
+    for(let row=0;row<h;row++){
+      const offset=((y+row)*width+x)*4;
+      master.data.copy(crop.data,row*w*4,offset,offset+w*4);
+    }
+    const pixelKey=hash(crop.data)+'-'+boxKey(b);
+    let path=rawCropCache.get(pixelKey);
+    if(!path){
+      const png=PNG.sync.write(crop,{colorType:6,inputColorType:6,inputHasAlpha:true,deflateLevel:9});
+      path=output('dex-play/tiles/'+hash(png)+'-'+boxKey(b)+'.png',png);
+      rawCropCache.set(pixelKey,path);
+    }
+    tiles.set(boxKey(b),path);
+  }
+  const result={masterPath,tiles};
+  rasterCache.set(whole,result);
+  return result;
+}
 const text=(x,y,v,size,fill='#d9f3df')=>'<text x="'+x+'" y="'+y+'" font-family="monospace" font-size="'+size+'" fill="'+fill+'">'+esc(v)+'</text>';
 const rect=(x,y,w,h,fill)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>';
 const overlaps=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
@@ -201,24 +251,24 @@ function annotatedGuide(d,original){
   }).join('');
   return art(svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,base,z).body).join('')+markup));
 }
-function devicePage(d,s,root,rows,original,guide){
+async function devicePage(d,s,root,rows,original,guide){
   const link=(label,action)=>'['+label+']('+makeLink(d,next(s,action),root)+' "'+explain(action,s)+'")';
   const gen=manifest.devices.map(g=>g.id===d.id?'**'+g.generation+'**':'['+g.generation+']('+makeLink(g,s,root)+')').join(' · ');
   const lines=[];
-  const main=d.screens.find(v=>v.role==='main');
   const master=original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('');
   const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},master));
+  const raster=s.open?await rasterMaster(d,whole,rows):null;
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
   const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
   const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
   const primaryImage='<a href="'+makeLink(d,next(s,primaryAction),root)+'" title="'+esc(primaryLabel+': '+explain(primaryAction,s))+'">'+wholeImage+'</a>';
-  for(const row of rows){
+  if(s.open)for(const row of rows){
     const images=[];
     for(const box of row){
-      const z=box.z,body=overlaps(box,main)?master:original;let action=null,label='';
+      const z=box.z;let action=null,label='';
       if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);action=v.action;label=v.label;}
       else if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}
-      const path=art(svg(box,body));
+      const path=raster.tiles.get(boxKey(box));assert.ok(path,'missing master crop '+d.id+' '+boxKey(box));
       const tip=action?label+': '+explain(action,s):'';
       const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*97).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
       images.push('<a href="'+makeLink(d,action?next(s,action):s,root)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>'+image+'</a>');
@@ -245,7 +295,7 @@ function devicePage(d,s,root,rows,original,guide){
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
-    ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
+    ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
@@ -277,20 +327,24 @@ for(const d of manifest.devices){
   const original=backing+inner;
   sources.set(d.id,{original,rows:layout(d),guide:annotatedGuide(d,original)});
 }
-for(const d of manifest.devices){
-  const {rows,original,guide}=sources.get(d.id);
-  for(const s of states){
-    const path=pagePath(d,s);
-    output(path,'# SM’S DEX\n\n'+devicePage(d,s,false,rows,original,guide)+'\n');
+let gallery;
+try{
+  for(const d of manifest.devices){
+    const {rows,original,guide}=sources.get(d.id);
+    for(const s of states){
+      const path=pagePath(d,s);
+      output(path,'# SM’S DEX\n\n'+await devicePage(d,s,false,rows,original,guide)+'\n');
+    }
+    console.log('Rendered '+d.id+' — '+rasterCache.size+' unique master images so far');
   }
-}
-const rootD=manifest.devices[0],rootSource=sources.get(rootD.id);
-const gallery='<!-- DEX-GALLERY:START -->\n'+devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n<!-- DEX-GALLERY:END -->';
+  const rootD=manifest.devices[0],rootSource=sources.get(rootD.id);
+  gallery='<!-- DEX-GALLERY:START -->\n'+await devicePage(rootD,base,true,rootSource.rows,rootSource.original,rootSource.guide)+'\n<!-- DEX-GALLERY:END -->';
+}finally{await rasterBrowser?.close();}
 const readme=await readFile('README.md','utf8');
 const pattern=/<!-- DEX-GALLERY:START -->[\s\S]*?<!-- DEX-GALLERY:END -->/;
 assert.ok(pattern.test(readme));
 const nextReadme=readme.replace(/\[Play the interactive Pokédex on my portfolio\]\(https:\/\/shivammahajan\.com\/\)\n\nTap the device to open the interactive portfolio\. GitHub section links also work without leaving GitHub\.\n\n/,'').replace(pattern,()=>gallery);
-const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length};
+const summary={devices:manifest.devices.length,closedPoses:closedImages.size,hardware:manifest.devices.reduce((n,d)=>n+d.controls.length,0),statesPerDevice:states.length,pages:manifest.devices.length*states.length,art:files.size-manifest.devices.length*states.length,rasterMasters:rasterCache.size,rasterTiles:rawCropCache.size};
 const verifyInternal=(body,path)=>{
   assert.ok(body.includes('Button guide'),'missing human guide '+path);
   assert.ok(body.includes('Numbered diagram of '),'missing annotated artwork '+path);
@@ -311,7 +365,7 @@ assert.equal(summary.hardware,47);
 const check=process.argv.includes('--check');
 if(check){
   assert.equal(readme,nextReadme,'README stale');
-  for(const [path,body] of files)assert.equal(await readFile(path,'utf8'),body,'stale '+path);
+  for(const [path,body] of files){if(Buffer.isBuffer(body))assert.ok((await readFile(path)).equals(body),'stale binary '+path);else assert.equal(await readFile(path,'utf8'),body,'stale '+path);}
 }else{
   await rm('dex-play',{recursive:true,force:true});
   for(const [path,body] of files){await mkdir(dirname(path),{recursive:true});await writeFile(path,body);}
