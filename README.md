@@ -82,9 +82,9 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 
 <!-- DEX-MOTION:START -->
 <details open>
-<summary>All ten Pokédex designs in motion</summary>
+<summary>Original Pokédex preview</summary>
 
-<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-motion.gif" width="480" alt="Original Pokédex opening and generation animation"></picture></p>
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="480" alt="Original animated Pokédex preview — nine generations"></picture></p>
 
 </details>
 <!-- DEX-MOTION:END -->

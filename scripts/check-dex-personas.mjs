@@ -67,13 +67,14 @@ try{
       assert.ok(await button.getAttribute('title'),'missing action hint '+name);
      }
      assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
-     const motion=article.getByText('All ten Pokédex designs in motion',{exact:true});
-     const gif=article.locator('img[alt="Original Pokédex opening and generation animation"]').first();
+     const motion=article.getByText('Original Pokédex preview',{exact:true});
+     const gif=article.locator('img[alt="Original animated Pokédex preview — nine generations"]').first();
      assert.equal(await motion.evaluate(e=>e.closest('details')?.open),true,'embedded motion should be visible initially');
      await gif.scrollIntoViewIfNeeded();
-     await page.waitForFunction(()=>[...document.querySelectorAll('article.markdown-body img[alt="Original Pokédex opening and generation animation"]')].some(e=>e.isConnected&&e.complete&&e.naturalWidth>0&&e.getBoundingClientRect().width>0),null,{timeout:30000});
+     await page.waitForFunction(()=>[...document.querySelectorAll('article.markdown-body img[alt="Original animated Pokédex preview — nine generations"]')].some(e=>e.isConnected&&e.complete&&e.naturalWidth>0&&e.getBoundingClientRect().width>0),null,{timeout:30000});
      record.motion=await gif.evaluate(e=>({src:e.currentSrc,width:e.getBoundingClientRect().width,naturalWidth:e.naturalWidth}));
      assert.ok(record.motion.width<=481,'motion preview exceeds secondary visual size');
+     if(id!=='accessibility')assert.ok(/dex-preview\.svg/.test(record.motion.src),'original animated SVG not displayed '+record.motion.src);
      if(id==='accessibility')assert.ok(/dex-preview\.png/.test(record.motion.src),'reduced-motion fallback missing '+record.motion.src);
      await motion.click();
      assert.equal(await motion.evaluate(e=>e.closest('details')?.open),false,'motion cannot be hidden');
