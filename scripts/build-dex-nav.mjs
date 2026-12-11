@@ -175,7 +175,7 @@ function screen(s,d){
   const main=d.screens.find(v=>v.role==='main'),sec=sections[s.section],item=sec.items[s.item];
   const size=Math.min(20,main.h/9,main.w/19),cap=Math.max(10,Math.floor((main.w-12)/(size*.62)));
   const rowLabels=[],rowActions=[];
-  const title=s.mode==='menu'?'MAIN MENU':sec.name;
+  const title=s.mode==='menu'?'MAIN MENU':s.mode==='list'?sec.name+' '+(s.item+1)+'/'+sec.items.length:sec.name;
   if(s.mode==='menu'){for(const [i,v] of sections.entries()){rowLabels.push((i===s.section?'› ':'  ')+v.name);rowActions.push('row:'+i);}}
   else if(s.mode==='list'){
     const start=Math.max(0,Math.min(s.item-2,sec.items.length-5));
@@ -283,7 +283,7 @@ async function devicePage(d,s,root,rows,original,guide){
   const info=screen(s,d);
   const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
   const screenLinks=s.open&&s.power&&s.mode==='menu'?friendly.map((label,i)=>link(label,'row:'+i)).join(' · '):'';
-  const entries=s.open&&s.power&&s.mode==='list'?sections[s.section].items.map((item,i)=>'- '+link(item.name,'row:'+i)).join('\n'):'';
+  const entries=s.open&&s.power&&s.mode==='list'?sections[s.section].items.map((item,i)=>'- '+(i===s.item?'**Selected:** ':'')+link(item.name,'row:'+i)).join('\n'):'';
   const navigation=s.open&&s.power?[
     ...(s.mode==='detail'?[link(s.page?'Description':'Facts','right'),link('Back to entries','back')]:[]),
     ...(s.mode==='list'?[link('Back to menu','back')]:[]),
@@ -298,7 +298,7 @@ async function devicePage(d,s,root,rows,original,guide){
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
-    ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
+    ...(entries?['**'+friendly[s.section]+' — choose an entry**','', 'Selected '+(s.item+1)+' of '+sections[s.section].items.length+'. Previous / Next moves the five-row viewport; every entry is linked below.','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),

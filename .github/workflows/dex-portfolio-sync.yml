@@ -1,0 +1,81 @@
+name: Sync approved portfolio into original GitHub Dex
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/dex-sync/portfolio.json'
+      - '.github/workflows/dex-portfolio-sync.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: original-dex-portfolio-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.repository == 'smresponsibilities/smresponsibilities' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: smresponsibilities/smresponsibilities.github.io
+          ref: main
+          path: .scratch/portfolio-approved
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify notification and synchronize approved content
+        run: |
+          set -euo pipefail
+          source=.scratch/portfolio-approved
+          node scripts/verify-dex-portfolio-signal.mjs "$source"
+          sha=$(git -C "$source" rev-parse HEAD)
+          node scripts/sync-dex-expanded-content.mjs "$source" "$sha"
+          node scripts/check-dex-expanded-content.mjs "$source"
+      - name: Determine whether original rendering needs refreshing
+        id: changed
+        run: |
+          if git diff --quiet -- scripts/dex-content.mjs; then
+            echo "render=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "render=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.changed.outputs.render == 'true'
+        run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - if: steps.changed.outputs.render == 'true'
+        run: npx playwright install --with-deps chromium
+      - if: steps.changed.outputs.render == 'true'
+        run: node scripts/build-dex-nav.mjs
+      - if: steps.changed.outputs.render == 'true'
+        run: node scripts/check-dex-state-graph.mjs
+      - name: Publish only validated original Dex content
+        if: steps.changed.outputs.render == 'true'
+        run: |
+          set -euo pipefail
+          cp .scratch/dex-expanded/crosswalk.json docs/dex-content-crosswalk.json
+          cp .scratch/dex-graph/results.json docs/dex-original-graph.json
+          git add README.md dex-play scripts/dex-content.mjs docs/dex-content-crosswalk.json docs/dex-original-graph.json
+          git diff --cached --name-only | awk '!/^(README\.md|dex-play\/|scripts\/dex-content\.mjs|docs\/dex-content-crosswalk\.json|docs\/dex-original-graph\.json)$/ && !/^dex-play\// {bad=1} END {exit bad}'
+          git diff --exit-code -- dex-assets dex-motion.gif dex-preview.png dex-preview.svg profile-assets tech-assets
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync approved portfolio content in original Dex'
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-dex-sync-evidence
+          path: |
+            .scratch/dex-expanded
+            .scratch/dex-graph
+          include-hidden-files: true
