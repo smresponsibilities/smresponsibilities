@@ -49,25 +49,71 @@ function screenRegions(d){
   return regions;
 }
 function layout(d){
+  // Integer boundaries and mobile-safe bands. Artwork and hit regions are independent:
+  // every crop is cut from the same master composition, never repainted.
+  const min=24,main=d.screens.find(s=>s.role==='main');
   const screen=screenRegions(d),hardware=d.controls.map(c=>({...c,kind:'hardware'}));
-  const zones=[...screen,...hardware];
-  const ys=[...new Set([0,d.height,...zones.flatMap(z=>[z.y,z.y+z.h])])].sort((a,b)=>a-b);
+  const cy=c=>c.y+c.h/2,cx=c=>c.x+c.w/2;
+  const overlapX=(a,b)=>a.x<b.x+b.w&&b.x<a.x+a.w;
+  const screenY=Array.from({length:8},(_,i)=>Math.round(main.y+main.h*i/7));
+  function outside(lo,hi){
+    if(hi<=lo)return [];
+    const list=hardware.filter(c=>cy(c)>=lo&&cy(c)<hi).sort((a,b)=>cy(a)-cy(b));
+    const groups=[];
+    for(const c of list){
+      const g=groups.at(-1);
+      if(!g||cy(c)-cy(g[0])>30||g.some(a=>overlapX(a,c)))groups.push([c]);else g.push(c);
+    }
+    const cuts=[lo,hi];
+    for(let i=1;i<groups.length;i++){
+      const left=groups[i-1],right=groups[i],l=Math.max(...left.map(cy)),r=Math.min(...right.map(cy));
+      const conflicts=left.flatMap(a=>right.filter(b=>overlapX(a,b)).map(b=>[a.y+a.h,b.y]));
+      let cut=(l+r)/2;
+      if(conflicts.length){
+        const lower=Math.max(l,...conflicts.map(p=>p[0])),upper=Math.min(r,...conflicts.map(p=>p[1]));
+        if(lower<=upper)cut=(lower+upper)/2;
+      }
+      cuts.push(Math.round(cut));
+    }
+    if(list.length){
+      const first=Math.round(Math.min(...groups[0].map(c=>c.y)));
+      const last=Math.round(Math.max(...groups.at(-1).map(c=>c.y+c.h)));
+      if(first-lo>=min&&cy(list[0])-first>=min/2)cuts.push(first);
+      if(hi-last>=min&&last-cy(list.at(-1))>=min/2)cuts.push(last);
+    }
+    return [...new Set(cuts)].sort((a,b)=>a-b);
+  }
+  const ys=[...new Set([...outside(0,screenY[0]),...screenY,...outside(screenY[7],d.height)])].sort((a,b)=>a-b);
   const rows=[];
   for(let i=0;i<ys.length-1;i++){
-    const y=ys[i],h=ys[i+1]-y;if(h<1e-6)continue;
-    const active=zones.filter(z=>z.y<y+h-1e-6&&z.y+z.h>y+1e-6);
-    const xs=[...new Set([0,d.width,...active.flatMap(z=>[z.x,z.x+z.w])])].sort((a,b)=>a-b);
-    const row=[];
-    for(let j=0;j<xs.length-1;j++){
-      const x=xs[j],w=xs[j+1]-x;if(w<1e-6)continue;
-      const box={x,y,w,h},z=active.find(z=>within(box,z));
-      row.push({...box,z});
+    const y=ys[i],h=ys[i+1]-y;
+    const active=screen.filter(z=>cy(z)>=y&&cy(z)<y+h);
+    const candidates=hardware.filter(z=>z.y<y+h&&z.y+z.h>y).sort((a,b)=>Number(cy(b)>=y&&cy(b)<y+h)-Number(cy(a)>=y&&cy(a)<y+h)||Math.abs(cy(a)-(y+h/2))-Math.abs(cy(b)-(y+h/2)));
+    for(const z of candidates)if(!active.some(a=>overlapX(a,z)))active.push(z);
+    active.sort((a,b)=>cx(a)-cx(b));
+    const intervals=active.map(z=>({z,l:Math.max(0,Math.round(z.x)),r:Math.min(d.width,Math.round(z.x+z.w))}));
+    for(let j=0;j<intervals.length;j++){
+      const a=intervals[j];
+      if(a.r-a.l<min){const add=min-(a.r-a.l);a.l=Math.max(0,a.l-Math.floor(add/2));a.r=Math.min(d.width,a.r+Math.ceil(add/2));}
+      if(j){const p=intervals[j-1];if(a.l-p.r<min){const cut=Math.round((p.r+a.l)/2);p.r=cut;a.l=cut;}}
     }
-    assert.ok(Math.abs(row.reduce((n,b)=>n+b.w,0)-d.width)<1e-5);
+    if(intervals.length){if(intervals[0].l<min)intervals[0].l=0;if(d.width-intervals.at(-1).r<min)intervals.at(-1).r=d.width;}
+    const row=[];let x=0;
+    for(const a of intervals){if(a.l>x)row.push({x,y,w:a.l-x,h});row.push({x:a.l,y,w:a.r-a.l,h,z:a.z});x=a.r;}
+    if(x<d.width)row.push({x,y,w:d.width-x,h});
+    assert.ok(row.every(b=>Number.isInteger(b.x)&&Number.isInteger(b.y)&&Number.isInteger(b.w)&&Number.isInteger(b.h)&&b.w>=min&&b.h>=23),'thin or invalid crop '+d.id+' '+y);
+    assert.equal(row.reduce((sum,b)=>sum+b.w,0),d.width);
     rows.push(row);
   }
-  assert.ok(Math.abs(rows.reduce((n,row)=>n+row[0].h,0)-d.height)<1e-5);
-  for(const c of d.controls)assert.ok(rows.flat().some(b=>b.z?.id===c.id),'missing hardware '+d.id+' '+c.id);
+  const cells=rows.flat();
+  const at=(x,y)=>cells.find(b=>x>=b.x&&x<b.x+b.w&&y>=b.y&&y<b.y+b.h)?.z;
+  for(const c of hardware){
+    for(const fx of [.1,.5,.9])for(const fy of [.1,.5,.9])assert.equal(at(c.x+c.w*fx,c.y+c.h*fy)?.id,c.id,'misassigned hardware '+d.id+' '+c.id+' '+fx+','+fy);
+  }
+  for(const z of screen){
+    for(const fx of [.1,.5,.9])for(const fy of [.1,.5,.9]){const got=at(z.x+z.w*fx,z.y+z.h*fy);assert.equal(got?.kind,z.kind,'misassigned screen '+d.id);assert.equal(got?.i,z.i,'misassigned screen row '+d.id);}
+  }
+  assert.equal(rows.reduce((n,row)=>n+row[0].h,0),d.height);
   return rows;
 }
 function wrap(v,n){
@@ -160,7 +206,8 @@ function devicePage(d,s,root,rows,original,guide){
   const gen=manifest.devices.map(g=>g.id===d.id?'**'+g.generation+'**':'['+g.generation+']('+makeLink(g,s,root)+')').join(' · ');
   const lines=[];
   const main=d.screens.find(v=>v.role==='main');
-  const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('')));
+  const master=original+screenRegions(d).map(z=>screenRegion(d,s,z).body).join('');
+  const whole=art(!s.open&&closedImages.has(d.id)?closedImages.get(d.id):svg({x:0,y:0,w:d.width,h:d.height},master));
   const wholeImage='<img src="'+relative(whole,root)+'" width="100%" alt="'+esc(d.region+' '+d.games+' Pokédex — complete device view')+'">';
   const primaryAction=!s.open?'toggle':!s.power?'power':s.mode==='detail'?'right':'confirm';
   const primaryLabel=!s.open?'Unlock device':!s.power?'Power on':s.mode==='detail'?'Next detail page':'Open selected entry';
@@ -168,20 +215,20 @@ function devicePage(d,s,root,rows,original,guide){
   for(const row of rows){
     const images=[];
     for(const box of row){
-      const z=box.z;let body,action=null,label='';
-      if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);body=v.body;action=v.action;label=v.label;}
-      else{body=original;if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}}
+      const z=box.z,body=overlaps(box,main)?master:original;let action=null,label='';
+      if(z&&z.kind!=='hardware'){const v=screenRegion(d,s,z);action=v.action;label=v.label;}
+      else if(z?.kind==='hardware'&&s.open&&(s.power||z.action==='power')){action=z.action;label=z.label;}
       const path=art(svg(box,body));
       const tip=action?label+': '+explain(action,s):'';
-      const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*99.99).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
+      const image='<img src="'+relative(path,root)+'" width="'+(box.w/d.width*97).toFixed(7)+'%" align="top" alt="Dex tile: '+esc(action?(z.kind==='hardware'?'Hardware '+z.id+' '+label:'Screen '+action+' '+label):'Decorative')+'"'+(tip?' title="'+esc(tip)+'"':'')+'>';
       images.push('<a href="'+makeLink(d,action?next(s,action):s,root)+'"'+(tip?' title="'+esc(tip)+'"':'')+'>'+image+'</a>');
     }
     lines.push(images.join(''));
   }
   // GitHub preserves sub and div; the inner block inherits zero line-height.
   // This removes the browser's minimum 24px line strut without custom CSS.
-  // Adjacent images share the same source-space scale; 0.01% slack prevents wrapping.
-  const assembly='<div>'+'<sub><sub><sup>'.repeat(6)+'<div align="center">'+lines.join('<br>')+'</div>'+'</sup></sub></sub>'.repeat(6)+'</div>';
+  // Adjacent images share the same source-space scale; 3% slack absorbs mobile integer rounding; block rows prevent wrap drift.
+  const assembly='<div>'+'<sub><sub><sup>'.repeat(6)+'<div align="center">'+lines.map(row=>'<div align="center">'+row+'</div>').join('')+'</div>'+'</sup></sub></sub>'.repeat(6)+'</div>';
   const menu='**'+d.region+' · '+d.games+'**';
   const info=screen(s,d);
   const friendly=['About me','Projects','Work experience','Achievements','Developer Dex'];
@@ -198,7 +245,7 @@ function devicePage(d,s,root,rows,original,guide){
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
   return [...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
-    ...(s.open?[assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
+    ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','',entries,'']:[]),
