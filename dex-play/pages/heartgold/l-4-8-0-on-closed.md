@@ -1,16 +1,16 @@
 # SM’S DEX
 
-[I](../../pages/red/l-4-8-0-on-closed.md) · [II](../../pages/gold/l-4-8-0-on-closed.md) · [III](../../pages/ruby/l-4-8-0-on-closed.md) · [IV](../../pages/diamond/l-4-8-0-on-closed.md) · **IV-r** · [V](../../pages/black/l-4-8-0-on-closed.md) · [VI](../../pages/x/l-4-8-0-on-closed.md) · [VII](../../pages/sun-moon/l-4-8-0-on-closed.md) · [VIII](../../pages/sword-shield/l-4-8-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-4-8-0-on-closed.md)
+**Choose a generation:** [I](../../pages/red/l-4-8-0-on-closed.md) · [II](../../pages/gold/l-4-8-0-on-closed.md) · [III](../../pages/ruby/l-4-8-0-on-closed.md) · [IV](../../pages/diamond/l-4-8-0-on-closed.md) · **IV-r** · [V](../../pages/black/l-4-8-0-on-closed.md) · [VI](../../pages/x/l-4-8-0-on-closed.md) · [VII](../../pages/sun-moon/l-4-8-0-on-closed.md) · [VIII](../../pages/sword-shield/l-4-8-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-4-8-0-on-closed.md)
 
-**Johto · HeartGold / SoulSilver**
+**Johto · HeartGold / SoulSilver** · Closed
 
 <p align="center"><a href="../../pages/heartgold/l-4-8-0-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/2d7786477ae1588df271b0b8.svg" width="100%" alt="Johto HeartGold / SoulSilver Pokédex — complete device view"></a></p>
 
-Tap the device to unlock device.
+This device is closed. Tap the artwork or [Open / unlock](../../pages/heartgold/l-4-8-0-on-open.md "Open or unlock the device; restore the selection.") to resume.
 
-[Open / unlock](../../pages/heartgold/l-4-8-0-on-open.md "Open or unlock the device; restore the selection.") · [Power off](../../pages/heartgold/l-4-8-0-on-closed.md "Turn the screen off; keep the current selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Open / unlock](../../pages/heartgold/l-4-8-0-on-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
 
-
+[Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>How to use this device — annotated controls</strong></summary>
@@ -23,8 +23,6 @@ Tap the device to unlock device.
 
 **Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
 
-Desktop: hover over linked controls for a description. Mobile: use the named controls and this numbered guide. GitHub uses state-page navigation; the diagram is a reference, not a draggable surface.
+Desktop: hover over linked controls for a description. Mobile: tap the named links in the legend. The diagram shows the original hardware; GitHub changes the screen by navigating to another state page.
 
 </details>
-
-[Return to profile](../../../README.md#sms-dex)
