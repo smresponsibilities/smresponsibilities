@@ -148,6 +148,41 @@ try{
       assert.equal(new URL(await target.getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest,'incorrect button target '+label);
      }
      assert.equal(new URL(await image.locator('..').getAttribute('href'),page.url()).pathname,'/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/red/l-0-0-0-on-open.md','incorrect primary artwork destination');
+     // Actually click every named root destination on desktop and mobile, including
+     // controls inside the guide. Do not count inspecting href/title as navigation.
+     if(mode==='local'&&['technical-recruiter','impatient-mobile'].includes(id)){
+      record.rootClickProof=[];
+      const probe=await context.newPage();
+      const cases=[...Object.entries(rootTargets),['primary artwork','red/l-0-0-0-on-open.md']];
+      try{
+       for(const [label,dest] of cases){
+        const res=await probe.goto(root,{waitUntil:'domcontentloaded'});
+        assert.ok(res?.ok(),'profile fixture unavailable');
+        const profileArticle=readme(probe);
+        const control=label==='primary artwork'?profileArticle.locator('img[alt*="complete device view"]').first().locator('..'):profileArticle.getByRole('link',{name:label,exact:true}).first();
+        if(['Close / lock','Power off','Dex'].includes(label))await profileArticle.getByText('Button guide',{exact:true}).first().click();
+        await control.waitFor({state:'visible'});
+        const expectedPath='/smresponsibilities/smresponsibilities/blob/main/dex-play/pages/'+dest;
+        const href=await control.getAttribute('href');
+        assert.equal(new URL(href,probe.url()).pathname,expectedPath);
+        await control.click();
+        await probe.waitForURL(u=>u.pathname===expectedPath,{timeout:15000});
+        const state=readme(probe);
+        await state.waitFor({timeout:15000});
+        const art=state.locator('img[alt*="complete device view"]').first();
+        await art.scrollIntoViewIfNeeded();
+        await art.evaluate(el=>el.decode());
+        assert.ok(await art.evaluate(el=>el.naturalWidth>0));
+        assert.equal(new URL(probe.url()).pathname,expectedPath,'state redirected after loading');
+        const expectedMd=snapshot(candidate,'dex-play/pages/'+dest).toString('utf8');
+        const expectedArt=expectedMd.match(/<p align="center"><a [^>]+><img src="([^"]+)"/)?.[1];
+        assert.ok(expectedArt,'missing destination artwork in committed state');
+        assert.equal(await art.getAttribute('src'),expectedArt,'wrong artwork after button click');
+        record.rootClickProof.push({label,dest,finalUrl:probe.url(),art:expectedArt});
+       }
+      }finally{await probe.close();}
+      assert.equal(record.rootClickProof.length,cases.length);
+     }
      const dexHeading=article.getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true});
      const headingBox=await measure(dexHeading);
      const switchBox=await measure(generation);
