@@ -2,34 +2,39 @@
 
 **Choose a generation:** [I](../../pages/red/l-3-4-0-on-closed.md) · [II](../../pages/gold/l-3-4-0-on-closed.md) · **III** · [IV](../../pages/diamond/l-3-4-0-on-closed.md) · [IV-r](../../pages/heartgold/l-3-4-0-on-closed.md) · [V](../../pages/black/l-3-4-0-on-closed.md) · [VI](../../pages/x/l-3-4-0-on-closed.md) · [VII](../../pages/sun-moon/l-3-4-0-on-closed.md) · [VIII](../../pages/sword-shield/l-3-4-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-3-4-0-on-closed.md)
 
-**Hoenn · Ruby / Sapphire** · Closed
+**Hoenn · Ruby / Sapphire** · Closed / compact
 
-<p align="center"><a href="../../pages/ruby/l-3-4-0-on-open.md" title="Unlock device: Open or unlock the device; restore the selection."><img src="../../art/18752df39123faa818bfbaa8.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
+<p align="center"><a href="../../pages/ruby/l-3-4-0-on-open.md" title="Open side cover: Open side cover; preserve the selection and power state."><img src="../../art/18752df39123faa818bfbaa8.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
 
-This device is closed. Tap the artwork or [Open / unlock](../../pages/ruby/l-3-4-0-on-open.md "Open or unlock the device; restore the selection.") to resume.
+The side cover hinges sideways in the original design. Tap the artwork or [Open side cover](../../pages/ruby/l-3-4-0-on-open.md "Open side cover; preserve the selection and power state.") to resume.
 
-[Open / unlock](../../pages/ruby/l-3-4-0-on-open.md "Open or unlock the device; restore the selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
+[Open side cover](../../pages/ruby/l-3-4-0-on-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
 <details>
 <summary><strong>Button guide</strong></summary>
 
-<img src="../../art/1760d7cd15dd6c47b922e556.svg" width="100%" alt="Numbered diagram of Hoenn Pokédex: 1 is the screen; 2 is Previous item; 3 is Next page; 4 is Next item; 5 is Previous page; 6 is Open entry; 7 is Back; 8 is Main menu">
+Open reference diagram (not a live view). Numbers mark physical buttons only.
 
-| # | Control | What it does |
+<img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
+
+**How to use this view:** Inactive while locked; use the unlock link or closed artwork.
+
+Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
+
+| # | Physical location | What it does in this state |
 | --- | --- | --- |
-| 1 | Screen | Use the linked menu or entry list; use Back or Page to navigate. |
-| 2 | Previous item | Select the previous item, wrapping to the last at the top. |
-| 3 | Next page | Next section in menus; switch detail pages inside an entry. |
-| 4 | Next item | Select the next item, wrapping to the first at the bottom. |
-| 5 | Previous page | Previous section in menus; switch detail pages inside an entry. |
-| 6 | Open entry | Open the selected section or entry. |
-| 7 | Back | Return from an entry to its list, or from a list to the main menu. |
-| 8 | Main menu | Return to the five-section main menu. |
+| 1 | White disc upper segment | Inactive while locked. Unlock the device first. |
+| 2 | White disc right segment | Inactive while locked. Unlock the device first. |
+| 3 | White disc lower segment | Inactive while locked. Unlock the device first. |
+| 4 | White disc left segment | Inactive while locked. Unlock the device first. |
+| 5 | Green round button | Inactive while locked. Unlock the device first. |
+| 6 | Left white key | Inactive while locked. Unlock the device first. |
+| 7 | Right white key | Inactive while locked. Unlock the device first. |
 
-**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Open side cover link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
 
-Each press opens a new GitHub page.
+Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
 
 </details>

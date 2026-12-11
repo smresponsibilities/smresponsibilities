@@ -7,17 +7,31 @@ on:
       - 'dex-play/**'
       - 'scripts/**'
       - '.github/workflows/dex-gallery.yml'
+      - '.github/workflows/dex-portfolio-sync.yml'
 permissions:
   contents: read
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: node scripts/check-dex-assets.mjs
-      - name: Verify generated state graph
-        run: |
-          if test -d dex-play; then node scripts/build-dex-nav.mjs --check; else node scripts/build-dex-nav.mjs && node scripts/build-dex-nav.mjs --check; fi
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/check-dex-movement.mjs
+      - run: node scripts/check-dex-state-graph.mjs
+      - run: node scripts/check-dex-button-guide.mjs
+      - run: node scripts/capture-dex-button-guides.mjs
+      - run: node scripts/build-dex-nav.mjs --check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-dex-state-graph
+          path: |
+            .scratch/dex-graph/results.json
+            .scratch/dex-guide
+          include-hidden-files: true

@@ -1,0 +1,61 @@
+name: Regenerate corrected original Dex button guides
+on:
+  push:
+    branches: [feat/dex-original-content-sync]
+    paths:
+      - 'scripts/dex-button-guide.mjs'
+      - 'scripts/build-dex-nav.mjs'
+      - 'scripts/check-dex-button-guide.mjs'
+      - 'scripts/capture-dex-button-guides.mjs'
+      - '.github/workflows/dex-guide-publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: original-dex-guide-publication
+  cancel-in-progress: true
+jobs:
+  regenerate:
+    if: github.ref == 'refs/heads/feat/dex-original-content-sync'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: feat/dex-original-content-sync
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: npx playwright install --with-deps chromium
+      - name: Regenerate and validate
+        run: |
+          node scripts/check-dex-movement.mjs
+          node scripts/build-dex-nav.mjs --reuse-primary
+          node scripts/check-dex-state-graph.mjs
+          node scripts/check-dex-button-guide.mjs
+          node scripts/capture-dex-button-guides.mjs
+      - name: Assert primary artwork and slicing geometry are unchanged
+        run: |
+          git diff --exit-code -- dex-assets dex-motion.gif dex-preview.png dex-preview.svg profile-assets tech-assets dex-play/raster dex-play/tiles
+          test -z "$(git ls-files --others --exclude-standard -- dex-play/raster dex-play/tiles)"
+      - name: Publish only generated guide changes
+        run: |
+          set -euo pipefail
+          cp .scratch/dex-guide/report.json docs/dex-button-guide-report.json
+          cp .scratch/dex-graph/results.json docs/dex-original-graph.json
+          git add README.md dex-play docs/dex-button-guide-report.json docs/dex-original-graph.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Regenerate original Dex with corrected all-device button guides'
+          git push origin HEAD:refs/heads/feat/dex-original-content-sync
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-dex-guide-evidence
+          path: |
+            .scratch/dex-guide
+            .scratch/dex-graph
+          include-hidden-files: true
