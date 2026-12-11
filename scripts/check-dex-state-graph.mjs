@@ -12,7 +12,7 @@ const local=(file,link)=>{
  return relative(process.cwd(),resolve(dirname(file),p))+(hash?'#'+hash:'');
 };
 async function audit(file,body,d,s,root=false){
- const slices=[];
+ const slices=await sliceSpecs(body,file,d,s);
  const expected=expectedLinks(d,s,root,slices);
  const actual=[...body.matchAll(/href="([^"]+)"|\]\(([^ )]+)(?:\s+"[^"]*")?\)/g)].map(m=>local(file,m[1]??m[2]));
  assert.equal(actual.length,expected.length,'anchor count '+file);
@@ -20,12 +20,17 @@ async function audit(file,body,d,s,root=false){
   assert.equal(actual[i],expected[i],file+' anchor '+i);
   assert.ok(known.has(actual[i])||actual[i]==='README.md#sms-dex','missing logical target '+actual[i]);
  }
- // Primary art cannot be nested in a collapsed guide, or point everywhere to Profile.
+ // Require the actual artwork as one seamless assembly, not separate illustrated controls.
  if(s.open){
-  assert.ok(!body.includes('<table width="100%">'),'sliced artwork regression '+file);
-  assert.match(body,/<p align="center"><a href="[^" ]+"[^>]*><img [^>]*alt="[^"]*complete device view"[^>]*><\/a><\/p>/,'intact GitHub-linked preview required '+file);
-  assert.ok(body.includes('alt="Dex control:'),'missing illustrated controls '+file);
+  assert.ok(slices.length>0,'missing sliced artwork '+file);
+  assert.ok(!body.includes('<table width="100%">'),'table layout regression '+file);
+  assert.ok(!body.includes('complete device view'),'whole-device link regression '+file);
   assert.ok(!body.includes('shivammahajan.com'),'external device navigation '+file);
+  const rows=new Map();
+  for(const sp of slices){const [x,y,w,h]=sp.box;const row=rows.get(y)||[];row.push({x,w,h});rows.set(y,row);}
+  let y=0;
+  for(const [top,row] of rows){assert.ok(Math.abs(top-y)<1e-5,'vertical source gap '+file);let x=0;for(const z of row){assert.ok(Math.abs(z.x-x)<1e-5,'horizontal source gap '+file);x+=z.w;}assert.ok(Math.abs(x-d.width)<1e-5,'row width '+file);y+=row[0].h;}
+  assert.ok(Math.abs(y-d.height)<1e-5,'source height '+file);
  }
  for(const m of body.matchAll(/<img src="([^"]+)"/g))await access(resolve(dirname(file),m[1]));
  return {links:actual.length,slices:slices.length,active:slices.filter(x=>x.action).length};
