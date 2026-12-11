@@ -2,16 +2,16 @@
 
 Backend Developer · AI · Data Systems · Android
 
-I work mostly on backend systems, data pipelines, and Android apps using Python, Java, Kotlin, and JavaScript.
+Former Morgan Stanley Technology Apprentice · CIAM warehouse processing 5M+ events.
 
-Previously a Technology Apprentice at Morgan Stanley, where I worked on a CIAM warehouse processing 5M+ events. Currently building Productivity Caller, an Android app that calls you when a task is due.
+Python · Java · Kotlin · JavaScript
 
 ### Projects
 
-- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Native Android reminder app with automated incoming calls, 80+ regex NLP parser, 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
-- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT platform. 3rd of 200+ teams at HackIndia Regionals.
-- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Socket.IO rooms, question broadcasts and scoring. [Source](https://github.com/smresponsibilities/QuizDeck)
-- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · Import and export paths. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
+- [Productivity Caller](https://shivammahajan.com/projects/productivity-caller/) · Android call reminders · 425+ tests. ([Demo](https://drive.google.com/file/d/1O9mQD-Qeo7GR40SdG440pdqSM8NdXV_K/view?usp=sharing))
+- [Chaincode](https://github.com/smresponsibilities/Chain-Code) · Code-to-NFT · HackIndia Regional 3rd place.
+- [QuizDeck case study](https://shivammahajan.com/projects/quizdeck/) · Multiplayer quiz backend · Socket.IO. [Source](https://github.com/smresponsibilities/QuizDeck)
+- [ClickHouse CSV case study](https://shivammahajan.com/projects/clickhouse-ingestion/) · CSV import/export · ClickHouse. [Source](https://github.com/smresponsibilities/Ingestion-Tool)
 
 ### SM'S DEX
 
