@@ -136,7 +136,15 @@ try{
       assert.ok(await button.isVisible(),'missing visible quick action '+name);
       assert.ok(await button.getAttribute('title'),'missing action hint '+name);
      }
-     assert.equal(record.generationInitiallyVisible,false,'generation menu exposed initially');
+     assert.equal(record.generationInitiallyVisible,true,'generation menu must be visible initially');
+     const dexHeading=article.getByRole('heading',{name:"SM'S DEX (Interactive)",exact:true});
+     const headingBox=await measure(dexHeading);
+     const switchBox=await measure(generation);
+     assert.ok(switchBox.y>=headingBox.y&&switchBox.y<record.device.y,'device selector must precede artwork and follow heading');
+     for(const label of ['II','III','IV','IV-r','V','VI','VII','VIII','IX']){
+      const deviceLink=article.getByRole('link',{name:label,exact:true}).first();
+      assert.ok(await deviceLink.isVisible(),'hidden generation '+label);
+     }
      const gif=article.locator('img[alt="Original animated Pokédex preview — nine generations"]').first();
      assert.equal(await gif.evaluate(e=>e.closest('details')===null),true,'original motion must not be in a disclosure');
      assert.ok(await gif.isVisible(),'motion must be visible without interaction');
@@ -167,9 +175,7 @@ try{
     }
     await page.screenshot({path:out+'/'+version+'-'+id+'-initial.png'});
     const target=article.getByRole('link',{name:goal,exact:true}).first();
-    if(goal==='IX'&&!(await target.isVisible())){
-     await article.getByText('Switch device (10 designs)',{exact:true}).click();record.clicks++;
-    }
+    if(goal==='IX')assert.ok(await target.isVisible(),'generation IX must require no disclosure click');
     record.target=await measure(target);
     const href=await target.getAttribute('href');assert.ok(href);
     const expected=new URL(href,page.url());

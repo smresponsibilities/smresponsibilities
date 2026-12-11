@@ -192,7 +192,7 @@ function devicePage(d,s,root,rows,original,guide){
   const reader=s.open&&s.power&&s.mode==='detail'?sections[s.section].items[s.item]:null;
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Numbered diagram of '+esc(d.region)+' Pokédex: 1 is the screen; '+d.controls.map((c,i)=>(i+2)+' is '+esc(c.label)).join('; ')+'">';
   const guideRows=['| # | Control | What it does |','| --- | --- | --- |','| 1 | Screen | Tap a menu row or an entry; use Back or Page to navigate. |',...d.controls.map((c,i)=>'| '+(i+2)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(c.label),c.action):esc(c.label))+' | '+descriptions[c.action]+' |')];
-  return [...(root?[]:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
+  return [...(root?['**Switch device:** '+gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
     ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
     '<p align="center">'+primaryImage+'</p>','',
     ...(!s.open?['This device is closed. Tap the artwork or '+link('Open / unlock','toggle')+' to resume.','']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
@@ -202,7 +202,7 @@ function devicePage(d,s,root,rows,original,guide){
     ...(navigation?[navigation,'']:[]),
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
     ...(!root?[[link(s.open?'Close / lock':'Open / unlock','toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!s.open||!s.power||s.mode==='detail'?[link('Reset','reset')]:[])].join(' · '),'']:[]),
-    ...(root?['<details>','<summary>Switch device (10 designs)</summary>','','**Choose a generation:** '+gen,'','</details>','']:['[Return to GitHub profile](../../../README.md#sms-dex)','']),
+    ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
     '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['**Device buttons:** '+[link('Close / lock','toggle'),link('Power off','power')].join(' · '),'','Use the numbered links to press individual buttons. Hover for hints.','']:[]),guideImage,'',...guideRows,'',
     '**Open / close:** Use the lock link or tap the closed artwork. **Power:** Turn the screen on or off. **Reset:** Return to the initial menu.','',
     'Each press opens a new GitHub page.','',

@@ -4,9 +4,13 @@ I make everything from desktop tools and browser extensions to mobile apps, webs
 
 **[See my projects](#projects)** · [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Email](mailto:shivammahajan.mail@gmail.com)
 
-### SM'S DEX
+<a name="sms-dex"></a>
+
+### SM'S DEX (Interactive)
 
 <!-- DEX-GALLERY:START -->
+**Switch device:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
+
 **Kanto · Red / Blue** · Main menu
 
 Choose a section or use the controls below. Each action opens another GitHub page.
@@ -16,13 +20,6 @@ Choose a section or use the controls below. Each action opens another GitHub pag
 <p align="center"><a href="dex-play/pages/red/l-0-0-0-on-open.md" title="Open selected entry: Open the selected section."><img src="dex-play/art/cadca801360617b70b8d5ec5.svg" width="100%" alt="Kanto Red / Blue Pokédex — complete device view"></a></p>
 
 **Controls:** [↑ Previous](dex-play/pages/red/m-4-0-0-on-open.md "Select the previous item, wrapping to the last at the top.") · [↓ Next](dex-play/pages/red/m-1-0-0-on-open.md "Select the next item, wrapping to the first at the bottom.") · [Open selected](dex-play/pages/red/l-0-0-0-on-open.md "Open the selected section.") · [Reset](dex-play/pages/red/m-0-0-0-on-open.md "Return this generation to its initial menu, open and powered on.")
-
-<details>
-<summary>Switch device (10 designs)</summary>
-
-**Choose a generation:** **I** · [II](dex-play/pages/gold/m-0-0-0-on-open.md) · [III](dex-play/pages/ruby/m-0-0-0-on-open.md) · [IV](dex-play/pages/diamond/m-0-0-0-on-open.md) · [IV-r](dex-play/pages/heartgold/m-0-0-0-on-open.md) · [V](dex-play/pages/black/m-0-0-0-on-open.md) · [VI](dex-play/pages/x/m-0-0-0-on-open.md) · [VII](dex-play/pages/sun-moon/m-0-0-0-on-open.md) · [VIII](dex-play/pages/sword-shield/m-0-0-0-on-open.md) · [IX](dex-play/pages/scarlet-violet/m-0-0-0-on-open.md)
-
-</details>
 
 <details>
 <summary><strong>Button guide</strong></summary>
