@@ -1,8 +1,8 @@
-# Shivam Mahajan [![Profile views](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20views&color=dc4056&extraCount=1974)](https://github.com/smresponsibilities)
+# Shivam Mahajan
 
-I make desktop tools, browser extensions and Android apps. My last role was a Technology Apprentice at Morgan Stanley, working on a CIAM data warehouse with Kafka, PySpark and Snowflake.
+I make everything from desktop tools and browser extensions to mobile apps, websites and data pipelines. My last role was a Technology Apprentice at Morgan Stanley, working on a CIAM data warehouse with Kafka, PySpark and Snowflake.
 
-**[See my projects](#projects)**
+**[See my projects](#projects)** · [Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Email](mailto:shivammahajan.mail@gmail.com)
 
 ### SM'S DEX
 
@@ -92,14 +92,18 @@ This optional layout can have gaps on narrow screens. For reliable navigation us
 - [QuizDeck](https://github.com/smresponsibilities/QuizDeck) — multiplayer quizzes with Socket.IO rooms and scoring. [Case study](https://shivammahajan.com/projects/quizdeck/)
 - [ClickHouse CSV tool](https://github.com/smresponsibilities/Ingestion-Tool) — CSV import and export. [Case study](https://shivammahajan.com/projects/clickhouse-ingestion/)
 
-[Portfolio](https://shivammahajan.com) · [Resume](https://shivammahajan.com/resume/) · [LinkedIn](https://www.linkedin.com/in/mahajanshivam/) · [Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan) · [Email](mailto:shivammahajan.mail@gmail.com)
-
 ### Tech stack
 
-Rust for desktop tools, Kotlin and Jetpack Compose for Android, JavaScript for web and browser extensions, and Python, SQL, Kafka and PySpark for data work.
+![Rust, Python, Java, Kotlin, JavaScript, React, Node.js, Spring, Kafka, Azure, GCP, Git, Linux](https://skillicons.dev/icons?i=rust,python,java,kotlin,js,react,nodejs,spring,kafka,azure,gcp,git,linux&perline=7)
+
+Also: PySpark, Snowflake, SQL, Jetpack Compose and Jenkins.
 
 ### Open source
 
 Contributed to core MediaWiki through Wikimedia's Road to Wiki cohort. Co-founded [1001 Days of Code](https://github.com/smresponsibilities/1001daysofcode), now continuing to 2,002 days. Solved 2,670+ DSA problems.
 
 B.E. Computer Science, Chitkara University · 9.35/10 CGPA.
+
+[Kaggle](https://www.kaggle.com/mahajanshivam) · [Hugging Face](https://huggingface.co/mahajanshivam) · [Dev.to](https://dev.to/shivammahajan)
+
+[![Profile views](https://hits.sh/github.com/smresponsibilities.svg?style=flat-square&label=Profile%20views&color=dc4056&extraCount=1974)](https://github.com/smresponsibilities)
