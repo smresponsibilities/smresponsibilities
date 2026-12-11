@@ -75,7 +75,8 @@ try{
       rec.points=observed.length;rec.wrong=observed.filter(z=>z.actual!==z.owner);
       // One trusted click/tap for every distinct active control, at an existing
       // protected source coordinate, not at a substitute text link.
-      const byOwner=new Map();for(const z of observed)if(z.fx>=.25&&z.fx<=.75&&z.fy>=.25&&z.fy<=.75&&!byOwner.has(z.owner))byOwner.set(z.owner,z);
+      const byOwner=new Map();for(const z of observed){const p=byOwner.get(z.owner),dist=v=>Math.abs(v.fx-.5)+Math.abs(v.fy-.5);if(!p||dist(z)<dist(p))byOwner.set(z.owner,z);}
+      assert.equal(byOwner.size,new Set(points.map(z=>z.owner)).size,'active owner omitted');
       for(const z of byOwner.values()){
        const count=await page.evaluate(()=>window.presses.length);
        if(mobile)await page.touchscreen.tap(z.x,z.y);else await page.mouse.click(z.x,z.y);
