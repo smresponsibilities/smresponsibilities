@@ -89,7 +89,7 @@ Only the 23 numbered physical regions are mapped as buttons. Other lights, lense
 <!-- DEX-MOTION:START -->
 <p align="center"><a href="https://shivammahajan.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="dex-preview.png"><img src="dex-preview.svg" width="480" alt="Original animated Pokédex preview — nine generations"></picture></a></p>
 
-<p align="center"><a href="https://shivammahajan.com/"><strong>Explore my interactive portfolio</strong></a></p>
+<p align="center"><a href="https://shivammahajan.com/"><strong>See my portfolio</strong></a></p>
 <!-- DEX-MOTION:END -->
 
 ### Projects
