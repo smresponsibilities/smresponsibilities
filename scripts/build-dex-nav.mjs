@@ -278,20 +278,20 @@ async function devicePage(d,s,root,rows,original,guide){
   const guideImage='<img src="'+relative(guide,root)+'" width="100%" alt="Button guide diagram of '+esc(d.region+' · '+d.games)+' Pokédex, open reference view'+d.controls.map((c,i)=>'; '+(i+1)+' is '+esc(controlName(d,c))).join('')+'">';
   const guideRows=d.controls.length?['| # | Physical location | What it does in this state |','| --- | --- | --- |',...d.controls.map((c,i)=>'| '+(i+1)+' | '+(s.open&&(s.power||c.action==='power')?link(esc(controlName(d,c)),c.action):esc(controlName(d,c)))+' | '+actionDescription(c.action,s)+' |')]:[];
   const guideNote=d.controls.length?'Only the '+d.controls.length+' numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.':'This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.';
-  const secondaryNote=d.screens.some(x=>x.role!=='main')?' The secondary display is decorative in this native GitHub version.':'';
-  return formatDexSpacing([...(root?['**Switch device:**  ',gen,'']:['**Choose a generation:** '+gen,'']),menu+' · '+position,'',
+  const secondaryNote=d.screens.some(x=>x.role!=='main')?' Secondary display is decorative.':'';
+  return formatDexSpacing([...['**Switch device:**  ',gen,''],menu+' · '+position,'',
     '**Device controls:** '+[link(s.open?motion.close:motion.open,'toggle'),...(s.open?[link(s.power?'Power off':'Power on','power')]:[]),...(!root&&(!s.open||!s.power||s.mode==='detail')?[link('Reset','reset')]:[])].join(' · '),'',
-    ...(root&&screenLinks?['Choose a section or use the controls below. Each action opens another GitHub page.','',screenLinks,'']:[]),
+    ...(root&&screenLinks?['Tap a section or device button. Each action opens another GitHub page.','',screenLinks,'']:[]),
     ...(s.open?['<!-- DEX-REFERENCE: '+whole+' -->','<!-- DEX-RASTER-REFERENCE: '+raster.masterPath+' -->',assembly,'']:['<p align="center">'+primaryImage+'</p>','']),
-    ...(!s.open?[(d.rear?'Tap the device to return to the front.':'Tap the device to reopen.'),'']:!s.power?['The screen is off. '+link('Power on','power')+' to resume.','']:[]),
+    ...(!s.open?[(d.rear?'Tap to flip back.':'Tap the device to reopen.'),'']:[]),
     ...(screenLinks&&!root?[screenLinks,'']:[]),
     ...(entries?['**'+friendly[s.section]+' — choose an entry**','', 'Selected '+(s.item+1)+' of '+sections[s.section].items.length+'.','',entries,'']:[]),
     ...(reader?['**'+reader.name+'**','',s.page?reader.facts.map(v=>'- '+v).join('\n'):reader.copy,'']:[]),
     ...(navigation?[navigation,'']:[]),
     ...(s.open&&s.power&&s.mode!=='detail'?['**Controls:** '+[link('↑ Previous','up'),link('↓ Next','down'),link('Open selected','confirm'),link('Reset','reset')].join(' · '),'']:[]),
     ...(!root?['[Return to GitHub profile](../../../README.md#sms-dex)','']:[]),
-    '<details>','<summary><strong>Button guide</strong></summary>','',...(root?['Find the buttons.','']:[]),'Open reference diagram (not a live view). '+(d.controls.length?'Numbers mark physical buttons only.':'No numbered callouts: this device uses its screen and text controls.'), '',guideImage,'','**How to use this view:** '+screenDescription(s),'',guideNote+secondaryNote,'',...guideRows,'',
-    '**Device movement:** '+motion.note+' GitHub switches between static views, without animation. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the numbered power control or the text link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
+    '<details>','<summary><strong>Button guide</strong></summary>','',(d.controls.length?'Numbers identify physical buttons.':'Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.'), '',guideImage,'','**How to use this view:** '+screenDescription(s,d),'',guideNote+secondaryNote,'',...guideRows,'',
+    '**Device movement:** '+motion.note+' Static views on GitHub. **Power:** '+(!s.open?'Unlock first; power controls are inactive while locked.':d.controls.some(c=>c.action==='power')?'Use the power button or link.':'Use the text link; there is no mapped physical power button.')+' **Reset:** Use the text link to return to the initial menu.','',
     ...(s.open&&s.power?['**Text navigation controls:** '+['up','down','left','right','confirm','back','menu'].map(a=>link(({up:s.mode==='menu'?'↑ Previous section':'↑ Previous entry',down:s.mode==='menu'?'↓ Next section':'↓ Next entry',left:s.mode==='detail'?'← '+(s.page?'Description':'Facts'):'← Previous section',right:s.mode==='detail'?(s.page?'Description':'Facts')+' →':'Next section →',confirm:s.mode==='detail'?'Description':s.mode==='menu'?'Open section':'Open entry',back:'Back',menu:'Main menu'})[a],a)).join(' · '),'']:[]),
     '</details>'
   ].join('\n'));

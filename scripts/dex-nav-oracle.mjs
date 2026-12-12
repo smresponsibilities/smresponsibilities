@@ -108,7 +108,6 @@ export function expectedLinks(d,s,root=false,slices=[]){
  const rows=()=>{for(let i=0;i<5;i++)add('row:'+i);};
  if(root&&menu)rows();
  if(s.open){for(const sp of slices)out.push(pathFor(d,sp.action?transition(s,sp.action):s));}else add('toggle');
- if(s.open&&!s.power)add('power');
  if(menu&&!root)rows();
  if(s.open&&s.power&&s.mode==='l')for(let i=0;i<counts[s.section];i++)add('row:'+i);
  if(s.open&&s.power){
