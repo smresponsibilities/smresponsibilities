@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/d-4-7-1-off-closed.md) · [II](../../pages/gold/d-4-7-1-off-closed.md) · [III](../../pages/ruby/d-4-7-1-off-closed.md) · [IV](../../pages/diamond/d-4-7-1-off-closed.md) · [IV-r](../../pages/heartgold/d-4-7-1-off-closed.md) · [V](../../pages/black/d-4-7-1-off-closed.md) · [VI](../../pages/x/d-4-7-1-off-closed.md) · [VII](../../pages/sun-moon/d-4-7-1-off-closed.md) · **VIII** · [IX](../../pages/scarlet-violet/d-4-7-1-off-closed.md)
 
 **Galar · Sword / Shield** · Rear view
@@ -10,7 +10,7 @@
 
 <p align="center"><a href="../../pages/sword-shield/d-4-7-1-off-open.md" title="Flip to front: Flip to front; preserve the selection and power state."><img src="../../art/3485ffb19b3b36c59c4a89b5.svg" width="100%" alt="Galar Sword / Shield Pokédex — complete device view"></a></p>
 
-Tap the device to return to the front.
+Tap to flip back.
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -22,12 +22,12 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 <img src="../../art/19b08f8f1d34d105f27b1e61.svg" width="100%" alt="Button guide diagram of Galar · Sword / Shield Pokédex, open reference view">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Flip to front first.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

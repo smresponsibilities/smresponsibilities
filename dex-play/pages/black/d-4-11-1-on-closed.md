@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/d-4-11-1-on-closed.md) · [II](../../pages/gold/d-4-11-1-on-closed.md) · [III](../../pages/ruby/d-4-11-1-on-closed.md) · [IV](../../pages/diamond/d-4-11-1-on-closed.md) · [IV-r](../../pages/heartgold/d-4-11-1-on-closed.md) · **V** · [VI](../../pages/x/d-4-11-1-on-closed.md) · [VII](../../pages/sun-moon/d-4-11-1-on-closed.md) · [VIII](../../pages/sword-shield/d-4-11-1-on-closed.md) · [IX](../../pages/scarlet-violet/d-4-11-1-on-closed.md)
 
 **Unova · Black / White** · Closed / compact
@@ -17,21 +17,21 @@ Tap the device to reopen.
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Open reference diagram (not a live view). Numbers mark physical buttons only.
+Numbers identify physical buttons.
 
 <img src="../../art/91b197afcd24e7d6828e70f3.svg" width="100%" alt="Button guide diagram of Unova · Black / White Pokédex, open reference view; 1 is Central white round button; 2 is Green side switch">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
-Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
 
 | # | Physical location | What it does in this state |
 | --- | --- | --- |
 | 1 | Central white round button | Inactive while locked. Unlock the device first. |
 | 2 | Green side switch | Inactive while locked. Unlock the device first. |
 
-**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static views, without animation.
+**Device movement:** The upper tray slides vertically; the lower body stays fixed. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

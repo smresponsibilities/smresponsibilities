@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/d-4-0-0-on-closed.md) · [II](../../pages/gold/d-4-0-0-on-closed.md) · [III](../../pages/ruby/d-4-0-0-on-closed.md) · [IV](../../pages/diamond/d-4-0-0-on-closed.md) · **IV-r** · [V](../../pages/black/d-4-0-0-on-closed.md) · [VI](../../pages/x/d-4-0-0-on-closed.md) · [VII](../../pages/sun-moon/d-4-0-0-on-closed.md) · [VIII](../../pages/sword-shield/d-4-0-0-on-closed.md) · [IX](../../pages/scarlet-violet/d-4-0-0-on-closed.md)
 
 **Johto · HeartGold / SoulSilver** · Closed / compact
@@ -22,12 +22,12 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 <img src="../../art/b6ef5d6b8ec6748f06ecb72d.svg" width="100%" alt="Button guide diagram of Johto · HeartGold / SoulSilver Pokédex, open reference view">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
-This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive. The secondary display is decorative in this native GitHub version.
+This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive. Secondary display is decorative.
 
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
+**Device movement:** The top cover hinges vertically in the original design. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

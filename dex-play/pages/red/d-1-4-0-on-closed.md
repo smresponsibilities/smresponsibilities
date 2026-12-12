@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 **I** · [II](../../pages/gold/d-1-4-0-on-closed.md) · [III](../../pages/ruby/d-1-4-0-on-closed.md) · [IV](../../pages/diamond/d-1-4-0-on-closed.md) · [IV-r](../../pages/heartgold/d-1-4-0-on-closed.md) · [V](../../pages/black/d-1-4-0-on-closed.md) · [VI](../../pages/x/d-1-4-0-on-closed.md) · [VII](../../pages/sun-moon/d-1-4-0-on-closed.md) · [VIII](../../pages/sword-shield/d-1-4-0-on-closed.md) · [IX](../../pages/scarlet-violet/d-1-4-0-on-closed.md)
 
 **Kanto · Red / Blue** · Closed / compact
@@ -17,14 +17,14 @@ Tap the device to reopen.
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Open reference diagram (not a live view). Numbers mark physical buttons only.
+Numbers identify physical buttons.
 
 <img src="../../art/12cf339fe94b97a5b8e7f6b6.svg" width="100%" alt="Button guide diagram of Kanto · Red / Blue Pokédex, open reference view; 1 is Black round button; 2 is Red horizontal button; 3 is Blue horizontal button; 4 is Small red bezel button; 5 is D-pad up; 6 is D-pad left; 7 is D-pad right; 8 is D-pad down; 9 is Cyan keypad top row, column 1; 10 is Cyan keypad top row, column 2; 11 is Cyan keypad top row, column 3; 12 is Cyan keypad top row, column 4; 13 is Cyan keypad top row, column 5; 14 is Cyan keypad bottom row, column 1; 15 is Cyan keypad bottom row, column 2; 16 is Cyan keypad bottom row, column 3; 17 is Cyan keypad bottom row, column 4; 18 is Cyan keypad bottom row, column 5; 19 is Left white key; 20 is Right white key; 21 is Left black auxiliary key; 22 is Right black auxiliary key; 23 is Yellow round button">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
-Only the 23 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+Only the 23 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
 
 | # | Physical location | What it does in this state |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Only the 23 numbered physical regions are mapped as buttons. Other lights, lense
 | 22 | Right black auxiliary key | Inactive while locked. Unlock the device first. |
 | 23 | Yellow round button | Inactive while locked. Unlock the device first. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
+**Device movement:** The side cover hinges sideways in the original design. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

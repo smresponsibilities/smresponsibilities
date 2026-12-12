@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/l-1-15-0-off-closed.md) · [II](../../pages/gold/l-1-15-0-off-closed.md) · [III](../../pages/ruby/l-1-15-0-off-closed.md) · **IV** · [IV-r](../../pages/heartgold/l-1-15-0-off-closed.md) · [V](../../pages/black/l-1-15-0-off-closed.md) · [VI](../../pages/x/l-1-15-0-off-closed.md) · [VII](../../pages/sun-moon/l-1-15-0-off-closed.md) · [VIII](../../pages/sword-shield/l-1-15-0-off-closed.md) · [IX](../../pages/scarlet-violet/l-1-15-0-off-closed.md)
 
 **Sinnoh · Diamond / Pearl** · Closed / compact
@@ -17,14 +17,14 @@ Tap the device to reopen.
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Open reference diagram (not a live view). Numbers mark physical buttons only.
+Numbers identify physical buttons.
 
 <img src="../../art/c7ff98d8b0608683f292c261.svg" width="100%" alt="Button guide diagram of Sinnoh · Diamond / Pearl Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Large green round button; 6 is Upper silver button; 7 is Lower silver button">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
-Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
 
 | # | Physical location | What it does in this state |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | Upper silver button | Inactive while locked. Unlock the device first. |
 | 7 | Lower silver button | Inactive while locked. Unlock the device first. |
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
+**Device movement:** The top cover hinges vertically in the original design. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

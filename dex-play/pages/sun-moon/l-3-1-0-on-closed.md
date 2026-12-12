@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/l-3-1-0-on-closed.md) · [II](../../pages/gold/l-3-1-0-on-closed.md) · [III](../../pages/ruby/l-3-1-0-on-closed.md) · [IV](../../pages/diamond/l-3-1-0-on-closed.md) · [IV-r](../../pages/heartgold/l-3-1-0-on-closed.md) · [V](../../pages/black/l-3-1-0-on-closed.md) · [VI](../../pages/x/l-3-1-0-on-closed.md) · **VII** · [VIII](../../pages/sword-shield/l-3-1-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-3-1-0-on-closed.md)
 
 **Alola · Sun / Moon** · Rear view
@@ -10,7 +10,7 @@
 
 <p align="center"><a href="../../pages/sun-moon/l-3-1-0-on-open.md" title="Flip to front: Flip to front; preserve the selection and power state."><img src="../../art/787e2b2c29847f2e3d687e55.svg" width="100%" alt="Alola Sun / Moon Pokédex — complete device view"></a></p>
 
-Tap the device to return to the front.
+Tap to flip back.
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -22,12 +22,12 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 <img src="../../art/29238c4ac995e0db16317655.svg" width="100%" alt="Button guide diagram of Alola · Sun / Moon Pokédex, open reference view">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Flip to front first.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

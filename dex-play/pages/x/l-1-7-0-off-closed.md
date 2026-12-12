@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/l-1-7-0-off-closed.md) · [II](../../pages/gold/l-1-7-0-off-closed.md) · [III](../../pages/ruby/l-1-7-0-off-closed.md) · [IV](../../pages/diamond/l-1-7-0-off-closed.md) · [IV-r](../../pages/heartgold/l-1-7-0-off-closed.md) · [V](../../pages/black/l-1-7-0-off-closed.md) · **VI** · [VII](../../pages/sun-moon/l-1-7-0-off-closed.md) · [VIII](../../pages/sword-shield/l-1-7-0-off-closed.md) · [IX](../../pages/scarlet-violet/l-1-7-0-off-closed.md)
 
 **Kalos · X / Y** · Closed / compact
@@ -22,12 +22,12 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 <img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static views, without animation.
+**Device movement:** The upper and lower halves slide in opposite vertical directions. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

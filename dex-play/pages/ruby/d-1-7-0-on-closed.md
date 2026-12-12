@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/d-1-7-0-on-closed.md) · [II](../../pages/gold/d-1-7-0-on-closed.md) · **III** · [IV](../../pages/diamond/d-1-7-0-on-closed.md) · [IV-r](../../pages/heartgold/d-1-7-0-on-closed.md) · [V](../../pages/black/d-1-7-0-on-closed.md) · [VI](../../pages/x/d-1-7-0-on-closed.md) · [VII](../../pages/sun-moon/d-1-7-0-on-closed.md) · [VIII](../../pages/sword-shield/d-1-7-0-on-closed.md) · [IX](../../pages/scarlet-violet/d-1-7-0-on-closed.md)
 
 **Hoenn · Ruby / Sapphire** · Closed / compact
@@ -17,12 +17,12 @@ Tap the device to reopen.
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Open reference diagram (not a live view). Numbers mark physical buttons only.
+Numbers identify physical buttons.
 
 <img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
 
@@ -36,7 +36,7 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | Left white key | Inactive while locked. Unlock the device first. |
 | 7 | Right white key | Inactive while locked. Unlock the device first. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
+**Device movement:** The side cover hinges sideways in the original design. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 

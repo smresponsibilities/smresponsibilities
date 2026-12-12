@@ -1,6 +1,6 @@
 # SM’S DEX
 
-**Choose a generation:**  
+**Switch device:**  
 [I](../../pages/red/d-3-1-1-on-closed.md) · **II** · [III](../../pages/ruby/d-3-1-1-on-closed.md) · [IV](../../pages/diamond/d-3-1-1-on-closed.md) · [IV-r](../../pages/heartgold/d-3-1-1-on-closed.md) · [V](../../pages/black/d-3-1-1-on-closed.md) · [VI](../../pages/x/d-3-1-1-on-closed.md) · [VII](../../pages/sun-moon/d-3-1-1-on-closed.md) · [VIII](../../pages/sword-shield/d-3-1-1-on-closed.md) · [IX](../../pages/scarlet-violet/d-3-1-1-on-closed.md)
 
 **Johto · Gold / Silver** · Closed / compact
@@ -17,14 +17,14 @@ Tap the device to reopen.
 <details>
 <summary><strong>Button guide</strong></summary>
 
-Open reference diagram (not a live view). Numbers mark physical buttons only.
+Numbers identify physical buttons.
 
 <img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
 
 **How to use this view:**  
-Inactive while locked; use the unlock link or closed artwork.
+Open the device first.
 
-Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
+Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
 
 | # | Physical location | What it does in this state |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses
 | 7 | Lower black oval | Inactive while locked. Unlock the device first. |
 | 8 | Right black round button | Inactive while locked. Unlock the device first. |
 
-**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static views, without animation.
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. Static views on GitHub.
 
 **Power:** Unlock first; power controls are inactive while locked.
 
