@@ -1,16 +1,16 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-10-1-off-open.md) · [II](../../pages/gold/d-4-10-1-off-open.md) · [III](../../pages/ruby/d-4-10-1-off-open.md) · [IV](../../pages/diamond/d-4-10-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-10-1-off-open.md) · [V](../../pages/black/d-4-10-1-off-open.md) · [VI](../../pages/x/d-4-10-1-off-open.md) · [VII](../../pages/sun-moon/d-4-10-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-10-1-off-open.md) · **IX**
+**Switch device:**  
+[I](../../pages/red/d-4-10-1-off-open.md) · [II](../../pages/gold/d-4-10-1-off-open.md) · [III](../../pages/ruby/d-4-10-1-off-open.md) · [IV](../../pages/diamond/d-4-10-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-10-1-off-open.md) · [V](../../pages/black/d-4-10-1-off-open.md) · [VI](../../pages/x/d-4-10-1-off-open.md) · [VII](../../pages/sun-moon/d-4-10-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-10-1-off-open.md) · **IX**
 
 **Paldea · Scarlet / Violet** · Powered off
+
+**Device controls:**  
+[Flip to rear](../../pages/scarlet-violet/d-4-10-1-off-closed.md "Flip to rear; preserve the selection and power state.") · [Power on](../../pages/scarlet-violet/d-4-10-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/c4f15aa2846227fb84e74958.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/8da9ed59ddba1bbca411a2a5.png -->
 <div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/8568f0c683f6ee9738bedc73-0-0-940-204.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/5d8151d5a80730e2c98c6dd5-0-204-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/969cbd38bce950efd8e7e752-313-204-308-62.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/acdffc42dbd0544c233906dc-621-204-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/1783be39214e18d30198b115-0-266-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/8294fd9ad8bf0bc363576345-313-266-308-62.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/acdffc42dbd0544c233906dc-621-266-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/1783be39214e18d30198b115-0-328-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/b836be5662b9e790bfba6ff7-313-328-308-62.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/acdffc42dbd0544c233906dc-621-328-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/747c370d2183bdd08075427a-0-390-313-61.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/3af525a639fe63987e25ebcb-313-390-308-61.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/9f8cb1f1adaa16b8eb7db02c-621-390-319-61.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/1783be39214e18d30198b115-0-451-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/e1495d7ef7f9d386001a6b48-313-451-308-62.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/acdffc42dbd0544c233906dc-621-451-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/1783be39214e18d30198b115-0-513-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/218f3a86d05cec50569232d0-313-513-308-62.png" width="31.7829787%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/acdffc42dbd0544c233906dc-621-513-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/289ed36adeb63ed4981cce69-0-575-313-62.png" width="32.2989362%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/076871fe9919364f9d46c24e-313-575-154-62.png" width="15.8914894%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/076871fe9919364f9d46c24e-467-575-154-62.png" width="15.8914894%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/46e1ec5dbf81b1bf4f8526fb-621-575-319-62.png" width="32.9180851%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/scarlet-violet/d-4-10-1-off-open.md"><img src="../../tiles/159dc62957fc5e6b5ea38763-0-637-940-123.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
-
-The screen is off. [Power on](../../pages/scarlet-violet/d-4-10-1-on-open.md "Power on the screen; restore the current selection.") to resume.
-
-[View rear](../../pages/scarlet-violet/d-4-10-1-off-closed.md "View rear; preserve the selection and power state.") · [Power on](../../pages/scarlet-violet/d-4-10-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -21,13 +21,16 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/f35a78eec6e6b968c2cbdb51.svg" width="100%" alt="Button guide diagram of Paldea · Scarlet / Violet Pokédex, open reference view">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the View rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. Static views on GitHub.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

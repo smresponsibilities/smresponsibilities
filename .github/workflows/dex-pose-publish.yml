@@ -1,0 +1,60 @@
+name: Publish visible Dex movement controls
+on:
+  push:
+    branches: [feat/dex-visible-pose-controls]
+    paths:
+      - 'scripts/build-dex-nav.mjs'
+      - 'scripts/dex-spacing.mjs'
+      - 'scripts/check-dex-spacing-only.mjs'
+      - 'scripts/dex-button-guide.mjs'
+      - 'scripts/check-dex-pose-controls.mjs'
+      - 'scripts/dex-nav-oracle.mjs'
+      - 'scripts/check-dex-button-guide.mjs'
+      - '.github/workflows/dex-pose-publish.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dex-visible-pose-publication
+  cancel-in-progress: true
+jobs:
+  regenerate:
+    if: github.ref == 'refs/heads/feat/dex-visible-pose-controls'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/dex-visible-pose-controls
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright pngjs@7.0.0
+      - run: node scripts/build-dex-nav.mjs --reuse-primary
+      - run: node scripts/check-dex-spacing-only.mjs f4cb402d70175f1a66f6c44c46d6008fe780a82d
+      - run: node scripts/check-dex-pose-controls.mjs
+      - run: node scripts/check-dex-movement.mjs
+      - run: node scripts/check-dex-state-graph.mjs
+      - run: node scripts/check-dex-button-guide.mjs
+      - name: Assert all original artwork is unchanged
+        run: |
+          git diff --exit-code -- dex-assets dex-play/art dex-play/tiles dex-play/raster dex-motion.gif dex-preview.png dex-preview.svg profile-assets tech-assets
+          test -z "$(git ls-files --others --exclude-standard -- dex-assets dex-play/art dex-play/tiles dex-play/raster)"
+      - name: Publish generated Markdown only
+        run: |
+          cp .scratch/dex-graph/results.json docs/dex-original-graph.json
+          cp .scratch/dex-guide/report.json docs/dex-button-guide-report.json
+          git add README.md dex-play/pages docs/dex-original-graph.json docs/dex-button-guide-report.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish decluttered spacing across every device state'
+          git push origin HEAD:refs/heads/feat/dex-visible-pose-controls
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dex-pose-validation
+          path: |
+            .scratch/dex-graph/results.json
+            .scratch/dex-guide/report.json

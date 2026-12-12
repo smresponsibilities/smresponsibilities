@@ -68,7 +68,7 @@ export function actionDescription(action,s){
  if(action==='toggle')return s.open?'Lock this device view; keep its selection.':'Unlock the device view; restore its selection.';
  if(action==='reset')return 'Return this generation to its initial open, powered-on Profile menu.';
  if(!s.open)return 'Inactive while locked. Unlock the device first.';
- if(action==='power')return s.power?'Power off the screen; preserve the current selection.':'Power on the screen; restore the current selection.';
+ if(action==='power')return s.power?'Power off; keep selection.':'Power on the screen; restore the current selection.';
  if(!s.power)return 'Inactive while powered off. Power on first.';
  if(action.startsWith('row:'))return mode==='menu'?'Open this section and select its first entry.':mode==='list'?'Open this entry on its description page.':'No action on this detail text.';
  if(action.startsWith('section-'))return 'Open '+['Profile','Moves / Projects','Encounters','Ribbons','Developer Dex'][Number(action.slice(8))]+' and select its first entry.';
@@ -81,13 +81,13 @@ export function actionDescription(action,s){
   return 'Select the '+(action==='left'?'previous':'next')+' section, wrapping at the ends; select its first entry'+(mode==='list'?' and stay in the entry list.':'.');
  }
  if(action==='confirm')return mode==='menu'?'Open the selected section.':mode==='list'?'Open the selected entry on its description page.':s.page?'Return to the description page.':'Keep the current description page.';
- if(action==='back')return mode==='detail'?'Return to this section’s list with the current entry selected.':mode==='list'?'Return to the main menu with this section selected.':'Already at the main menu; keep the selected section.';
- if(action==='menu')return 'Show the main menu with the current section selected.';
+ if(action==='back')return mode==='detail'?'Back to list; keep selection.':mode==='list'?'Return to the main menu with this section selected.':'Already at the main menu; keep the selected section.';
+ if(action==='menu')return 'Open menu; keep selection.';
  throw Error('Unknown guide action '+action);
 }
-export function screenDescription(s){
+export function screenDescription(s,d){
  const mode=({m:'menu',l:'list',d:'detail'})[s.mode]||s.mode;
- if(!s.open)return 'Inactive while locked; use the unlock link or closed artwork.';
+ if(!s.open)return d?.rear?'Flip to front first.':'Open the device first.';
  if(!s.power)return 'Inactive while powered off; use the Power on link.';
  if(mode==='detail')return 'Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.';
  return (mode==='menu'?'Five section rows open their sections.':'Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive.')+' Header opens the main menu; bottom left goes back; bottom right opens the main menu.';
@@ -357,5 +357,6 @@ export function movement(d){
  if(type.includes('hinge-x'))return {open:'Open top cover',close:'Close top cover',note:'The top cover hinges vertically in the original design.'};
  if(d.id==='black')return {open:'Extend screen tray',close:'Retract screen tray',note:'The upper tray slides vertically; the lower body stays fixed.'};
  if(d.id==='x')return {open:'Separate display halves',close:'Close display halves',note:'The upper and lower halves slide in opposite vertical directions.'};
- return {open:'Return to front',close:'View rear',note:'This design has no closing lid; the alternate artwork shows the rear view.'};
+ if(d.rear)return {open:'Flip to front',close:'Flip to rear',note:'This design has no closing lid; the alternate artwork shows the rear view.'};
+ throw Error('Unmapped device movement '+d.id);
 }

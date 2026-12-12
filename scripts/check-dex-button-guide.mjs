@@ -32,7 +32,7 @@ const report=[];
 async function audit(d,s,file,body){
  const guide=body.match(/<details>\s*<summary><strong>Button guide<\/strong><\/summary>([\s\S]*?)<\/details>/)?.[1];
  assert.ok(guide,'missing guide '+file);
- assert.ok(guide.includes('Open reference diagram (not a live view).'));
+ assert.ok(guide.includes(d.controls.length?'Numbers identify physical buttons.':'Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.'));
  const path=guide.match(/<img src="([^"]+)"[^>]*alt="Button guide diagram of /)?.[1];
  assert.ok(path,'missing diagram '+file);
  const absolute=resolve(dirname(file),path);
@@ -53,7 +53,7 @@ async function audit(d,s,file,body){
  assert.equal(cache.get(absolute),d.id,'wrong device diagram '+file);
  const table=[...guide.matchAll(/^\| (\d+) \| (.*?) \| (.*?) \|$/gm)];
  assert.equal(table.length,d.controls.length,'wrong row count '+file);
- assert.ok(guide.includes('**How to use this view:** '+screenDescription(s)),'wrong display help '+file);
+ assert.ok(guide.includes('**How to use this view:**  \n'+screenDescription(s,d)),'wrong display help '+file);
  assert.ok(guide.includes(movement(d).note),'wrong movement guide '+file);
  for(const [i,c] of d.controls.entries()){
   const row=table[i],active=s.open&&(s.power||c.action==='power');
@@ -67,7 +67,7 @@ async function audit(d,s,file,body){
   rows++;
  }
  if(!d.controls.length){assert.ok(guide.includes('no mapped physical navigation buttons'));assert.ok(guide.includes('No numbered callouts'));}
- if(d.screens.some(x=>x.role!=='main'))assert.ok(guide.includes('secondary display is decorative'));
+ if(d.screens.some(x=>x.role!=='main'))assert.ok(guide.includes('Secondary display is decorative.'));
  pages++;
 }
 for(const d of devices){

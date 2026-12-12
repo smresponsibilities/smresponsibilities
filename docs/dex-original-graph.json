@@ -7,7 +7,7 @@
     {
       "device": "red",
       "states": 500,
-      "links": 32506,
+      "links": 32091,
       "slices": 20750,
       "active": 5963,
       "failed": 0
@@ -15,7 +15,7 @@
     {
       "device": "gold",
       "states": 500,
-      "links": 21756,
+      "links": 21341,
       "slices": 12000,
       "active": 2338,
       "failed": 0
@@ -23,7 +23,7 @@
     {
       "device": "ruby",
       "states": 500,
-      "links": 20631,
+      "links": 20216,
       "slices": 11000,
       "active": 2463,
       "failed": 0
@@ -31,7 +31,7 @@
     {
       "device": "diamond",
       "states": 500,
-      "links": 21131,
+      "links": 20716,
       "slices": 11500,
       "active": 1838,
       "failed": 0
@@ -39,7 +39,7 @@
     {
       "device": "heartgold",
       "states": 500,
-      "links": 14756,
+      "links": 14341,
       "slices": 6000,
       "active": 588,
       "failed": 0
@@ -47,7 +47,7 @@
     {
       "device": "black",
       "states": 500,
-      "links": 17381,
+      "links": 16966,
       "slices": 8250,
       "active": 1088,
       "failed": 0
@@ -55,7 +55,7 @@
     {
       "device": "x",
       "states": 500,
-      "links": 14756,
+      "links": 14341,
       "slices": 6000,
       "active": 588,
       "failed": 0
@@ -63,7 +63,7 @@
     {
       "device": "sun-moon",
       "states": 500,
-      "links": 14756,
+      "links": 14341,
       "slices": 6000,
       "active": 588,
       "failed": 0
@@ -71,7 +71,7 @@
     {
       "device": "sword-shield",
       "states": 500,
-      "links": 14756,
+      "links": 14341,
       "slices": 6000,
       "active": 588,
       "failed": 0
@@ -79,7 +79,7 @@
     {
       "device": "scarlet-violet",
       "states": 500,
-      "links": 14756,
+      "links": 14341,
       "slices": 6000,
       "active": 588,
       "failed": 0
