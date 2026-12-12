@@ -14,7 +14,7 @@ function approvedEdits(body){
 const base=process.argv[2];
 assert.match(base||'',/^[a-f0-9]{40}$/,'provide the pre-spacing commit');
 const paths=['README.md',...devices.flatMap(d=>[...states()].map(s=>pathFor(d,s)))];
-const oldPreview="<p align=\"center\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"dex-preview.png\"><img src=\"dex-preview.svg\" width=\"480\" alt=\"Original animated Pokédex preview — nine generations\"></picture></p>",newPreview="<p align=\"center\"><a href=\"https://shivammahajan.com/generation-device/\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"dex-preview.png\"><img src=\"dex-preview.svg\" width=\"480\" alt=\"Original animated Pokédex preview — nine generations\"></picture></a></p>\n\n<p align=\"center\"><a href=\"https://shivammahajan.com/generation-device/\"><strong>Play the live demo</strong></a></p>";
+const oldPreview="<p align=\"center\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"dex-preview.png\"><img src=\"dex-preview.svg\" width=\"480\" alt=\"Original animated Pokédex preview — nine generations\"></picture></p>",newPreview="<p align=\"center\"><a href=\"https://shivammahajan.com/\"><picture><source media=\"(prefers-reduced-motion: reduce)\" srcset=\"dex-preview.png\"><img src=\"dex-preview.svg\" width=\"480\" alt=\"Original animated Pokédex preview — nine generations\"></picture></a></p>\n\n<p align=\"center\"><a href=\"https://shivammahajan.com/\"><strong>Explore my interactive portfolio</strong></a></p>";
 for(const path of paths){
  const before=execFileSync('git',['show',base+':'+path],{encoding:'utf8',maxBuffer:4*1024*1024});
  const after=await readFile(path,'utf8');

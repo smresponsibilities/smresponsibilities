@@ -15,4 +15,4 @@ No proposals are applied. Do not remove or shorten content until explicitly appr
 
 ## Approval received
 
-Implemented 2, 3, 5, 6 and 7 only. #6 uses “Find the buttons.” #1 and #4 unchanged. Animated preview stays visible, with both the picture and separate “Play the live demo” link targeting https://shivammahajan.com/generation-device/. Reduced-motion picture source stays intact. Website route confirmed in portfolio main at public/generation-device/index.html; live HTTP verification unavailable. Guard compares all pages against the exact allowed edits. Artwork and button hitboxes remain unchanged. Native visual review and CI pending.
+Implemented 2, 3, 5, 6 and 7 only. #6 uses “Find the buttons.” #1 and #4 unchanged. Animated preview stays visible, with both the picture and separate “Explore my interactive portfolio” link targeting https://shivammahajan.com/. Reduced-motion picture source stays intact. Both links intentionally target the portfolio homepage, not the standalone device route. Live click verification pending. Guard compares all pages against the exact allowed edits. Artwork and button hitboxes remain unchanged. Native visual review and CI pending.
