@@ -1,4 +1,4 @@
-// Generated from approved portfolio main; commit 248b0b9de564a66d7ed6fa3e69f4da30ede0e80f
+// Generated from approved portfolio main; commit c88ed0000448b07b7eaae1451b9f53b681f9e19b
 export const sections = [
   {
     "name": "PROFILE",
