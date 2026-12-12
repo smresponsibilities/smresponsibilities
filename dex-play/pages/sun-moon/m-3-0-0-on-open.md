@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/m-3-0-0-on-open.md) · [II](../../pages/gold/m-3-0-0-on-open.md) · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · [VI](../../pages/x/m-3-0-0-on-open.md) · **VII** · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/m-3-0-0-on-open.md) · [II](../../pages/gold/m-3-0-0-on-open.md) · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · [VI](../../pages/x/m-3-0-0-on-open.md) · **VII** · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
 
 **Alola · Sun / Moon** · Main menu
 
-**Device controls:** [Flip to rear](../../pages/sun-moon/m-3-0-0-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sun-moon/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Flip to rear](../../pages/sun-moon/m-3-0-0-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sun-moon/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/ddb717444fe8afe0aae54b48.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/52c4212c192f676becd49e5f.png -->
@@ -12,7 +14,8 @@
 
 [About me](../../pages/sun-moon/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](../../pages/sun-moon/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](../../pages/sun-moon/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](../../pages/sun-moon/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](../../pages/sun-moon/l-4-0-0-on-open.md "Open this section and select its first entry.")
 
-**Controls:** [↑ Previous](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/sun-moon/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/sun-moon/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -23,15 +26,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/29238c4ac995e0db16317655.svg" width="100%" alt="Button guide diagram of Alola · Sun / Moon Pokédex, open reference view">
 
-**How to use this view:** Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous section](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/sun-moon/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/sun-moon/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/sun-moon/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous section](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/sun-moon/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/sun-moon/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/sun-moon/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/sun-moon/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/sun-moon/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

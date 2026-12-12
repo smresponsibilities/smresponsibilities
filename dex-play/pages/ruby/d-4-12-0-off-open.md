@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-12-0-off-open.md) · [II](../../pages/gold/d-4-12-0-off-open.md) · **III** · [IV](../../pages/diamond/d-4-12-0-off-open.md) · [IV-r](../../pages/heartgold/d-4-12-0-off-open.md) · [V](../../pages/black/d-4-12-0-off-open.md) · [VI](../../pages/x/d-4-12-0-off-open.md) · [VII](../../pages/sun-moon/d-4-12-0-off-open.md) · [VIII](../../pages/sword-shield/d-4-12-0-off-open.md) · [IX](../../pages/scarlet-violet/d-4-12-0-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-4-12-0-off-open.md) · [II](../../pages/gold/d-4-12-0-off-open.md) · **III** · [IV](../../pages/diamond/d-4-12-0-off-open.md) · [IV-r](../../pages/heartgold/d-4-12-0-off-open.md) · [V](../../pages/black/d-4-12-0-off-open.md) · [VI](../../pages/x/d-4-12-0-off-open.md) · [VII](../../pages/sun-moon/d-4-12-0-off-open.md) · [VIII](../../pages/sword-shield/d-4-12-0-off-open.md) · [IX](../../pages/scarlet-violet/d-4-12-0-off-open.md)
 
 **Hoenn · Ruby / Sapphire** · Powered off
 
-**Device controls:** [Close side cover](../../pages/ruby/d-4-12-0-off-closed.md "Close side cover; preserve the selection and power state.") · [Power on](../../pages/ruby/d-4-12-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close side cover](../../pages/ruby/d-4-12-0-off-closed.md "Close side cover; preserve the selection and power state.") · [Power on](../../pages/ruby/d-4-12-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/6df6749cfd0c83202c87767b.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/248835458e535f22a1d9dce4.png -->
@@ -21,7 +23,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
 
@@ -35,8 +38,10 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | Left white key | Inactive while powered off. Power on first. |
 | 7 | Right white key | Inactive while powered off. Power on first. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close side cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

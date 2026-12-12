@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/m-4-0-0-on-open.md) · [II](../../pages/gold/m-4-0-0-on-open.md) · **III** · [IV](../../pages/diamond/m-4-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-4-0-0-on-open.md) · [V](../../pages/black/m-4-0-0-on-open.md) · [VI](../../pages/x/m-4-0-0-on-open.md) · [VII](../../pages/sun-moon/m-4-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-4-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/m-4-0-0-on-open.md) · [II](../../pages/gold/m-4-0-0-on-open.md) · **III** · [IV](../../pages/diamond/m-4-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-4-0-0-on-open.md) · [V](../../pages/black/m-4-0-0-on-open.md) · [VI](../../pages/x/m-4-0-0-on-open.md) · [VII](../../pages/sun-moon/m-4-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-4-0-0-on-open.md)
 
 **Hoenn · Ruby / Sapphire** · Main menu
 
-**Device controls:** [Close side cover](../../pages/ruby/m-4-0-0-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](../../pages/ruby/m-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Close side cover](../../pages/ruby/m-4-0-0-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](../../pages/ruby/m-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/bce27d5714927cb7d1b9f769.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/3fa745026a82e8fa60f656ce.png -->
@@ -12,7 +14,8 @@
 
 [About me](../../pages/ruby/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](../../pages/ruby/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](../../pages/ruby/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](../../pages/ruby/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](../../pages/ruby/l-4-0-0-on-open.md "Open this section and select its first entry.")
 
-**Controls:** [↑ Previous](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/ruby/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/ruby/l-4-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/ruby/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/ruby/l-4-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -23,7 +26,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
 
-**How to use this view:** Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
 
@@ -37,10 +41,13 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | [Left white key](../../pages/ruby/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") | Already at the main menu; keep the selected section. |
 | 7 | [Right white key](../../pages/ruby/m-4-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close side cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous section](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/ruby/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/ruby/m-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/ruby/l-4-0-0-on-open.md "Open the selected section.") · [Back](../../pages/ruby/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/ruby/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous section](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/ruby/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/ruby/m-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/ruby/m-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/ruby/l-4-0-0-on-open.md "Open the selected section.") · [Back](../../pages/ruby/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/ruby/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

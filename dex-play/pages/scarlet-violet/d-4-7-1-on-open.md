@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-7-1-on-open.md) · [II](../../pages/gold/d-4-7-1-on-open.md) · [III](../../pages/ruby/d-4-7-1-on-open.md) · [IV](../../pages/diamond/d-4-7-1-on-open.md) · [IV-r](../../pages/heartgold/d-4-7-1-on-open.md) · [V](../../pages/black/d-4-7-1-on-open.md) · [VI](../../pages/x/d-4-7-1-on-open.md) · [VII](../../pages/sun-moon/d-4-7-1-on-open.md) · [VIII](../../pages/sword-shield/d-4-7-1-on-open.md) · **IX**
+**Choose a generation:**  
+[I](../../pages/red/d-4-7-1-on-open.md) · [II](../../pages/gold/d-4-7-1-on-open.md) · [III](../../pages/ruby/d-4-7-1-on-open.md) · [IV](../../pages/diamond/d-4-7-1-on-open.md) · [IV-r](../../pages/heartgold/d-4-7-1-on-open.md) · [V](../../pages/black/d-4-7-1-on-open.md) · [VI](../../pages/x/d-4-7-1-on-open.md) · [VII](../../pages/sun-moon/d-4-7-1-on-open.md) · [VIII](../../pages/sword-shield/d-4-7-1-on-open.md) · **IX**
 
 **Paldea · Scarlet / Violet** · Developer Dex / 008 · PULKITGXRG
 
-**Device controls:** [Flip to rear](../../pages/scarlet-violet/d-4-7-1-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/scarlet-violet/d-4-7-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Flip to rear](../../pages/scarlet-violet/d-4-7-1-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/scarlet-violet/d-4-7-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/6a7323c2b33caa61db00024b.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/4faa6cc2390c85efcaa9714b.png -->
@@ -34,15 +36,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/f35a78eec6e6b968c2cbdb51.svg" width="100%" alt="Button guide diagram of Paldea · Scarlet / Violet Pokédex, open reference view">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/scarlet-violet/d-4-6-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/scarlet-violet/d-4-8-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/scarlet-violet/d-4-7-0-on-open.md "Show the description page.") · [Description →](../../pages/scarlet-violet/d-4-7-0-on-open.md "Show the description page.") · [Description](../../pages/scarlet-violet/d-4-7-0-on-open.md "Return to the description page.") · [Back](../../pages/scarlet-violet/l-4-7-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/scarlet-violet/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/scarlet-violet/d-4-6-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/scarlet-violet/d-4-8-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/scarlet-violet/d-4-7-0-on-open.md "Show the description page.") · [Description →](../../pages/scarlet-violet/d-4-7-0-on-open.md "Show the description page.") · [Description](../../pages/scarlet-violet/d-4-7-0-on-open.md "Return to the description page.") · [Back](../../pages/scarlet-violet/l-4-7-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/scarlet-violet/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

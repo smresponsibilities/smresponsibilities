@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-5-1-off-open.md) · [II](../../pages/gold/d-4-5-1-off-open.md) · [III](../../pages/ruby/d-4-5-1-off-open.md) · [IV](../../pages/diamond/d-4-5-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-5-1-off-open.md) · [V](../../pages/black/d-4-5-1-off-open.md) · **VI** · [VII](../../pages/sun-moon/d-4-5-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-5-1-off-open.md) · [IX](../../pages/scarlet-violet/d-4-5-1-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-4-5-1-off-open.md) · [II](../../pages/gold/d-4-5-1-off-open.md) · [III](../../pages/ruby/d-4-5-1-off-open.md) · [IV](../../pages/diamond/d-4-5-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-5-1-off-open.md) · [V](../../pages/black/d-4-5-1-off-open.md) · **VI** · [VII](../../pages/sun-moon/d-4-5-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-5-1-off-open.md) · [IX](../../pages/scarlet-violet/d-4-5-1-off-open.md)
 
 **Kalos · X / Y** · Powered off
 
-**Device controls:** [Close display halves](../../pages/x/d-4-5-1-off-closed.md "Close display halves; preserve the selection and power state.") · [Power on](../../pages/x/d-4-5-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close display halves](../../pages/x/d-4-5-1-off-closed.md "Close display halves; preserve the selection and power state.") · [Power on](../../pages/x/d-4-5-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/37ad214daac5ecfc97d77a66.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/47d06727719ec710ffc2ea1d.png -->
@@ -21,13 +23,16 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close display halves link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/l-0-1-0-off-open.md) · [II](../../pages/gold/l-0-1-0-off-open.md) · [III](../../pages/ruby/l-0-1-0-off-open.md) · [IV](../../pages/diamond/l-0-1-0-off-open.md) · [IV-r](../../pages/heartgold/l-0-1-0-off-open.md) · [V](../../pages/black/l-0-1-0-off-open.md) · [VI](../../pages/x/l-0-1-0-off-open.md) · **VII** · [VIII](../../pages/sword-shield/l-0-1-0-off-open.md) · [IX](../../pages/scarlet-violet/l-0-1-0-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/l-0-1-0-off-open.md) · [II](../../pages/gold/l-0-1-0-off-open.md) · [III](../../pages/ruby/l-0-1-0-off-open.md) · [IV](../../pages/diamond/l-0-1-0-off-open.md) · [IV-r](../../pages/heartgold/l-0-1-0-off-open.md) · [V](../../pages/black/l-0-1-0-off-open.md) · [VI](../../pages/x/l-0-1-0-off-open.md) · **VII** · [VIII](../../pages/sword-shield/l-0-1-0-off-open.md) · [IX](../../pages/scarlet-violet/l-0-1-0-off-open.md)
 
 **Alola · Sun / Moon** · Powered off
 
-**Device controls:** [Flip to rear](../../pages/sun-moon/l-0-1-0-off-closed.md "Flip to rear; preserve the selection and power state.") · [Power on](../../pages/sun-moon/l-0-1-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Flip to rear](../../pages/sun-moon/l-0-1-0-off-closed.md "Flip to rear; preserve the selection and power state.") · [Power on](../../pages/sun-moon/l-0-1-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/f0697801e7eb6029fd844e69.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/1eeddcb69934e990008b0f37.png -->
@@ -21,13 +23,16 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/29238c4ac995e0db16317655.svg" width="100%" alt="Button guide diagram of Alola · Sun / Moon Pokédex, open reference view">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-2-0-1-on-open.md) · [II](../../pages/gold/d-2-0-1-on-open.md) · [III](../../pages/ruby/d-2-0-1-on-open.md) · [IV](../../pages/diamond/d-2-0-1-on-open.md) · [IV-r](../../pages/heartgold/d-2-0-1-on-open.md) · **V** · [VI](../../pages/x/d-2-0-1-on-open.md) · [VII](../../pages/sun-moon/d-2-0-1-on-open.md) · [VIII](../../pages/sword-shield/d-2-0-1-on-open.md) · [IX](../../pages/scarlet-violet/d-2-0-1-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-2-0-1-on-open.md) · [II](../../pages/gold/d-2-0-1-on-open.md) · [III](../../pages/ruby/d-2-0-1-on-open.md) · [IV](../../pages/diamond/d-2-0-1-on-open.md) · [IV-r](../../pages/heartgold/d-2-0-1-on-open.md) · **V** · [VI](../../pages/x/d-2-0-1-on-open.md) · [VII](../../pages/sun-moon/d-2-0-1-on-open.md) · [VIII](../../pages/sword-shield/d-2-0-1-on-open.md) · [IX](../../pages/scarlet-violet/d-2-0-1-on-open.md)
 
 **Unova · Black / White** · Work experience / MORGAN STANLEY
 
-**Device controls:** [Retract screen tray](../../pages/black/d-2-0-1-on-closed.md "Retract screen tray; preserve the selection and power state.") · [Power off](../../pages/black/d-2-0-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Retract screen tray](../../pages/black/d-2-0-1-on-closed.md "Retract screen tray; preserve the selection and power state.") · [Power off](../../pages/black/d-2-0-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/c9397848160b8b26addd58c5.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/771d0927e8a2ae1b1815b745.png -->
@@ -27,7 +29,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/91b197afcd24e7d6828e70f3.svg" width="100%" alt="Button guide diagram of Unova · Black / White Pokédex, open reference view; 1 is Central white round button; 2 is Green side switch">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -36,10 +39,13 @@ Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses
 | 1 | [Central white round button](../../pages/black/d-2-0-0-on-open.md "Return to the description page.") | Return to the description page. |
 | 2 | [Green side switch](../../pages/black/d-2-0-1-off-open.md "Power off the screen; preserve the current selection.") | Power off the screen; preserve the current selection. |
 
-**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Retract screen tray link. **Power:** Use the numbered power control or the text link. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the numbered power control or the text link.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/black/d-2-1-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/black/d-2-1-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/black/d-2-0-0-on-open.md "Show the description page.") · [Description →](../../pages/black/d-2-0-0-on-open.md "Show the description page.") · [Description](../../pages/black/d-2-0-0-on-open.md "Return to the description page.") · [Back](../../pages/black/l-2-0-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/black/m-2-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/black/d-2-1-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/black/d-2-1-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/black/d-2-0-0-on-open.md "Show the description page.") · [Description →](../../pages/black/d-2-0-0-on-open.md "Show the description page.") · [Description](../../pages/black/d-2-0-0-on-open.md "Return to the description page.") · [Back](../../pages/black/l-2-0-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/black/m-2-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

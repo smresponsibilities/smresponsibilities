@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/m-3-0-0-on-open.md) · [II](../../pages/gold/m-3-0-0-on-open.md) · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/m-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/m-3-0-0-on-open.md) · [II](../../pages/gold/m-3-0-0-on-open.md) · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/m-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
 
 **Kalos · X / Y** · Main menu
 
-**Device controls:** [Close display halves](../../pages/x/m-3-0-0-on-closed.md "Close display halves; preserve the selection and power state.") · [Power off](../../pages/x/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Close display halves](../../pages/x/m-3-0-0-on-closed.md "Close display halves; preserve the selection and power state.") · [Power off](../../pages/x/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/27cadff87e5823636970a31d.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/295952d17eab5e1aab32dc0d.png -->
@@ -12,7 +14,8 @@
 
 [About me](../../pages/x/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](../../pages/x/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](../../pages/x/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](../../pages/x/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](../../pages/x/l-4-0-0-on-open.md "Open this section and select its first entry.")
 
-**Controls:** [↑ Previous](../../pages/x/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/x/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/x/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/x/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/x/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/x/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -23,15 +26,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
 
-**How to use this view:** Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close display halves link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous section](../../pages/x/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/x/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/x/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/x/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/x/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/x/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/x/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous section](../../pages/x/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/x/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/x/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/x/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/x/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/x/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/x/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

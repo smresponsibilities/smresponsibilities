@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/m-4-0-0-on-open.md) · [II](../../pages/gold/m-4-0-0-on-open.md) · [III](../../pages/ruby/m-4-0-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/m-4-0-0-on-open.md) · [V](../../pages/black/m-4-0-0-on-open.md) · [VI](../../pages/x/m-4-0-0-on-open.md) · [VII](../../pages/sun-moon/m-4-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-4-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/m-4-0-0-on-open.md) · [II](../../pages/gold/m-4-0-0-on-open.md) · [III](../../pages/ruby/m-4-0-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/m-4-0-0-on-open.md) · [V](../../pages/black/m-4-0-0-on-open.md) · [VI](../../pages/x/m-4-0-0-on-open.md) · [VII](../../pages/sun-moon/m-4-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-4-0-0-on-open.md)
 
 **Sinnoh · Diamond / Pearl** · Main menu
 
-**Device controls:** [Close top cover](../../pages/diamond/m-4-0-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/m-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Close top cover](../../pages/diamond/m-4-0-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/m-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/962020b0648b6f2d422e1e39.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/d86047e10644717e7813d265.png -->
@@ -12,7 +14,8 @@
 
 [About me](../../pages/diamond/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](../../pages/diamond/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](../../pages/diamond/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](../../pages/diamond/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](../../pages/diamond/l-4-0-0-on-open.md "Open this section and select its first entry.")
 
-**Controls:** [↑ Previous](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/diamond/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/diamond/l-4-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/diamond/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/diamond/l-4-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -23,7 +26,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/c7ff98d8b0608683f292c261.svg" width="100%" alt="Button guide diagram of Sinnoh · Diamond / Pearl Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Large green round button; 6 is Upper silver button; 7 is Lower silver button">
 
-**How to use this view:** Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -37,10 +41,13 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | [Upper silver button](../../pages/diamond/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") | Already at the main menu; keep the selected section. |
 | 7 | [Lower silver button](../../pages/diamond/m-4-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous section](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/diamond/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/diamond/m-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/diamond/l-4-0-0-on-open.md "Open the selected section.") · [Back](../../pages/diamond/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/diamond/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous section](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/diamond/m-0-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/diamond/m-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/diamond/m-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/diamond/l-4-0-0-on-open.md "Open the selected section.") · [Back](../../pages/diamond/m-4-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/diamond/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

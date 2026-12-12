@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/l-4-10-0-off-open.md) · [II](../../pages/gold/l-4-10-0-off-open.md) · [III](../../pages/ruby/l-4-10-0-off-open.md) · **IV** · [IV-r](../../pages/heartgold/l-4-10-0-off-open.md) · [V](../../pages/black/l-4-10-0-off-open.md) · [VI](../../pages/x/l-4-10-0-off-open.md) · [VII](../../pages/sun-moon/l-4-10-0-off-open.md) · [VIII](../../pages/sword-shield/l-4-10-0-off-open.md) · [IX](../../pages/scarlet-violet/l-4-10-0-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/l-4-10-0-off-open.md) · [II](../../pages/gold/l-4-10-0-off-open.md) · [III](../../pages/ruby/l-4-10-0-off-open.md) · **IV** · [IV-r](../../pages/heartgold/l-4-10-0-off-open.md) · [V](../../pages/black/l-4-10-0-off-open.md) · [VI](../../pages/x/l-4-10-0-off-open.md) · [VII](../../pages/sun-moon/l-4-10-0-off-open.md) · [VIII](../../pages/sword-shield/l-4-10-0-off-open.md) · [IX](../../pages/scarlet-violet/l-4-10-0-off-open.md)
 
 **Sinnoh · Diamond / Pearl** · Powered off
 
-**Device controls:** [Close top cover](../../pages/diamond/l-4-10-0-off-closed.md "Close top cover; preserve the selection and power state.") · [Power on](../../pages/diamond/l-4-10-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close top cover](../../pages/diamond/l-4-10-0-off-closed.md "Close top cover; preserve the selection and power state.") · [Power on](../../pages/diamond/l-4-10-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/be317a41da481a3d641ad685.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/22cda7db74d8e280b5730c70.png -->
@@ -21,7 +23,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/c7ff98d8b0608683f292c261.svg" width="100%" alt="Button guide diagram of Sinnoh · Diamond / Pearl Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Large green round button; 6 is Upper silver button; 7 is Lower silver button">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -35,8 +38,10 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | Upper silver button | Inactive while powered off. Power on first. |
 | 7 | Lower silver button | Inactive while powered off. Power on first. |
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

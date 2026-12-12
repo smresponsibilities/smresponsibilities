@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-3-3-1-on-open.md) · [II](../../pages/gold/d-3-3-1-on-open.md) · [III](../../pages/ruby/d-3-3-1-on-open.md) · [IV](../../pages/diamond/d-3-3-1-on-open.md) · [IV-r](../../pages/heartgold/d-3-3-1-on-open.md) · [V](../../pages/black/d-3-3-1-on-open.md) · [VI](../../pages/x/d-3-3-1-on-open.md) · [VII](../../pages/sun-moon/d-3-3-1-on-open.md) · **VIII** · [IX](../../pages/scarlet-violet/d-3-3-1-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-3-3-1-on-open.md) · [II](../../pages/gold/d-3-3-1-on-open.md) · [III](../../pages/ruby/d-3-3-1-on-open.md) · [IV](../../pages/diamond/d-3-3-1-on-open.md) · [IV-r](../../pages/heartgold/d-3-3-1-on-open.md) · [V](../../pages/black/d-3-3-1-on-open.md) · [VI](../../pages/x/d-3-3-1-on-open.md) · [VII](../../pages/sun-moon/d-3-3-1-on-open.md) · **VIII** · [IX](../../pages/scarlet-violet/d-3-3-1-on-open.md)
 
 **Galar · Sword / Shield** · Achievements / PROBLEM SOLVER
 
-**Device controls:** [Flip to rear](../../pages/sword-shield/d-3-3-1-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sword-shield/d-3-3-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Flip to rear](../../pages/sword-shield/d-3-3-1-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sword-shield/d-3-3-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/sword-shield/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/f0f85f79e382c9b2d7cb6d80.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/0f577b0df389691f5a54ad45.png -->
@@ -28,15 +30,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/19b08f8f1d34d105f27b1e61.svg" width="100%" alt="Button guide diagram of Galar · Sword / Shield Pokédex, open reference view">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/sword-shield/d-3-2-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/sword-shield/d-3-4-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/sword-shield/d-3-3-0-on-open.md "Show the description page.") · [Description →](../../pages/sword-shield/d-3-3-0-on-open.md "Show the description page.") · [Description](../../pages/sword-shield/d-3-3-0-on-open.md "Return to the description page.") · [Back](../../pages/sword-shield/l-3-3-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/sword-shield/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/sword-shield/d-3-2-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/sword-shield/d-3-4-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/sword-shield/d-3-3-0-on-open.md "Show the description page.") · [Description →](../../pages/sword-shield/d-3-3-0-on-open.md "Show the description page.") · [Description](../../pages/sword-shield/d-3-3-0-on-open.md "Return to the description page.") · [Back](../../pages/sword-shield/l-3-3-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/sword-shield/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

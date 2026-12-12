@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-2-0-0-on-open.md) · [II](../../pages/gold/d-2-0-0-on-open.md) · [III](../../pages/ruby/d-2-0-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/d-2-0-0-on-open.md) · [V](../../pages/black/d-2-0-0-on-open.md) · [VI](../../pages/x/d-2-0-0-on-open.md) · [VII](../../pages/sun-moon/d-2-0-0-on-open.md) · [VIII](../../pages/sword-shield/d-2-0-0-on-open.md) · [IX](../../pages/scarlet-violet/d-2-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-2-0-0-on-open.md) · [II](../../pages/gold/d-2-0-0-on-open.md) · [III](../../pages/ruby/d-2-0-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/d-2-0-0-on-open.md) · [V](../../pages/black/d-2-0-0-on-open.md) · [VI](../../pages/x/d-2-0-0-on-open.md) · [VII](../../pages/sun-moon/d-2-0-0-on-open.md) · [VIII](../../pages/sword-shield/d-2-0-0-on-open.md) · [IX](../../pages/scarlet-violet/d-2-0-0-on-open.md)
 
 **Sinnoh · Diamond / Pearl** · Work experience / MORGAN STANLEY
 
-**Device controls:** [Close top cover](../../pages/diamond/d-2-0-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/d-2-0-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close top cover](../../pages/diamond/d-2-0-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/d-2-0-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/8e712882be4b807cd8ac298a.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/f717bd3250eb96714ee1160c.png -->
@@ -25,7 +27,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/c7ff98d8b0608683f292c261.svg" width="100%" alt="Button guide diagram of Sinnoh · Diamond / Pearl Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Large green round button; 6 is Upper silver button; 7 is Lower silver button">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -39,10 +42,13 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | [Upper silver button](../../pages/diamond/l-2-0-0-on-open.md "Return to this section’s list with the current entry selected.") | Return to this section’s list with the current entry selected. |
 | 7 | [Lower silver button](../../pages/diamond/m-2-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/diamond/d-2-1-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/diamond/d-2-1-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/diamond/d-2-0-1-on-open.md "Show the facts page.") · [Facts →](../../pages/diamond/d-2-0-1-on-open.md "Show the facts page.") · [Description](../../pages/diamond/d-2-0-0-on-open.md "Keep the current description page.") · [Back](../../pages/diamond/l-2-0-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/diamond/m-2-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/diamond/d-2-1-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/diamond/d-2-1-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/diamond/d-2-0-1-on-open.md "Show the facts page.") · [Facts →](../../pages/diamond/d-2-0-1-on-open.md "Show the facts page.") · [Description](../../pages/diamond/d-2-0-0-on-open.md "Keep the current description page.") · [Back](../../pages/diamond/l-2-0-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/diamond/m-2-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

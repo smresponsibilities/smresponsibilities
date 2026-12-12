@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/l-4-0-0-on-open.md) · [II](../../pages/gold/l-4-0-0-on-open.md) · [III](../../pages/ruby/l-4-0-0-on-open.md) · [IV](../../pages/diamond/l-4-0-0-on-open.md) · [IV-r](../../pages/heartgold/l-4-0-0-on-open.md) · [V](../../pages/black/l-4-0-0-on-open.md) · [VI](../../pages/x/l-4-0-0-on-open.md) · **VII** · [VIII](../../pages/sword-shield/l-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/l-4-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/l-4-0-0-on-open.md) · [II](../../pages/gold/l-4-0-0-on-open.md) · [III](../../pages/ruby/l-4-0-0-on-open.md) · [IV](../../pages/diamond/l-4-0-0-on-open.md) · [IV-r](../../pages/heartgold/l-4-0-0-on-open.md) · [V](../../pages/black/l-4-0-0-on-open.md) · [VI](../../pages/x/l-4-0-0-on-open.md) · **VII** · [VIII](../../pages/sword-shield/l-4-0-0-on-open.md) · [IX](../../pages/scarlet-violet/l-4-0-0-on-open.md)
 
 **Alola · Sun / Moon** · Developer Dex
 
-**Device controls:** [Flip to rear](../../pages/sun-moon/l-4-0-0-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sun-moon/l-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Flip to rear](../../pages/sun-moon/l-4-0-0-on-closed.md "Flip to rear; preserve the selection and power state.") · [Power off](../../pages/sun-moon/l-4-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/77a9af5b166b1d9c79dfeadd.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/721fb296d47579225283e25d.png -->
@@ -12,7 +14,7 @@
 
 **Developer Dex — choose an entry**
 
-Selected 1 of 13. Previous / Next moves the five-row viewport; every entry is linked below.
+Selected 1 of 13.
 
 - **Selected:** [001 · SHIVAM](../../pages/sun-moon/d-4-0-0-on-open.md "Open this entry on its description page.")
 - [002 · RIYASAINII448](../../pages/sun-moon/d-4-1-0-on-open.md "Open this entry on its description page.")
@@ -28,9 +30,10 @@ Selected 1 of 13. Previous / Next moves the five-row viewport; every entry is li
 - [012 · SANSHAYP](../../pages/sun-moon/d-4-11-0-on-open.md "Open this entry on its description page.")
 - [PUBLIC ROSTER](../../pages/sun-moon/d-4-12-0-on-open.md "Open this entry on its description page.")
 
-[Back to menu](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+[Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
-**Controls:** [↑ Previous](../../pages/sun-moon/l-4-12-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/sun-moon/l-4-1-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/sun-moon/d-4-0-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/sun-moon/l-4-12-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/sun-moon/l-4-1-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/sun-moon/d-4-0-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/sun-moon/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -41,15 +44,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/29238c4ac995e0db16317655.svg" width="100%" alt="Button guide diagram of Alola · Sun / Moon Pokédex, open reference view">
 
-**How to use this view:** Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Flip to rear link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/sun-moon/l-4-12-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/sun-moon/l-4-1-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/sun-moon/l-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/sun-moon/l-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/sun-moon/d-4-0-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/sun-moon/l-4-12-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/sun-moon/l-4-1-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/sun-moon/l-3-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/sun-moon/l-0-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/sun-moon/d-4-0-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/sun-moon/m-4-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/sun-moon/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

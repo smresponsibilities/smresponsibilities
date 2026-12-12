@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-2-0-on-open.md) · [II](../../pages/gold/d-4-2-0-on-open.md) · [III](../../pages/ruby/d-4-2-0-on-open.md) · [IV](../../pages/diamond/d-4-2-0-on-open.md) · [IV-r](../../pages/heartgold/d-4-2-0-on-open.md) · [V](../../pages/black/d-4-2-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/d-4-2-0-on-open.md) · [VIII](../../pages/sword-shield/d-4-2-0-on-open.md) · [IX](../../pages/scarlet-violet/d-4-2-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-4-2-0-on-open.md) · [II](../../pages/gold/d-4-2-0-on-open.md) · [III](../../pages/ruby/d-4-2-0-on-open.md) · [IV](../../pages/diamond/d-4-2-0-on-open.md) · [IV-r](../../pages/heartgold/d-4-2-0-on-open.md) · [V](../../pages/black/d-4-2-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/d-4-2-0-on-open.md) · [VIII](../../pages/sword-shield/d-4-2-0-on-open.md) · [IX](../../pages/scarlet-violet/d-4-2-0-on-open.md)
 
 **Kalos · X / Y** · Developer Dex / 003 · NITISHMEHAN
 
-**Device controls:** [Close display halves](../../pages/x/d-4-2-0-on-closed.md "Close display halves; preserve the selection and power state.") · [Power off](../../pages/x/d-4-2-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close display halves](../../pages/x/d-4-2-0-on-closed.md "Close display halves; preserve the selection and power state.") · [Power off](../../pages/x/d-4-2-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/835e71015dec62f912c912aa.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/1950b25cd3ef3b8b945b9aad.png -->
@@ -25,15 +27,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
 
 
-**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close display halves link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper and lower halves slide in opposite vertical directions. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/x/d-4-1-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/x/d-4-3-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/x/d-4-2-1-on-open.md "Show the facts page.") · [Facts →](../../pages/x/d-4-2-1-on-open.md "Show the facts page.") · [Description](../../pages/x/d-4-2-0-on-open.md "Keep the current description page.") · [Back](../../pages/x/l-4-2-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/x/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/x/d-4-1-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/x/d-4-3-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/x/d-4-2-1-on-open.md "Show the facts page.") · [Facts →](../../pages/x/d-4-2-1-on-open.md "Show the facts page.") · [Description](../../pages/x/d-4-2-0-on-open.md "Keep the current description page.") · [Back](../../pages/x/l-4-2-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/x/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-5-1-off-open.md) · **II** · [III](../../pages/ruby/d-4-5-1-off-open.md) · [IV](../../pages/diamond/d-4-5-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-5-1-off-open.md) · [V](../../pages/black/d-4-5-1-off-open.md) · [VI](../../pages/x/d-4-5-1-off-open.md) · [VII](../../pages/sun-moon/d-4-5-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-5-1-off-open.md) · [IX](../../pages/scarlet-violet/d-4-5-1-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-4-5-1-off-open.md) · **II** · [III](../../pages/ruby/d-4-5-1-off-open.md) · [IV](../../pages/diamond/d-4-5-1-off-open.md) · [IV-r](../../pages/heartgold/d-4-5-1-off-open.md) · [V](../../pages/black/d-4-5-1-off-open.md) · [VI](../../pages/x/d-4-5-1-off-open.md) · [VII](../../pages/sun-moon/d-4-5-1-off-open.md) · [VIII](../../pages/sword-shield/d-4-5-1-off-open.md) · [IX](../../pages/scarlet-violet/d-4-5-1-off-open.md)
 
 **Johto · Gold / Silver** · Powered off
 
-**Device controls:** [Fold device](../../pages/gold/d-4-5-1-off-closed.md "Fold device; preserve the selection and power state.") · [Power on](../../pages/gold/d-4-5-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Fold device](../../pages/gold/d-4-5-1-off-closed.md "Fold device; preserve the selection and power state.") · [Power on](../../pages/gold/d-4-5-1-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/0e7a7a98450d259852123b92.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/ceabf99fbddc75323475c980.png -->
@@ -21,7 +23,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -36,8 +39,10 @@ Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses
 | 7 | Lower black oval | Inactive while powered off. Power on first. |
 | 8 | Right black round button | Inactive while powered off. Power on first. |
 
-**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Fold device link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

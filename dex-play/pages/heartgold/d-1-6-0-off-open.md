@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-1-6-0-off-open.md) · [II](../../pages/gold/d-1-6-0-off-open.md) · [III](../../pages/ruby/d-1-6-0-off-open.md) · [IV](../../pages/diamond/d-1-6-0-off-open.md) · **IV-r** · [V](../../pages/black/d-1-6-0-off-open.md) · [VI](../../pages/x/d-1-6-0-off-open.md) · [VII](../../pages/sun-moon/d-1-6-0-off-open.md) · [VIII](../../pages/sword-shield/d-1-6-0-off-open.md) · [IX](../../pages/scarlet-violet/d-1-6-0-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-1-6-0-off-open.md) · [II](../../pages/gold/d-1-6-0-off-open.md) · [III](../../pages/ruby/d-1-6-0-off-open.md) · [IV](../../pages/diamond/d-1-6-0-off-open.md) · **IV-r** · [V](../../pages/black/d-1-6-0-off-open.md) · [VI](../../pages/x/d-1-6-0-off-open.md) · [VII](../../pages/sun-moon/d-1-6-0-off-open.md) · [VIII](../../pages/sword-shield/d-1-6-0-off-open.md) · [IX](../../pages/scarlet-violet/d-1-6-0-off-open.md)
 
 **Johto · HeartGold / SoulSilver** · Powered off
 
-**Device controls:** [Close top cover](../../pages/heartgold/d-1-6-0-off-closed.md "Close top cover; preserve the selection and power state.") · [Power on](../../pages/heartgold/d-1-6-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close top cover](../../pages/heartgold/d-1-6-0-off-closed.md "Close top cover; preserve the selection and power state.") · [Power on](../../pages/heartgold/d-1-6-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/33783c696d193ddaf4ec825e.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/f7579a17e8c51069ed8ad3ca.png -->
@@ -21,13 +23,16 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/b6ef5d6b8ec6748f06ecb72d.svg" width="100%" alt="Button guide diagram of Johto · HeartGold / SoulSilver Pokédex, open reference view">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive. The secondary display is decorative in this native GitHub version.
 
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

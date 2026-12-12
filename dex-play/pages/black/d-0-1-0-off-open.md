@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-0-1-0-off-open.md) · [II](../../pages/gold/d-0-1-0-off-open.md) · [III](../../pages/ruby/d-0-1-0-off-open.md) · [IV](../../pages/diamond/d-0-1-0-off-open.md) · [IV-r](../../pages/heartgold/d-0-1-0-off-open.md) · **V** · [VI](../../pages/x/d-0-1-0-off-open.md) · [VII](../../pages/sun-moon/d-0-1-0-off-open.md) · [VIII](../../pages/sword-shield/d-0-1-0-off-open.md) · [IX](../../pages/scarlet-violet/d-0-1-0-off-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-0-1-0-off-open.md) · [II](../../pages/gold/d-0-1-0-off-open.md) · [III](../../pages/ruby/d-0-1-0-off-open.md) · [IV](../../pages/diamond/d-0-1-0-off-open.md) · [IV-r](../../pages/heartgold/d-0-1-0-off-open.md) · **V** · [VI](../../pages/x/d-0-1-0-off-open.md) · [VII](../../pages/sun-moon/d-0-1-0-off-open.md) · [VIII](../../pages/sword-shield/d-0-1-0-off-open.md) · [IX](../../pages/scarlet-violet/d-0-1-0-off-open.md)
 
 **Unova · Black / White** · Powered off
 
-**Device controls:** [Retract screen tray](../../pages/black/d-0-1-0-off-closed.md "Retract screen tray; preserve the selection and power state.") · [Power on](../../pages/black/d-0-1-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Retract screen tray](../../pages/black/d-0-1-0-off-closed.md "Retract screen tray; preserve the selection and power state.") · [Power on](../../pages/black/d-0-1-0-on-open.md "Power on the screen; restore the current selection.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/4562bbc34e7890bc7053b855.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/7612c820f4b54543c09ca194.png -->
@@ -21,7 +23,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/91b197afcd24e7d6828e70f3.svg" width="100%" alt="Button guide diagram of Unova · Black / White Pokédex, open reference view; 1 is Central white round button; 2 is Green side switch">
 
-**How to use this view:** Inactive while powered off; use the Power on link.
+**How to use this view:**  
+Inactive while powered off; use the Power on link.
 
 Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -30,8 +33,10 @@ Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses
 | 1 | Central white round button | Inactive while powered off. Power on first. |
 | 2 | [Green side switch](../../pages/black/d-0-1-0-on-open.md "Power on the screen; restore the current selection.") | Power on the screen; restore the current selection. |
 
-**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Retract screen tray link. **Power:** Use the numbered power control or the text link. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the numbered power control or the text link.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

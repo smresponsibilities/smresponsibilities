@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-4-7-0-on-open.md) · [II](../../pages/gold/d-4-7-0-on-open.md) · [III](../../pages/ruby/d-4-7-0-on-open.md) · [IV](../../pages/diamond/d-4-7-0-on-open.md) · **IV-r** · [V](../../pages/black/d-4-7-0-on-open.md) · [VI](../../pages/x/d-4-7-0-on-open.md) · [VII](../../pages/sun-moon/d-4-7-0-on-open.md) · [VIII](../../pages/sword-shield/d-4-7-0-on-open.md) · [IX](../../pages/scarlet-violet/d-4-7-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-4-7-0-on-open.md) · [II](../../pages/gold/d-4-7-0-on-open.md) · [III](../../pages/ruby/d-4-7-0-on-open.md) · [IV](../../pages/diamond/d-4-7-0-on-open.md) · **IV-r** · [V](../../pages/black/d-4-7-0-on-open.md) · [VI](../../pages/x/d-4-7-0-on-open.md) · [VII](../../pages/sun-moon/d-4-7-0-on-open.md) · [VIII](../../pages/sword-shield/d-4-7-0-on-open.md) · [IX](../../pages/scarlet-violet/d-4-7-0-on-open.md)
 
 **Johto · HeartGold / SoulSilver** · Developer Dex / 008 · PULKITGXRG
 
-**Device controls:** [Close top cover](../../pages/heartgold/d-4-7-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/heartgold/d-4-7-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close top cover](../../pages/heartgold/d-4-7-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/heartgold/d-4-7-0-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/heartgold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/26a044bd2066c5c25eb6c1ad.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/b019ced6aa616db6ba9809e4.png -->
@@ -25,15 +27,19 @@ Open reference diagram (not a live view). No numbered callouts: this device uses
 
 <img src="../../art/b6ef5d6b8ec6748f06ecb72d.svg" width="100%" alt="Button guide diagram of Johto · HeartGold / SoulSilver Pokédex, open reference view">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive. The secondary display is decorative in this native GitHub version.
 
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/heartgold/d-4-6-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/heartgold/d-4-8-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/heartgold/d-4-7-1-on-open.md "Show the facts page.") · [Facts →](../../pages/heartgold/d-4-7-1-on-open.md "Show the facts page.") · [Description](../../pages/heartgold/d-4-7-0-on-open.md "Keep the current description page.") · [Back](../../pages/heartgold/l-4-7-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/heartgold/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/heartgold/d-4-6-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/heartgold/d-4-8-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/heartgold/d-4-7-1-on-open.md "Show the facts page.") · [Facts →](../../pages/heartgold/d-4-7-1-on-open.md "Show the facts page.") · [Description](../../pages/heartgold/d-4-7-0-on-open.md "Keep the current description page.") · [Back](../../pages/heartgold/l-4-7-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/heartgold/m-4-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

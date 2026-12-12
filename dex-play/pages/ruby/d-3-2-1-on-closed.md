@@ -1,14 +1,16 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-3-2-1-on-closed.md) · [II](../../pages/gold/d-3-2-1-on-closed.md) · **III** · [IV](../../pages/diamond/d-3-2-1-on-closed.md) · [IV-r](../../pages/heartgold/d-3-2-1-on-closed.md) · [V](../../pages/black/d-3-2-1-on-closed.md) · [VI](../../pages/x/d-3-2-1-on-closed.md) · [VII](../../pages/sun-moon/d-3-2-1-on-closed.md) · [VIII](../../pages/sword-shield/d-3-2-1-on-closed.md) · [IX](../../pages/scarlet-violet/d-3-2-1-on-closed.md)
+**Choose a generation:**  
+[I](../../pages/red/d-3-2-1-on-closed.md) · [II](../../pages/gold/d-3-2-1-on-closed.md) · **III** · [IV](../../pages/diamond/d-3-2-1-on-closed.md) · [IV-r](../../pages/heartgold/d-3-2-1-on-closed.md) · [V](../../pages/black/d-3-2-1-on-closed.md) · [VI](../../pages/x/d-3-2-1-on-closed.md) · [VII](../../pages/sun-moon/d-3-2-1-on-closed.md) · [VIII](../../pages/sword-shield/d-3-2-1-on-closed.md) · [IX](../../pages/scarlet-violet/d-3-2-1-on-closed.md)
 
 **Hoenn · Ruby / Sapphire** · Closed / compact
 
-**Device controls:** [Open side cover](../../pages/ruby/d-3-2-1-on-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Open side cover](../../pages/ruby/d-3-2-1-on-open.md "Open side cover; preserve the selection and power state.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <p align="center"><a href="../../pages/ruby/d-3-2-1-on-open.md" title="Open side cover: Open side cover; preserve the selection and power state."><img src="../../art/18752df39123faa818bfbaa8.svg" width="100%" alt="Hoenn Ruby / Sapphire Pokédex — complete device view"></a></p>
 
-The side cover hinges sideways in the original design. Tap the artwork or [Open side cover](../../pages/ruby/d-3-2-1-on-open.md "Open side cover; preserve the selection and power state.") to resume.
+Tap the device to reopen.
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -19,7 +21,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
 
-**How to use this view:** Inactive while locked; use the unlock link or closed artwork.
+**How to use this view:**  
+Inactive while locked; use the unlock link or closed artwork.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
 
@@ -33,8 +36,10 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | Left white key | Inactive while locked. Unlock the device first. |
 | 7 | Right white key | Inactive while locked. Unlock the device first. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Open side cover link. **Power:** Unlock first; power controls are inactive while locked. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Unlock first; power controls are inactive while locked.
+
+**Reset:** Use the text link to return to the initial menu.
 
 </details>

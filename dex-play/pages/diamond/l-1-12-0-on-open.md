@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/l-1-12-0-on-open.md) · [II](../../pages/gold/l-1-12-0-on-open.md) · [III](../../pages/ruby/l-1-12-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/l-1-12-0-on-open.md) · [V](../../pages/black/l-1-12-0-on-open.md) · [VI](../../pages/x/l-1-12-0-on-open.md) · [VII](../../pages/sun-moon/l-1-12-0-on-open.md) · [VIII](../../pages/sword-shield/l-1-12-0-on-open.md) · [IX](../../pages/scarlet-violet/l-1-12-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/l-1-12-0-on-open.md) · [II](../../pages/gold/l-1-12-0-on-open.md) · [III](../../pages/ruby/l-1-12-0-on-open.md) · **IV** · [IV-r](../../pages/heartgold/l-1-12-0-on-open.md) · [V](../../pages/black/l-1-12-0-on-open.md) · [VI](../../pages/x/l-1-12-0-on-open.md) · [VII](../../pages/sun-moon/l-1-12-0-on-open.md) · [VIII](../../pages/sword-shield/l-1-12-0-on-open.md) · [IX](../../pages/scarlet-violet/l-1-12-0-on-open.md)
 
 **Sinnoh · Diamond / Pearl** · Projects
 
-**Device controls:** [Close top cover](../../pages/diamond/l-1-12-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/l-1-12-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Close top cover](../../pages/diamond/l-1-12-0-on-closed.md "Close top cover; preserve the selection and power state.") · [Power off](../../pages/diamond/l-1-12-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/e59fd6f19d1ea95b4e0cbb6c.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/10f4113493955e1a4f7681a6.png -->
@@ -12,7 +14,7 @@
 
 **Projects — choose an entry**
 
-Selected 13 of 18. Previous / Next moves the five-row viewport; every entry is linked below.
+Selected 13 of 18.
 
 - [PRODUCTIVITY CALLER](../../pages/diamond/d-1-0-0-on-open.md "Open this entry on its description page.")
 - [CHAINCODE](../../pages/diamond/d-1-1-0-on-open.md "Open this entry on its description page.")
@@ -33,9 +35,10 @@ Selected 13 of 18. Previous / Next moves the five-row viewport; every entry is l
 - [DIYPETS](../../pages/diamond/d-1-16-0-on-open.md "Open this entry on its description page.")
 - [OMNISCROBBLER](../../pages/diamond/d-1-17-0-on-open.md "Open this entry on its description page.")
 
-[Back to menu](../../pages/diamond/m-1-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/diamond/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
+[Main menu](../../pages/diamond/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
 
-**Controls:** [↑ Previous](../../pages/diamond/l-1-11-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/diamond/l-1-13-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/diamond/d-1-12-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/diamond/l-1-11-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/diamond/l-1-13-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/diamond/d-1-12-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/diamond/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -46,7 +49,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/c7ff98d8b0608683f292c261.svg" width="100%" alt="Button guide diagram of Sinnoh · Diamond / Pearl Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Large green round button; 6 is Upper silver button; 7 is Lower silver button">
 
-**How to use this view:** Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -60,10 +64,13 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | [Upper silver button](../../pages/diamond/m-1-0-0-on-open.md "Return to the main menu with this section selected.") | Return to the main menu with this section selected. |
 | 7 | [Lower silver button](../../pages/diamond/m-1-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 
-**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close top cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The top cover hinges vertically in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/diamond/l-1-11-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/diamond/l-1-13-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/diamond/l-0-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/diamond/l-2-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/diamond/d-1-12-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/diamond/m-1-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/diamond/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/diamond/l-1-11-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/diamond/l-1-13-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/diamond/l-0-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/diamond/l-2-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/diamond/d-1-12-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/diamond/m-1-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/diamond/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

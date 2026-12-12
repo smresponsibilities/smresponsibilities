@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/m-3-0-0-on-open.md) · **II** · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · [VI](../../pages/x/m-3-0-0-on-open.md) · [VII](../../pages/sun-moon/m-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/m-3-0-0-on-open.md) · **II** · [III](../../pages/ruby/m-3-0-0-on-open.md) · [IV](../../pages/diamond/m-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/m-3-0-0-on-open.md) · [V](../../pages/black/m-3-0-0-on-open.md) · [VI](../../pages/x/m-3-0-0-on-open.md) · [VII](../../pages/sun-moon/m-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/m-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/m-3-0-0-on-open.md)
 
 **Johto · Gold / Silver** · Main menu
 
-**Device controls:** [Fold device](../../pages/gold/m-3-0-0-on-closed.md "Fold device; preserve the selection and power state.") · [Power off](../../pages/gold/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Fold device](../../pages/gold/m-3-0-0-on-closed.md "Fold device; preserve the selection and power state.") · [Power off](../../pages/gold/m-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/519951a8c0a0ac0a241d3175.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/58f03af48eff24a68d3c06ec.png -->
@@ -12,7 +14,8 @@
 
 [About me](../../pages/gold/l-0-0-0-on-open.md "Open this section and select its first entry.") · [Projects](../../pages/gold/l-1-0-0-on-open.md "Open this section and select its first entry.") · [Work experience](../../pages/gold/l-2-0-0-on-open.md "Open this section and select its first entry.") · [Achievements](../../pages/gold/l-3-0-0-on-open.md "Open this section and select its first entry.") · [Developer Dex](../../pages/gold/l-4-0-0-on-open.md "Open this section and select its first entry.")
 
-**Controls:** [↑ Previous](../../pages/gold/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/gold/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/gold/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/gold/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next](../../pages/gold/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [Open selected](../../pages/gold/l-3-0-0-on-open.md "Open the selected section.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -23,7 +26,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
 
-**How to use this view:** Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Five section rows open their sections. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -38,10 +42,13 @@ Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses
 | 7 | [Lower black oval](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 | 8 | [Right black round button](../../pages/gold/l-0-0-0-on-open.md "Open Profile and select its first entry.") | Open Profile and select its first entry. |
 
-**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Fold device link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous section](../../pages/gold/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/gold/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/gold/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/gold/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/gold/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/gold/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous section](../../pages/gold/m-2-0-0-on-open.md "Select the previous section; wrap first to last.") · [↓ Next section](../../pages/gold/m-4-0-0-on-open.md "Select the next section; wrap last to first.") · [← Previous section](../../pages/gold/m-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry.") · [Next section →](../../pages/gold/m-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry.") · [Open section](../../pages/gold/l-3-0-0-on-open.md "Open the selected section.") · [Back](../../pages/gold/m-3-0-0-on-open.md "Already at the main menu; keep the selected section.") · [Main menu](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

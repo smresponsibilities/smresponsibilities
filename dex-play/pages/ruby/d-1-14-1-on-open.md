@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-1-14-1-on-open.md) · [II](../../pages/gold/d-1-14-1-on-open.md) · **III** · [IV](../../pages/diamond/d-1-14-1-on-open.md) · [IV-r](../../pages/heartgold/d-1-14-1-on-open.md) · [V](../../pages/black/d-1-14-1-on-open.md) · [VI](../../pages/x/d-1-14-1-on-open.md) · [VII](../../pages/sun-moon/d-1-14-1-on-open.md) · [VIII](../../pages/sword-shield/d-1-14-1-on-open.md) · [IX](../../pages/scarlet-violet/d-1-14-1-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-1-14-1-on-open.md) · [II](../../pages/gold/d-1-14-1-on-open.md) · **III** · [IV](../../pages/diamond/d-1-14-1-on-open.md) · [IV-r](../../pages/heartgold/d-1-14-1-on-open.md) · [V](../../pages/black/d-1-14-1-on-open.md) · [VI](../../pages/x/d-1-14-1-on-open.md) · [VII](../../pages/sun-moon/d-1-14-1-on-open.md) · [VIII](../../pages/sword-shield/d-1-14-1-on-open.md) · [IX](../../pages/scarlet-violet/d-1-14-1-on-open.md)
 
 **Hoenn · Ruby / Sapphire** · Projects / TERMINAL WORDLE
 
-**Device controls:** [Close side cover](../../pages/ruby/d-1-14-1-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](../../pages/ruby/d-1-14-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Close side cover](../../pages/ruby/d-1-14-1-on-closed.md "Close side cover; preserve the selection and power state.") · [Power off](../../pages/ruby/d-1-14-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/ruby/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/87483f886cafdc7e972a886d.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/d042ebeffe34d759d5428209.png -->
@@ -28,7 +30,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/88141e0d6cde74fc1e3c246a.svg" width="100%" alt="Button guide diagram of Hoenn · Ruby / Sapphire Pokédex, open reference view; 1 is White disc upper segment; 2 is White disc right segment; 3 is White disc lower segment; 4 is White disc left segment; 5 is Green round button; 6 is Left white key; 7 is Right white key">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate.
 
@@ -42,10 +45,13 @@ Only the 7 numbered physical regions are mapped as buttons. Other lights, lenses
 | 6 | [Left white key](../../pages/ruby/l-1-14-0-on-open.md "Return to this section’s list with the current entry selected.") | Return to this section’s list with the current entry selected. |
 | 7 | [Right white key](../../pages/ruby/m-1-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 
-**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Close side cover link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The side cover hinges sideways in the original design. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/ruby/d-1-13-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/ruby/d-1-15-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/ruby/d-1-14-0-on-open.md "Show the description page.") · [Description →](../../pages/ruby/d-1-14-0-on-open.md "Show the description page.") · [Description](../../pages/ruby/d-1-14-0-on-open.md "Return to the description page.") · [Back](../../pages/ruby/l-1-14-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/ruby/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/ruby/d-1-13-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/ruby/d-1-15-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/ruby/d-1-14-0-on-open.md "Show the description page.") · [Description →](../../pages/ruby/d-1-14-0-on-open.md "Show the description page.") · [Description](../../pages/ruby/d-1-14-0-on-open.md "Return to the description page.") · [Back](../../pages/ruby/l-1-14-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/ruby/m-1-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

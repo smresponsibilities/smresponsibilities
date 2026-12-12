@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/d-3-1-1-on-open.md) · **II** · [III](../../pages/ruby/d-3-1-1-on-open.md) · [IV](../../pages/diamond/d-3-1-1-on-open.md) · [IV-r](../../pages/heartgold/d-3-1-1-on-open.md) · [V](../../pages/black/d-3-1-1-on-open.md) · [VI](../../pages/x/d-3-1-1-on-open.md) · [VII](../../pages/sun-moon/d-3-1-1-on-open.md) · [VIII](../../pages/sword-shield/d-3-1-1-on-open.md) · [IX](../../pages/scarlet-violet/d-3-1-1-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/d-3-1-1-on-open.md) · **II** · [III](../../pages/ruby/d-3-1-1-on-open.md) · [IV](../../pages/diamond/d-3-1-1-on-open.md) · [IV-r](../../pages/heartgold/d-3-1-1-on-open.md) · [V](../../pages/black/d-3-1-1-on-open.md) · [VI](../../pages/x/d-3-1-1-on-open.md) · [VII](../../pages/sun-moon/d-3-1-1-on-open.md) · [VIII](../../pages/sword-shield/d-3-1-1-on-open.md) · [IX](../../pages/scarlet-violet/d-3-1-1-on-open.md)
 
 **Johto · Gold / Silver** · Achievements / ENDURANCE
 
-**Device controls:** [Fold device](../../pages/gold/d-3-1-1-on-closed.md "Fold device; preserve the selection and power state.") · [Power off](../../pages/gold/d-3-1-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Device controls:**  
+[Fold device](../../pages/gold/d-3-1-1-on-closed.md "Fold device; preserve the selection and power state.") · [Power off](../../pages/gold/d-3-1-1-off-open.md "Power off the screen; preserve the current selection.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 <!-- DEX-REFERENCE: dex-play/art/aba22a53a67f97cddaa5e7f1.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/48a09dc5715d461829e32fb1.png -->
@@ -28,7 +30,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
 
-**How to use this view:** Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
+**How to use this view:**  
+Detail text is a preview; read the full text below the artwork. Header opens the main menu; bottom left goes back; bottom right changes description / facts.
 
 Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -43,10 +46,13 @@ Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses
 | 7 | [Lower black oval](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.") | Show the main menu with the current section selected. |
 | 8 | [Right black round button](../../pages/gold/l-0-0-0-on-open.md "Open Profile and select its first entry.") | Open Profile and select its first entry. |
 
-**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Fold device link. **Power:** Use the text link; there is no mapped physical power button. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the text link; there is no mapped physical power button.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/gold/d-3-0-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/gold/d-3-2-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/gold/d-3-1-0-on-open.md "Show the description page.") · [Description →](../../pages/gold/d-3-1-0-on-open.md "Show the description page.") · [Description](../../pages/gold/d-3-1-0-on-open.md "Return to the description page.") · [Back](../../pages/gold/l-3-1-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/gold/d-3-0-1-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/gold/d-3-2-1-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Description](../../pages/gold/d-3-1-0-on-open.md "Show the description page.") · [Description →](../../pages/gold/d-3-1-0-on-open.md "Show the description page.") · [Description](../../pages/gold/d-3-1-0-on-open.md "Return to the description page.") · [Back](../../pages/gold/l-3-1-0-on-open.md "Return to this section’s list with the current entry selected.") · [Main menu](../../pages/gold/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>

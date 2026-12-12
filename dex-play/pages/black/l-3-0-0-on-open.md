@@ -1,10 +1,12 @@
 # SM’S DEX
 
-**Choose a generation:** [I](../../pages/red/l-3-0-0-on-open.md) · [II](../../pages/gold/l-3-0-0-on-open.md) · [III](../../pages/ruby/l-3-0-0-on-open.md) · [IV](../../pages/diamond/l-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/l-3-0-0-on-open.md) · **V** · [VI](../../pages/x/l-3-0-0-on-open.md) · [VII](../../pages/sun-moon/l-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/l-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/l-3-0-0-on-open.md)
+**Choose a generation:**  
+[I](../../pages/red/l-3-0-0-on-open.md) · [II](../../pages/gold/l-3-0-0-on-open.md) · [III](../../pages/ruby/l-3-0-0-on-open.md) · [IV](../../pages/diamond/l-3-0-0-on-open.md) · [IV-r](../../pages/heartgold/l-3-0-0-on-open.md) · **V** · [VI](../../pages/x/l-3-0-0-on-open.md) · [VII](../../pages/sun-moon/l-3-0-0-on-open.md) · [VIII](../../pages/sword-shield/l-3-0-0-on-open.md) · [IX](../../pages/scarlet-violet/l-3-0-0-on-open.md)
 
 **Unova · Black / White** · Achievements
 
-**Device controls:** [Retract screen tray](../../pages/black/l-3-0-0-on-closed.md "Retract screen tray; preserve the selection and power state.") · [Power off](../../pages/black/l-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
+**Device controls:**  
+[Retract screen tray](../../pages/black/l-3-0-0-on-closed.md "Retract screen tray; preserve the selection and power state.") · [Power off](../../pages/black/l-3-0-0-off-open.md "Power off the screen; preserve the current selection.")
 
 <!-- DEX-REFERENCE: dex-play/art/2d6429c427cafe9a6e6d6edb.svg -->
 <!-- DEX-RASTER-REFERENCE: dex-play/raster/e09f1d7f330f74e3993e4023.png -->
@@ -12,7 +14,7 @@
 
 **Achievements — choose an entry**
 
-Selected 1 of 5. Previous / Next moves the five-row viewport; every entry is linked below.
+Selected 1 of 5.
 
 - **Selected:** [CORE CONTRIBUTOR](../../pages/black/d-3-0-0-on-open.md "Open this entry on its description page.")
 - [ENDURANCE](../../pages/black/d-3-1-0-on-open.md "Open this entry on its description page.")
@@ -20,9 +22,10 @@ Selected 1 of 5. Previous / Next moves the five-row viewport; every entry is lin
 - [PROBLEM SOLVER](../../pages/black/d-3-3-0-on-open.md "Open this entry on its description page.")
 - [DEAN'S LIST](../../pages/black/d-3-4-0-on-open.md "Open this entry on its description page.")
 
-[Back to menu](../../pages/black/m-3-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/black/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+[Main menu](../../pages/black/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
-**Controls:** [↑ Previous](../../pages/black/l-3-4-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/black/l-3-1-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/black/d-3-0-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+**Controls:**  
+[↑ Previous](../../pages/black/l-3-4-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/black/l-3-1-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/black/d-3-0-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
 
 [Return to GitHub profile](../../../README.md#sms-dex)
 
@@ -33,7 +36,8 @@ Open reference diagram (not a live view). Numbers mark physical buttons only.
 
 <img src="../../art/91b197afcd24e7d6828e70f3.svg" width="100%" alt="Button guide diagram of Unova · Black / White Pokédex, open reference view; 1 is Central white round button; 2 is Green side switch">
 
-**How to use this view:** Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+**How to use this view:**  
+Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
 
 Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. The secondary display is decorative in this native GitHub version.
 
@@ -42,10 +46,13 @@ Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses
 | 1 | [Central white round button](../../pages/black/d-3-0-0-on-open.md "Open the selected entry on its description page.") | Open the selected entry on its description page. |
 | 2 | [Green side switch](../../pages/black/l-3-0-0-off-open.md "Power off the screen; preserve the current selection.") | Power off the screen; preserve the current selection. |
 
-**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static artwork endpoints; it does not animate the transition. Use the Retract screen tray link. **Power:** Use the numbered power control or the text link. **Reset:** Use the text link to return to the initial menu.
+**Device movement:** The upper tray slides vertically; the lower body stays fixed. GitHub switches between static views, without animation.
 
-Mapped controls and text links open the corresponding GitHub state page. Decorative areas do not change the selection.
+**Power:** Use the numbered power control or the text link.
 
-**Text navigation controls:** [↑ Previous entry](../../pages/black/l-3-4-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/black/l-3-1-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/black/l-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/black/l-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/black/d-3-0-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/black/m-3-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/black/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/black/l-3-4-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/black/l-3-1-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/black/l-2-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/black/l-4-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/black/d-3-0-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/black/m-3-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/black/m-3-0-0-on-open.md "Show the main menu with the current section selected.")
 
 </details>
