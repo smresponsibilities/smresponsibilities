@@ -583,12 +583,12 @@
     "weight": "169.8 lbs"
   },
   "stats": {
-    "totalSolved": 2729,
-    "streakDay": 1310,
+    "totalSolved": 2730,
+    "streakDay": 1311,
     "leetcode": {
       "username": "smresponsibilities",
-      "solved": 2078,
-      "easy": 833,
+      "solved": 2079,
+      "easy": 834,
       "medium": 1081,
       "hard": 164
     },
@@ -596,7 +596,7 @@
       "handle": "smduty",
       "solved": 651
     },
-    "updatedAt": "2026-12-12T18:27:57.663Z"
+    "updatedAt": "2026-12-13T17:56:57.944Z"
   },
-  "sourceCommit": "6dff151e14fa027b84ed309c5a4dc2a8d35fad21"
+  "sourceCommit": "f4cb382fd07e703c16745d49ffa54b3a3a987ee2"
 }
