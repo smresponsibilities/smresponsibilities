@@ -2,15 +2,15 @@
   "schema": 1,
   "repository": "smresponsibilities/smresponsibilities.github.io",
   "ref": "refs/heads/main",
-  "sourceCommit": "9b9337fbc66d9a500eea99ed01686bc11b6894ac",
+  "sourceCommit": "4f8b6fe17ddb76406b827e05e2fa262fb80b2989",
   "rosterCount": 11,
   "hashes": {
     "src/data/roster.json": "760fd66df9528ad7260a11ee9ebb3780299c5e7ac8702d5c072e266e01f2248c",
     "src/data/me.json": "2d328f6c0c3406be1f155cf1e21531970bbea54c3b3553f29b0e3987d09d02f3",
-    "src/data/dsa-stats.json": "d8e93c0190d5f82bd48a127791393fe89df37e42f67f56849dc04c12082a6d2c",
-    "src/pages/projects/index.astro": "c0aefb0e034481893cad8bd586a5362741b73ca458097c6814917be457482882"
+    "src/data/dsa-stats.json": "6ce8c3d07ef8d6fa3c158a76181a4af95a50e0520f9971ed10c4aded17d665d7",
+    "src/pages/projects/index.astro": "27ee872c56c3d3b5180c37714c537a3b877b34e9d0fe31278c10a1f867bf23ed"
   },
-  "fingerprint": "b93971cfb69311b4c8424873d30ee757c25dc550f7ad5cd002cef6d78773c187",
+  "fingerprint": "7a2436a64ef85d9c4038dd93ec11dc9d74b6474897989f9ee0fa35a4f2c5ec8d",
   "roster": [
     {
       "dexNo": 1,
