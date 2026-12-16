@@ -17,7 +17,7 @@
 - Total: 2,732
 - LeetCode: 2,081
 - Codeforces: 651
-- Snapshot: 2026-12-15
+- Snapshot: 2026-12-16
 
 [Description](../../pages/scarlet-violet/d-3-3-0-on-open.md "Show the description page.") · [Back to entries](../../pages/scarlet-violet/l-3-3-0-on-open.md "Back to list; keep selection.") · [Main menu](../../pages/scarlet-violet/m-3-0-0-on-open.md "Open menu; keep selection.")
 
