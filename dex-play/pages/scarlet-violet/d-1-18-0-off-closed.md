@@ -1,0 +1,36 @@
+# SM’S DEX
+
+**Switch device:**  
+[I](../../pages/red/d-1-18-0-off-closed.md) · [II](../../pages/gold/d-1-18-0-off-closed.md) · [III](../../pages/ruby/d-1-18-0-off-closed.md) · [IV](../../pages/diamond/d-1-18-0-off-closed.md) · [IV-r](../../pages/heartgold/d-1-18-0-off-closed.md) · [V](../../pages/black/d-1-18-0-off-closed.md) · [VI](../../pages/x/d-1-18-0-off-closed.md) · [VII](../../pages/sun-moon/d-1-18-0-off-closed.md) · [VIII](../../pages/sword-shield/d-1-18-0-off-closed.md) · **IX**
+
+**Paldea · Scarlet / Violet** · Rear view
+
+**Device controls:**  
+[Flip to front](../../pages/scarlet-violet/d-1-18-0-off-open.md "Flip to front; preserve the selection and power state.") · [Reset](../../pages/scarlet-violet/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
+<p align="center"><a href="../../pages/scarlet-violet/d-1-18-0-off-open.md" title="Flip to front: Flip to front; preserve the selection and power state."><img src="../../art/d33fd1d18d9dc83fb5fb7339.svg" width="100%" alt="Paldea Scarlet / Violet Pokédex — complete device view"></a></p>
+
+Tap to flip back.
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.
+
+<img src="../../art/f35a78eec6e6b968c2cbdb51.svg" width="100%" alt="Button guide diagram of Paldea · Scarlet / Violet Pokédex, open reference view">
+
+**How to use this view:**  
+Flip to front first.
+
+This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
+
+
+**Device movement:** This design has no closing lid; the alternate artwork shows the rear view. Static views on GitHub.
+
+**Power:** Unlock first; power controls are inactive while locked.
+
+**Reset:** Use the text link to return to the initial menu.
+
+</details>

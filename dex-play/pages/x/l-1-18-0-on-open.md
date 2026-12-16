@@ -1,0 +1,68 @@
+# SM’S DEX
+
+**Switch device:**  
+[I](../../pages/red/l-1-18-0-on-open.md) · [II](../../pages/gold/l-1-18-0-on-open.md) · [III](../../pages/ruby/l-1-18-0-on-open.md) · [IV](../../pages/diamond/l-1-18-0-on-open.md) · [IV-r](../../pages/heartgold/l-1-18-0-on-open.md) · [V](../../pages/black/l-1-18-0-on-open.md) · **VI** · [VII](../../pages/sun-moon/l-1-18-0-on-open.md) · [VIII](../../pages/sword-shield/l-1-18-0-on-open.md) · [IX](../../pages/scarlet-violet/l-1-18-0-on-open.md)
+
+**Kalos · X / Y** · Projects
+
+**Device controls:**  
+[Close display halves](../../pages/x/l-1-18-0-on-closed.md "Close display halves; preserve the selection and power state.") · [Power off](../../pages/x/l-1-18-0-off-open.md "Power off; keep selection.")
+
+<!-- DEX-REFERENCE: dex-play/art/04d7b36ae17f1a028d27e7f8.svg -->
+<!-- DEX-RASTER-REFERENCE: dex-play/raster/00093d8590902cb934aed837.png -->
+<div><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><sub><sub><sup><div align="center"><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/2a7252684660135d2b0fc282-0-0-940-246.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-246-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/m-1-0-0-on-open.md" title="MOVES 19/19: Open menu; keep selection."><img src="../../tiles/5bbdda21eab0dbc0c1dbffde-274-246-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen menu MOVES 19/19" title="MOVES 19/19: Open menu; keep selection."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-246-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/6f6b27593584e7eef0f1c1c1-0-284-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-14-0-on-open.md" title="TERMINAL WORDLE: Open this entry on its description page."><img src="../../tiles/acb05efaf03dcaa86354e7e9-274-284-392-39.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:14 TERMINAL WORDLE" title="TERMINAL WORDLE: Open this entry on its description page."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/81360c61641f489a7d3d7ed8-666-284-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-323-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-15-0-on-open.md" title="2002 DAYS OF CODE CHALLENGE: Open this entry on its description page."><img src="../../tiles/c55728d22cb3008c061aa429-274-323-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:15 2002 DAYS OF CODE CHALLENGE" title="2002 DAYS OF CODE CHALLENGE: Open this entry on its description page."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-323-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-361-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-16-0-on-open.md" title="GEM BLUFF: Open this entry on its description page."><img src="../../tiles/0bb775d883150e94f0a365a5-274-361-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:16 GEM BLUFF" title="GEM BLUFF: Open this entry on its description page."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-361-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-399-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-17-0-on-open.md" title="DIYPETS: Open this entry on its description page."><img src="../../tiles/7de628a0ad96e62bb9b62803-274-399-392-38.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:17 DIYPETS" title="DIYPETS: Open this entry on its description page."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-399-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/6f6b27593584e7eef0f1c1c1-0-437-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/d-1-18-0-on-open.md" title="› OMNISCROBBLER: Open this entry on its description page."><img src="../../tiles/f6988fe58818f8c376484065-274-437-392-39.png" width="40.4510638%" align="top" alt="Dex tile: Screen row:18 › OMNISCROBBLER" title="› OMNISCROBBLER: Open this entry on its description page."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/81360c61641f489a7d3d7ed8-666-437-274-39.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/8d2c6db8a91aa1edd89ce54e-0-476-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a><a href="../../pages/x/m-1-0-0-on-open.md" title="‹ BACK: Return to the main menu with this section selected."><img src="../../tiles/5b03ef6203e72dcd1d14a76d-274-476-196-38.png" width="20.2255319%" align="top" alt="Dex tile: Screen back ‹ BACK" title="‹ BACK: Return to the main menu with this section selected."></a><a href="../../pages/x/m-1-0-0-on-open.md" title="MENU: Open menu; keep selection."><img src="../../tiles/a9f6f87a20478ca0b85fe022-470-476-196-38.png" width="20.2255319%" align="top" alt="Dex tile: Screen menu MENU" title="MENU: Open menu; keep selection."></a><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/f0490cf3f68b5907d35c831b-666-476-274-38.png" width="28.2744681%" align="top" alt="Dex tile: Decorative"></a></div><div align="center"><a href="../../pages/x/l-1-18-0-on-open.md"><img src="../../tiles/6673d2a18cf8dd4c03617bb8-0-514-940-246.png" width="97.0000000%" align="top" alt="Dex tile: Decorative"></a></div></div></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></sup></sub></sub></div>
+
+**Projects — choose an entry**
+
+Selected 19 of 19.
+
+- [PRODUCTIVITY CALLER](../../pages/x/d-1-0-0-on-open.md "Open this entry on its description page.")
+- [CHAINCODE](../../pages/x/d-1-1-0-on-open.md "Open this entry on its description page.")
+- [QUIZDECK](../../pages/x/d-1-2-0-on-open.md "Open this entry on its description page.")
+- [CIAM WAREHOUSE](../../pages/x/d-1-3-0-on-open.md "Open this entry on its description page.")
+- [SM'S DEX](../../pages/x/d-1-4-0-on-open.md "Open this entry on its description page.")
+- [SHOPIFY INSIGHTS](../../pages/x/d-1-5-0-on-open.md "Open this entry on its description page.")
+- [CLICKHOUSE DATA INGESTION TOOL](../../pages/x/d-1-6-0-on-open.md "Open this entry on its description page.")
+- [FERTILIZER RECOMMENDATION API](../../pages/x/d-1-7-0-on-open.md "Open this entry on its description page.")
+- [JOBSCRAPER HOURLY](../../pages/x/d-1-8-0-on-open.md "Open this entry on its description page.")
+- [FLIGHT SUN TRACKER](../../pages/x/d-1-9-0-on-open.md "Open this entry on its description page.")
+- [POSTIE](../../pages/x/d-1-10-0-on-open.md "Open this entry on its description page.")
+- [TASKFLOW & DAILY QUOTES](../../pages/x/d-1-11-0-on-open.md "Open this entry on its description page.")
+- [PYTHON GAME ARCADE](../../pages/x/d-1-12-0-on-open.md "Open this entry on its description page.")
+- [CLICKLESS](../../pages/x/d-1-13-0-on-open.md "Open this entry on its description page.")
+- [TERMINAL WORDLE](../../pages/x/d-1-14-0-on-open.md "Open this entry on its description page.")
+- [2002 DAYS OF CODE CHALLENGE](../../pages/x/d-1-15-0-on-open.md "Open this entry on its description page.")
+- [GEM BLUFF](../../pages/x/d-1-16-0-on-open.md "Open this entry on its description page.")
+- [DIYPETS](../../pages/x/d-1-17-0-on-open.md "Open this entry on its description page.")
+- **Selected:** [OMNISCROBBLER](../../pages/x/d-1-18-0-on-open.md "Open this entry on its description page.")
+
+[Main menu](../../pages/x/m-1-0-0-on-open.md "Open menu; keep selection.")
+
+**Controls:**  
+[↑ Previous](../../pages/x/l-1-17-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next](../../pages/x/l-1-0-0-on-open.md "Select the next entry; wrap last to first.") · [Open selected](../../pages/x/d-1-18-0-on-open.md "Open the selected entry on its description page.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.
+
+<img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
+
+**How to use this view:**  
+Up to five visible entry rows open those entries; Previous / Next scrolls the selection. Unused rows are inactive. Header opens the main menu; bottom left goes back; bottom right opens the main menu.
+
+This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
+
+
+**Device movement:** The upper and lower halves slide in opposite vertical directions. Static views on GitHub.
+
+**Power:** Use the text link; there is no mapped physical power button.
+
+**Reset:** Use the text link to return to the initial menu.
+
+**Text navigation controls:**  
+[↑ Previous entry](../../pages/x/l-1-17-0-on-open.md "Select the previous entry; wrap first to last.") · [↓ Next entry](../../pages/x/l-1-0-0-on-open.md "Select the next entry; wrap last to first.") · [← Previous section](../../pages/x/l-0-0-0-on-open.md "Select the previous section, wrapping at the ends; select its first entry and stay in the entry list.") · [Next section →](../../pages/x/l-2-0-0-on-open.md "Select the next section, wrapping at the ends; select its first entry and stay in the entry list.") · [Open entry](../../pages/x/d-1-18-0-on-open.md "Open the selected entry on its description page.") · [Back](../../pages/x/m-1-0-0-on-open.md "Return to the main menu with this section selected.") · [Main menu](../../pages/x/m-1-0-0-on-open.md "Open menu; keep selection.")
+
+</details>

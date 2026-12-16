@@ -1,0 +1,46 @@
+# SM’S DEX
+
+**Switch device:**  
+[I](../../pages/red/l-1-18-0-on-closed.md) · **II** · [III](../../pages/ruby/l-1-18-0-on-closed.md) · [IV](../../pages/diamond/l-1-18-0-on-closed.md) · [IV-r](../../pages/heartgold/l-1-18-0-on-closed.md) · [V](../../pages/black/l-1-18-0-on-closed.md) · [VI](../../pages/x/l-1-18-0-on-closed.md) · [VII](../../pages/sun-moon/l-1-18-0-on-closed.md) · [VIII](../../pages/sword-shield/l-1-18-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-1-18-0-on-closed.md)
+
+**Johto · Gold / Silver** · Closed / compact
+
+**Device controls:**  
+[Unfold device](../../pages/gold/l-1-18-0-on-open.md "Unfold device; preserve the selection and power state.") · [Reset](../../pages/gold/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
+<p align="center"><a href="../../pages/gold/l-1-18-0-on-open.md" title="Unfold device: Unfold device; preserve the selection and power state."><img src="../../art/748aca4a787813c9ef01de26.svg" width="100%" alt="Johto Gold / Silver Pokédex — complete device view"></a></p>
+
+Tap the device to reopen.
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+Numbers identify physical buttons.
+
+<img src="../../art/ded468303c13daf327d4b2b9.svg" width="100%" alt="Button guide diagram of Johto · Gold / Silver Pokédex, open reference view; 1 is D-pad up; 2 is D-pad right; 3 is D-pad down; 4 is D-pad left; 5 is Upper black oval; 6 is Left black round button; 7 is Lower black oval; 8 is Right black round button">
+
+**How to use this view:**  
+Open the device first.
+
+Only the 8 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
+
+| # | Physical location | What it does in this state |
+| --- | --- | --- |
+| 1 | D-pad up | Inactive while locked. Unlock the device first. |
+| 2 | D-pad right | Inactive while locked. Unlock the device first. |
+| 3 | D-pad down | Inactive while locked. Unlock the device first. |
+| 4 | D-pad left | Inactive while locked. Unlock the device first. |
+| 5 | Upper black oval | Inactive while locked. Unlock the device first. |
+| 6 | Left black round button | Inactive while locked. Unlock the device first. |
+| 7 | Lower black oval | Inactive while locked. Unlock the device first. |
+| 8 | Right black round button | Inactive while locked. Unlock the device first. |
+
+**Device movement:** Two leaves fold in the original design: upper leaf and right leaf. Static views on GitHub.
+
+**Power:** Unlock first; power controls are inactive while locked.
+
+**Reset:** Use the text link to return to the initial menu.
+
+</details>

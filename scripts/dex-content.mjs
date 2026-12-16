@@ -1,4 +1,4 @@
-// Generated from approved portfolio main; commit 89ffc683fbdeae8e43218ba77a90dcb4266dae2c
+// Generated from approved portfolio main; commit a621f36727b8755418d10d309879ba73593f846b
 export const sections = [
   {
     "name": "PROFILE",
@@ -30,13 +30,13 @@ export const sections = [
       {
         "name": "BY THE NUMBERS",
         "tag": "PORTFOLIO STATISTICS",
-        "copy": "1,312 coding days, 2,731 DSA problems solved, and 5M+ events processed.",
+        "copy": "1,313 coding days, 2,732 DSA problems solved, and 5M+ events processed.",
         "facts": [
-          "Coding day: 1,312",
-          "Total DSA: 2,731",
-          "LeetCode: 2,080 (Easy 834, Medium 1,081, Hard 165)",
+          "Coding day: 1,313",
+          "Total DSA: 2,732",
+          "LeetCode: 2,081 (Easy 834, Medium 1,082, Hard 165)",
           "Codeforces: 651",
-          "DSA snapshot: 2026-12-14",
+          "DSA snapshot: 2026-12-15",
           "5M+ Kafka events processed",
           "25,000+ lines shipped",
           "425+ test suites"
@@ -231,6 +231,16 @@ export const sections = [
         ]
       },
       {
+        "name": "GEM BLUFF",
+        "tag": "JavaScript / Durable Objects / WebSockets",
+        "copy": "Secret candy rows, alternating color calls and a final reveal. Local, solo and private online duels.",
+        "facts": [
+          "Portfolio project: Gem Bluff",
+          "Stack: JavaScript / Durable Objects / WebSockets",
+          "Portfolio description: Secret candy rows, alternating color calls and a final reveal. Local, solo and private online duels."
+        ]
+      },
+      {
         "name": "DIYPETS",
         "tag": "Rust / Desktop / MCP",
         "copy": "Open-source animated desktop pets. Choose built-in animals, create custom sprites, or connect an optional MCP-compatible agent.",
@@ -295,12 +305,12 @@ export const sections = [
       {
         "name": "ENDURANCE",
         "tag": "1001 DAYS OF CODE",
-        "copy": "Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,312.",
+        "copy": "Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,313.",
         "facts": [
           "Co-founder",
           "2,002 community days",
-          "Coding day: 1,312",
-          "Snapshot: 2026-12-14"
+          "Coding day: 1,313",
+          "Snapshot: 2026-12-15"
         ]
       },
       {
@@ -316,12 +326,12 @@ export const sections = [
       {
         "name": "PROBLEM SOLVER",
         "tag": "LEETCODE + CODEFORCES",
-        "copy": "Solved 2,731 algorithmic problems: 2,080 on LeetCode and 651 on Codeforces.",
+        "copy": "Solved 2,732 algorithmic problems: 2,081 on LeetCode and 651 on Codeforces.",
         "facts": [
-          "Total: 2,731",
-          "LeetCode: 2,080",
+          "Total: 2,732",
+          "LeetCode: 2,081",
           "Codeforces: 651",
-          "Snapshot: 2026-12-14"
+          "Snapshot: 2026-12-15"
         ]
       },
       {

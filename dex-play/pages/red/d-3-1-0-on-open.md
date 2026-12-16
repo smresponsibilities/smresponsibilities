@@ -14,7 +14,7 @@
 
 **ENDURANCE**
 
-Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,312.
+Co-founded a coding challenge that extended from 1,001 days to 2,002 days. The portfolio records day 1,313.
 
 [Facts](../../pages/red/d-3-1-1-on-open.md "Show the facts page.") · [Back to entries](../../pages/red/l-3-1-0-on-open.md "Back to list; keep selection.") · [Main menu](../../pages/red/m-3-0-0-on-open.md "Open menu; keep selection.")
 

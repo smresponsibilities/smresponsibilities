@@ -1,0 +1,40 @@
+# SM’S DEX
+
+**Switch device:**  
+[I](../../pages/red/d-1-18-1-off-closed.md) · [II](../../pages/gold/d-1-18-1-off-closed.md) · [III](../../pages/ruby/d-1-18-1-off-closed.md) · [IV](../../pages/diamond/d-1-18-1-off-closed.md) · [IV-r](../../pages/heartgold/d-1-18-1-off-closed.md) · **V** · [VI](../../pages/x/d-1-18-1-off-closed.md) · [VII](../../pages/sun-moon/d-1-18-1-off-closed.md) · [VIII](../../pages/sword-shield/d-1-18-1-off-closed.md) · [IX](../../pages/scarlet-violet/d-1-18-1-off-closed.md)
+
+**Unova · Black / White** · Closed / compact
+
+**Device controls:**  
+[Extend screen tray](../../pages/black/d-1-18-1-off-open.md "Extend screen tray; preserve the selection and power state.") · [Reset](../../pages/black/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
+<p align="center"><a href="../../pages/black/d-1-18-1-off-open.md" title="Extend screen tray: Extend screen tray; preserve the selection and power state."><img src="../../art/78fccd15c4b7109f8faa7fd3.svg" width="100%" alt="Unova Black / White Pokédex — complete device view"></a></p>
+
+Tap the device to reopen.
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+Numbers identify physical buttons.
+
+<img src="../../art/91b197afcd24e7d6828e70f3.svg" width="100%" alt="Button guide diagram of Unova · Black / White Pokédex, open reference view; 1 is Central white round button; 2 is Green side switch">
+
+**How to use this view:**  
+Open the device first.
+
+Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses, decorative controls and shell areas do not navigate. Secondary display is decorative.
+
+| # | Physical location | What it does in this state |
+| --- | --- | --- |
+| 1 | Central white round button | Inactive while locked. Unlock the device first. |
+| 2 | Green side switch | Inactive while locked. Unlock the device first. |
+
+**Device movement:** The upper tray slides vertically; the lower body stays fixed. Static views on GitHub.
+
+**Power:** Unlock first; power controls are inactive while locked.
+
+**Reset:** Use the text link to return to the initial menu.
+
+</details>

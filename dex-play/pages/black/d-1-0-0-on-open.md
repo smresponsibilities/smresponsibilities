@@ -44,6 +44,6 @@ Only the 2 numbered physical regions are mapped as buttons. Other lights, lenses
 **Reset:** Use the text link to return to the initial menu.
 
 **Text navigation controls:**  
-[↑ Previous entry](../../pages/black/d-1-17-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/black/d-1-1-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/black/d-1-0-1-on-open.md "Show the facts page.") · [Facts →](../../pages/black/d-1-0-1-on-open.md "Show the facts page.") · [Description](../../pages/black/d-1-0-0-on-open.md "Keep the current description page.") · [Back](../../pages/black/l-1-0-0-on-open.md "Back to list; keep selection.") · [Main menu](../../pages/black/m-1-0-0-on-open.md "Open menu; keep selection.")
+[↑ Previous entry](../../pages/black/d-1-18-0-on-open.md "Select the previous entry; wrap first to last; keep the current description or facts page.") · [↓ Next entry](../../pages/black/d-1-1-0-on-open.md "Select the next entry; wrap last to first; keep the current description or facts page.") · [← Facts](../../pages/black/d-1-0-1-on-open.md "Show the facts page.") · [Facts →](../../pages/black/d-1-0-1-on-open.md "Show the facts page.") · [Description](../../pages/black/d-1-0-0-on-open.md "Keep the current description page.") · [Back](../../pages/black/l-1-0-0-on-open.md "Back to list; keep selection.") · [Main menu](../../pages/black/m-1-0-0-on-open.md "Open menu; keep selection.")
 
 </details>

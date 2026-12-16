@@ -1,0 +1,36 @@
+# SM’S DEX
+
+**Switch device:**  
+[I](../../pages/red/l-1-18-0-on-closed.md) · [II](../../pages/gold/l-1-18-0-on-closed.md) · [III](../../pages/ruby/l-1-18-0-on-closed.md) · [IV](../../pages/diamond/l-1-18-0-on-closed.md) · [IV-r](../../pages/heartgold/l-1-18-0-on-closed.md) · [V](../../pages/black/l-1-18-0-on-closed.md) · **VI** · [VII](../../pages/sun-moon/l-1-18-0-on-closed.md) · [VIII](../../pages/sword-shield/l-1-18-0-on-closed.md) · [IX](../../pages/scarlet-violet/l-1-18-0-on-closed.md)
+
+**Kalos · X / Y** · Closed / compact
+
+**Device controls:**  
+[Separate display halves](../../pages/x/l-1-18-0-on-open.md "Separate display halves; preserve the selection and power state.") · [Reset](../../pages/x/m-0-0-0-on-open.md "Return this generation to its initial open, powered-on Profile menu.")
+
+<p align="center"><a href="../../pages/x/l-1-18-0-on-open.md" title="Separate display halves: Separate display halves; preserve the selection and power state."><img src="../../art/e8b73d2f093cccbd3716c57b.svg" width="100%" alt="Kalos X / Y Pokédex — complete device view"></a></p>
+
+Tap the device to reopen.
+
+[Return to GitHub profile](../../../README.md#sms-dex)
+
+<details>
+<summary><strong>Button guide</strong></summary>
+
+Open reference diagram (not a live view). No numbered callouts: this device uses its screen and text controls.
+
+<img src="../../art/fc36fbd876f11ee00b1f5c6e.svg" width="100%" alt="Button guide diagram of Kalos · X / Y Pokédex, open reference view">
+
+**How to use this view:**  
+Open the device first.
+
+This design has no mapped physical navigation buttons. Use the labelled main display and the text controls; decorative hardware is not interactive.
+
+
+**Device movement:** The upper and lower halves slide in opposite vertical directions. Static views on GitHub.
+
+**Power:** Unlock first; power controls are inactive while locked.
+
+**Reset:** Use the text link to return to the initial menu.
+
+</details>
