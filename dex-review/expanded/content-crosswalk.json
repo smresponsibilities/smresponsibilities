@@ -1,5 +1,5 @@
 {
-  "entryCount": 40,
+  "entryCount": 41,
   "sectionCounts": [
     {
       "section": "PROFILE",
@@ -7,7 +7,7 @@
     },
     {
       "section": "MOVES",
-      "count": 18
+      "count": 19
     },
     {
       "section": "ENCOUNTERS",
@@ -22,7 +22,7 @@
       "count": 13
     }
   ],
-  "statesPerDevice": 500,
+  "statesPerDevice": 512,
   "communityCount": 11,
   "roster": [
     {
@@ -543,6 +543,14 @@
       "repository": "1001daysofcode"
     },
     {
+      "name": "Gem Bluff",
+      "change": "added",
+      "stack": "JavaScript / Durable Objects / WebSockets",
+      "number": 16,
+      "summary": "Secret candy rows, alternating color calls and a final reveal. Local, solo and private online duels.",
+      "repository": null
+    },
+    {
       "name": "DIYPets",
       "stack": "Rust / Desktop / MCP",
       "summary": "Open-source animated desktop pets. Choose built-in animals, create custom sprites, or connect an optional MCP-compatible agent.",
@@ -583,20 +591,20 @@
     "weight": "169.8 lbs"
   },
   "stats": {
-    "totalSolved": 2731,
-    "streakDay": 1312,
+    "totalSolved": 2732,
+    "streakDay": 1313,
     "leetcode": {
       "username": "smresponsibilities",
-      "solved": 2080,
+      "solved": 2081,
       "easy": 834,
-      "medium": 1081,
+      "medium": 1082,
       "hard": 165
     },
     "codeforces": {
       "handle": "smduty",
       "solved": 651
     },
-    "updatedAt": "2026-12-14T19:38:01.872Z"
+    "updatedAt": "2026-12-15T23:30:07.545Z"
   },
-  "sourceCommit": "9b9337fbc66d9a500eea99ed01686bc11b6894ac"
+  "sourceCommit": "4f8b6fe17ddb76406b827e05e2fa262fb80b2989"
 }

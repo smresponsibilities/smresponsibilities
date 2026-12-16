@@ -4,16 +4,16 @@ Both versions use the same original artwork. All device controls navigate within
 
 | Device | Original | Optimized | Original pieces / optimized across all states |
 | --- | --- | --- | --- |
-| I · Kanto | [Original](../dex-play/pages/red/m-0-0-0-on-open.md) | [Optimized](optimized/red/m-0-0-0-on-open.md) | 20750 / 9053 |
-| II · Johto | [Original](../dex-play/pages/gold/m-0-0-0-on-open.md) | [Optimized](optimized/gold/m-0-0-0-on-open.md) | 12000 / 4348 |
-| III · Hoenn | [Original](../dex-play/pages/ruby/m-0-0-0-on-open.md) | [Optimized](optimized/ruby/m-0-0-0-on-open.md) | 11000 / 4549 |
-| IV · Sinnoh | [Original](../dex-play/pages/diamond/m-0-0-0-on-open.md) | [Optimized](optimized/diamond/m-0-0-0-on-open.md) | 11500 / 4098 |
-| IV-r · Johto | [Original](../dex-play/pages/heartgold/m-0-0-0-on-open.md) | [Optimized](optimized/heartgold/m-0-0-0-on-open.md) | 6000 / 1973 |
-| V · Unova | [Original](../dex-play/pages/black/m-0-0-0-on-open.md) | [Optimized](optimized/black/m-0-0-0-on-open.md) | 8250 / 3223 |
-| VI · Kalos | [Original](../dex-play/pages/x/m-0-0-0-on-open.md) | [Optimized](optimized/x/m-0-0-0-on-open.md) | 6000 / 1973 |
-| VII · Alola | [Original](../dex-play/pages/sun-moon/m-0-0-0-on-open.md) | [Optimized](optimized/sun-moon/m-0-0-0-on-open.md) | 6000 / 1973 |
-| VIII · Galar | [Original](../dex-play/pages/sword-shield/m-0-0-0-on-open.md) | [Optimized](optimized/sword-shield/m-0-0-0-on-open.md) | 6000 / 1973 |
-| IX · Paldea | [Original](../dex-play/pages/scarlet-violet/m-0-0-0-on-open.md) | [Optimized](optimized/scarlet-violet/m-0-0-0-on-open.md) | 6000 / 1973 |
+| I · Kanto | [Original](../dex-play/pages/red/m-0-0-0-on-open.md) | [Optimized](optimized/red/m-0-0-0-on-open.md) | 21248 / 9270 |
+| II · Johto | [Original](../dex-play/pages/gold/m-0-0-0-on-open.md) | [Optimized](optimized/gold/m-0-0-0-on-open.md) | 12288 / 4452 |
+| III · Hoenn | [Original](../dex-play/pages/ruby/m-0-0-0-on-open.md) | [Optimized](optimized/ruby/m-0-0-0-on-open.md) | 11264 / 4658 |
+| IV · Sinnoh | [Original](../dex-play/pages/diamond/m-0-0-0-on-open.md) | [Optimized](optimized/diamond/m-0-0-0-on-open.md) | 11776 / 4196 |
+| IV-r · Johto | [Original](../dex-play/pages/heartgold/m-0-0-0-on-open.md) | [Optimized](optimized/heartgold/m-0-0-0-on-open.md) | 6144 / 2020 |
+| V · Unova | [Original](../dex-play/pages/black/m-0-0-0-on-open.md) | [Optimized](optimized/black/m-0-0-0-on-open.md) | 8448 / 3300 |
+| VI · Kalos | [Original](../dex-play/pages/x/m-0-0-0-on-open.md) | [Optimized](optimized/x/m-0-0-0-on-open.md) | 6144 / 2020 |
+| VII · Alola | [Original](../dex-play/pages/sun-moon/m-0-0-0-on-open.md) | [Optimized](optimized/sun-moon/m-0-0-0-on-open.md) | 6144 / 2020 |
+| VIII · Galar | [Original](../dex-play/pages/sword-shield/m-0-0-0-on-open.md) | [Optimized](optimized/sword-shield/m-0-0-0-on-open.md) | 6144 / 2020 |
+| IX · Paldea | [Original](../dex-play/pages/scarlet-violet/m-0-0-0-on-open.md) | [Optimized](optimized/scarlet-violet/m-0-0-0-on-open.md) | 6144 / 2020 |
 
 ## Quick Kanto comparisons
 
@@ -29,6 +29,6 @@ Both versions use the same original artwork. All device controls navigate within
 
 Original README: [Profile](../README.md#sms-dex). The production README and original generated states were not modified.
 
-Total optimized review states: 5000; open-state tiles: 93500 → 35136.
+Total optimized review states: 5120; open-state tiles: 95744 → 35976.
 
 Review alignment: bottom. This is a comparison candidate only; known browser hitbox and pixel-quality findings are not waived.

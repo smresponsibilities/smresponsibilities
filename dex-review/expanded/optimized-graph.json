@@ -1,10 +1,10 @@
 {
-  "expected": 5000,
-  "attempted": 5000,
-  "passed": 5000,
-  "tiles": 35136,
-  "links": 138821,
-  "masterCropPairs": 32904,
+  "expected": 5120,
+  "attempted": 5120,
+  "passed": 5120,
+  "tiles": 35976,
+  "links": 142388,
+  "masterCropPairs": 33690,
   "failures": [],
   "liveGitHubCertification": false
 }
