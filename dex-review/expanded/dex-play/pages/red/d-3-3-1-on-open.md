@@ -13,7 +13,7 @@
 - Total: 2,732
 - LeetCode: 2,081
 - Codeforces: 651
-- Snapshot: 2026-12-15
+- Snapshot: 2026-12-16
 
 [Description](../../pages/red/d-3-3-0-on-open.md "Next section in menus; switch detail pages inside an entry.") · [Back to entries](../../pages/red/l-3-3-0-on-open.md "Return from an entry to its list, or from a list to the main menu.") · [Main menu](../../pages/red/m-3-0-0-on-open.md "Return to the five-section main menu.")
 
