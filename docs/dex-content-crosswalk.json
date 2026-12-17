@@ -591,20 +591,20 @@
     "weight": "169.8 lbs"
   },
   "stats": {
-    "totalSolved": 2732,
-    "streakDay": 1314,
+    "totalSolved": 2733,
+    "streakDay": 1315,
     "leetcode": {
       "username": "smresponsibilities",
-      "solved": 2081,
+      "solved": 2082,
       "easy": 834,
-      "medium": 1082,
+      "medium": 1083,
       "hard": 165
     },
     "codeforces": {
       "handle": "smduty",
       "solved": 651
     },
-    "updatedAt": "2026-12-16T14:32:50.432Z"
+    "updatedAt": "2026-12-17T10:00:02.435Z"
   },
-  "sourceCommit": "8161255dba557d178f3d5b9bfe5483f1e7df7f54"
+  "sourceCommit": "0898df300053442d8b9a786fa37a36de5544b9de"
 }
