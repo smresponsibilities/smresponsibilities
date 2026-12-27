@@ -2,15 +2,15 @@
   "schema": 1,
   "repository": "smresponsibilities/smresponsibilities.github.io",
   "ref": "refs/heads/main",
-  "sourceCommit": "3d6bc785b3936edbb8f381092d9fe70744fa5924",
+  "sourceCommit": "277b46bf33a0f9d241015474e95f0cbe76a20de3",
   "rosterCount": 11,
   "hashes": {
     "src/data/roster.json": "760fd66df9528ad7260a11ee9ebb3780299c5e7ac8702d5c072e266e01f2248c",
     "src/data/me.json": "2d328f6c0c3406be1f155cf1e21531970bbea54c3b3553f29b0e3987d09d02f3",
-    "src/data/dsa-stats.json": "a7152952f3ab241cd2537e36abb3f7fd246da83336c31db301951b4474fee560",
+    "src/data/dsa-stats.json": "c303a4de21ef563d68c7d2417e9e7de63512f89f78a7e1b113ba0007fba5316b",
     "src/pages/projects/index.astro": "e7087cb5bd903c09d31faf89229c706981e3506763dd26b69a0e050d52584a8d"
   },
-  "fingerprint": "0b558ae475366ee0d8b6fdeccfc04fdeccb67532f8373ab0b9d7c89e9c23b08a",
+  "fingerprint": "96adf7640679e7391acc51afed1b138ed7c1048aca587dc182aaa4b190a96772",
   "roster": [
     {
       "dexNo": 1,
